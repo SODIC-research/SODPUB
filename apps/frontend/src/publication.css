@@ -1,0 +1,111 @@
+.publicationEditor fieldset { border: 0; padding: 0; min-width: 0; }
+.semanticWorkflowCard { border: 1px solid var(--border); border-radius: 12px; padding: 1rem; margin-block: 1rem; min-width: 0; }
+.semanticWorkflowCard .sectionHeader { align-items: flex-start; gap: .8rem; flex-wrap: wrap; }
+.semanticWorkflowActions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.semanticWorkflowReport > p:first-child { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: baseline; }
+.semanticWorkflowReport > p:first-child small { opacity: .75; }
+.semanticWorkflowMetrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: .8rem; }
+.semanticWorkflowMetrics article { border: 1px solid var(--border); border-radius: 9px; padding: .8rem; min-width: 0; }
+.semanticWorkflowMetrics h5 { margin: 0 0 .5rem; font-size: 1rem; }
+.semanticWorkflowMetrics dl { margin: 0; display: grid; gap: .35rem; }
+.semanticWorkflowMetrics dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.semanticWorkflowMetrics dd { margin: 0; font-variant-numeric: tabular-nums; font-weight: 600; }
+.semanticWorkflowReport > details { margin-top: .8rem; }
+.semanticWorkflowReport code { overflow-wrap: anywhere; }
+.publicationFields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1rem; margin: 1rem 0; }
+.publicationFields label { display: flex; flex-direction: column; gap: .4rem; }
+.publicationFields input, .publicationFields textarea, .publicationFields select { width: 100%; box-sizing: border-box; font: inherit; padding: .6rem; }
+.publicationReview { display: flex; align-items: center; gap: .6rem; }
+.publicationActions { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1rem 0; }
+.publicationEditor code { overflow-wrap: anywhere; }
+.literalExportTable { max-width: 100%; overflow-x: auto; margin-block: 1rem; }
+.literalExportTable table { width: 100%; border-collapse: collapse; }
+.literalExportTable caption { text-align: left; font-weight: 600; padding-block: .5rem; }
+.literalExportTable th, .literalExportTable td { border-bottom: 1px solid var(--border, #777); padding: .5rem; text-align: left; vertical-align: top; }
+.literalPolicySummary ul { margin-block: .25rem; padding-inline-start: 1.25rem; }
+.literalPolicySummary code { white-space: pre-wrap; }
+.propertyReviewHistory li { overflow-wrap: anywhere; }
+.propertyRanking { border: 1px solid var(--border); border-radius: 12px; padding: 1rem; margin-block: 1rem; min-width: 0; }
+.propertyRanking h5 { font-size: 1rem; margin-block: 0 .7rem; }
+.propertyRanking > ol { display: grid; gap: 1rem; padding-inline-start: 1.5rem; max-height: 34rem; overflow: auto; }
+.propertyRanking > ol > li { padding: .5rem; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+.propertyRanking code { white-space: pre-wrap; overflow-wrap: anywhere; }
+.rdfExportHistory > li { border-bottom: 1px solid var(--border, #777); padding-block: .75rem; overflow-wrap: anywhere; }
+.publicationEditor .statusPill { white-space: normal; }
+.publicationEditor li { margin-block: .75rem; }
+
+.publicationThemes, .publicationLicense { display: flex; flex-direction: column; gap: .6rem; min-width: 0; }
+.publicationThemeSelection { list-style: none; margin: 0; padding: 0; }
+.publicationThemeSelection li { display: flex; align-items: center; justify-content: space-between; gap: .5rem; overflow-wrap: anywhere; }
+.publicationThemeSelection button { flex: 0 0 2.75rem; width: 2.75rem; min-width: 2.75rem; max-width: 2.75rem; min-height: 2.75rem; padding: .3rem; }
+.publicationThemeSelection span { flex: 1; min-width: 0; }
+.publicationThemeSelection .invalidTheme { border-inline-start: 3px solid var(--warning, #d97706); padding-inline-start: .6rem; }
+.publicationFindingHelp { border: 1px solid var(--warning, #d97706); border-radius: .6rem; padding: 1rem; margin-block: 1rem; }
+
+.publicationActions button { max-width: 100%; box-sizing: border-box; white-space: normal; overflow-wrap: anywhere; }
+
+.semanticMappingEditor { margin-block: 1rem; }
+.semanticMappingColumns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1rem; }
+.semanticMappingColumn { min-width: 0; padding: 1rem; border: 1px solid var(--border, #777); border-radius: .6rem; overflow-wrap: anywhere; }
+.semanticMappingColumn h4 { margin-top: 0; }
+.semanticMappingColumn a { color: var(--info-blue); text-underline-offset: .15em; }
+.dark .semanticMappingColumn a { color: var(--info-soft); }
+.semanticMappingColumn label { display: flex; flex-direction: column; gap: .4rem; }
+.semanticMappingColumn select { width: 100%; min-width: 0; padding: .6rem; font: inherit; }
+.semanticMappingEditor .publicationReview { flex-direction: row; align-items: flex-start; }
+.semanticMappingEditor .publicationReview input { width: auto; flex: 0 0 auto; margin-top: .2rem; }
+
+.ckanPreview { margin-block: 1rem; min-width: 0; overflow-wrap: anywhere; }
+.ckanPreviewFields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1rem; }
+.ckanPreviewFields > div { min-width: 0; }
+.ckanPreviewFields dt { font-weight: 600; }
+.ckanPreviewFields dd { margin: .4rem 0 0; white-space: pre-wrap; }
+.ckanPreviewFiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: .75rem; list-style: none; padding: 0; }
+.ckanPreviewFiles li { display: flex; flex-direction: column; gap: .4rem; min-width: 0; padding: .75rem; border: 1px solid var(--border, #777); border-radius: .6rem; }
+.ckanPreview .jsonPreview { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ontologyHierarchyEvidence { min-width: 0; margin-block: 1rem; overflow-wrap: anywhere; }
+.ontologyHierarchyEvidence code { font-size: .82rem; overflow-wrap: anywhere; }
+.ontologyHierarchyEvidence li { margin-block: .5rem; }
+.preparationStatus { min-width: 0; margin-block: 1rem; overflow-wrap: anywhere; }
+.preparationStatus > summary { cursor: pointer; font-weight: 600; }
+.brokerTaskList { min-width: 0; padding-inline-start: 1.5rem; }
+.brokerTaskList li { min-width: 0; margin-block: .7rem; padding: .7rem; border: 1px solid var(--border, #777); border-radius: .6rem; overflow-wrap: anywhere; }
+.brokerTaskList p { margin-block: .35rem; }
+.brokerTaskList code { font-size: .8rem; overflow-wrap: anywhere; }
+.metadataLanguagesEditor { min-width: 0; margin-block: 1rem; overflow-wrap: anywhere; }
+.metadataLanguagesEditor > summary { cursor: pointer; font-weight: 600; }
+.metadataLanguagesEditor label { display: flex; flex-direction: column; gap: .4rem; min-width: 0; margin-block: .6rem; }
+.metadataLanguagesEditor input, .metadataLanguagesEditor textarea { width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }
+.publicationEditor .metadataLanguageVariant { min-width: 0; margin-block: 1rem; padding: 1rem; border: 1px solid var(--border, #777); border-radius: .6rem; }
+.publicDistribution code { overflow-wrap: anywhere; white-space: normal; }
+.publicDistributionActions { display: flex; flex-wrap: wrap; gap: .5rem; margin: .7rem 0; }
+.publicDistribution fieldset { display: grid; gap: .75rem; border: 0; padding: .7rem 0; min-inline-size: 0; }
+.publicDistribution li code { display: block; font-size: .8em; opacity: .75; }
+.ckanState { border-block: 1px solid var(--border-color, #64748b55); margin-block: 1rem; padding-block: 1rem; }
+.ckanStateActions { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .75rem; }
+.ckanState code { overflow-wrap: anywhere; white-space: normal; }
+.ckanStateTable { overflow-x: auto; }
+.ckanStateTable table { width: 100%; border-collapse: collapse; }
+.ckanStateTable th, .ckanStateTable td { text-align: start; vertical-align: top; padding: .5rem; border-bottom: 1px solid #64748b44; }
+.ckanStateCsv { padding: .75rem; margin-block: .75rem; border: 1px solid #64748b55; border-radius: .5rem; }
+.portalTargetsActions { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .75rem; }
+.portalTargetCards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .75rem; margin-block: 1rem; }
+.portalTargetCards > section, .portalTargetPending { padding: .8rem; border: 1px solid #64748b55; border-radius: .5rem; min-width: 0; }
+.portalTargets code { overflow-wrap: anywhere; white-space: normal; }
+.portalTargets fieldset { display: grid; gap: .75rem; border: 0; padding-inline: 0; min-inline-size: 0; }
+.publicationHandoffCard { margin-block: 1rem; padding: 1rem; border: 1px solid var(--border-color, rgba(128, 128, 128, .25)); border-radius: 1rem; }
+.publicationHandoffCard code { overflow-wrap: anywhere; font-size: .8rem; }
+.publicationHandoffCard summary { cursor: pointer; }
+.publicationHandoffCard > details { margin-block: 1rem; }
+.deliveryTracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .8rem; }
+.deliveryTrack { min-width: 0; padding: .9rem; border: 1px solid var(--border-color, rgba(128, 128, 128, .25)); border-radius: .8rem; }
+.deliveryTrack h5 { margin: 0; font-size: 1rem; }
+.deliveryTrack dt { font-weight: 600; font-size: .85rem; }
+.deliveryTrack dd { margin: .25rem 0 .75rem; overflow-wrap: anywhere; }
+.deliveryTrackState { padding: .25rem .5rem; border-radius: .5rem; background: rgba(128, 128, 128, .12); font-size: .8rem; }
+.deliveryTrackState[data-state=ready] { background: rgba(30, 150, 100, .12); }
+.deliveryTrackState[data-state=blocked] { background: rgba(220, 140, 30, .12); }
+.deliveryActions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-block: 1rem; }
+.deliveryActions > strong { flex-basis: 100%; }
+.deliveryOperation { padding: .75rem 0; border-bottom: 1px solid var(--border-color, rgba(128, 128, 128, .25)); }
+.deliveryState { font-weight: 600; }

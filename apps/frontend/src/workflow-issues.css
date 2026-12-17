@@ -1,0 +1,7 @@
+.workflowIssues { margin: .5rem 0; min-width: 0; }
+.workflowIssues > ul { display: grid; gap: .65rem; margin: 0; padding-inline-start: 1.25rem; }
+.workflowIssues > ul > li { padding: 0; overflow-wrap: anywhere; }
+.workflowIssues > ul > li > span { display: block; }
+.workflowIssues > ul > li > button { margin-top: .25rem; font-size: .85rem; }
+.workflowIssues > details { margin-top: .5rem; font-size: .8rem; }
+.workflowIssues code { overflow-wrap: anywhere; white-space: pre-wrap; }

@@ -1,0 +1,12 @@
+.reviewEditor { display: grid; gap: 1rem; min-width: 0; }
+.reviewSuggestion { min-width: 0; margin: 0; padding: 1rem; border: 1px solid var(--border, #738095); border-radius: 12px; display: grid; gap: .8rem; }
+.reviewSuggestion legend { padding: 0 .4rem; font-weight: 600; overflow-wrap: anywhere; }
+.reviewValueGrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; }
+.reviewSuggestion label { display: grid; gap: .4rem; }
+.reviewSuggestion textarea { width: 100%; box-sizing: border-box; min-height: 4rem; resize: vertical; font: inherit; }
+.reviewOriginal { white-space: pre-wrap; overflow-wrap: anywhere; margin: .4rem 0 0; padding: .6rem; border: 1px solid var(--border, #738095); border-radius: 6px; min-height: 2rem; }
+.reviewDecisionRow button[aria-pressed="true"] { outline: 3px solid #f28b30; outline-offset: 2px; font-weight: 700; }
+.reviewSuggestion :focus-visible { outline: 3px solid #3e8ef7; outline-offset: 3px; }
+.reviewError { color: #ce402b; }
+.reviewSaved { font-weight: 600; }
+@media (max-width: 700px) { .reviewValueGrid { grid-template-columns: minmax(0, 1fr); } }

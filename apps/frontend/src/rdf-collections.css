@@ -1,0 +1,24 @@
+.rdfMultiAnchorCollection { min-width: 0; overflow-wrap: anywhere; }
+.rdfMultiAnchorCollection fieldset { min-width: 0; border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.rdfMultiAnchorCollection select { min-width: 0; max-width: 100%; width: 100%; box-sizing: border-box; }
+.rdfMultiAnchorCollection > section { margin: 16px 0; padding: 16px; border: 1px solid var(--border); border-radius: 12px; }
+.rdfMultiAnchorCollection code { font-size: .8rem; overflow-wrap: anywhere; }
+.rdfMultiAnchorCollection label:has(input[type="checkbox"]) { display: flex; flex-direction: row; align-items: flex-start; gap: 10px; margin: 16px 0; }
+.rdfMultiAnchorCollection input[type="checkbox"] { flex: 0 0 18px; width: 18px; height: 18px; padding: 0; }
+.rdfMultiAnchorCollection label > span { min-width: 0; }
+.rdfMultiAnchorCollection ul { list-style: none; padding: 0; }
+.rdfMultiAnchorCollection ul li { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0; }
+.multiAnchorCollectionTools { margin: 24px 0 0; border-top: 1px solid var(--border); padding-top: 18px; }
+.multiAnchorCollectionTools > summary { font-weight: 700; cursor: pointer; }
+.retainedCollectionTools, .rdfCollectionRetention { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border); min-width: 0; }
+.retainedCollectionTools > summary, .rdfCollectionRetention > summary { font-weight: 700; cursor: pointer; }
+.retainedRdfCollections, .rdfCollectionRetention { min-width: 0; overflow-wrap: anywhere; }
+.retainedRdfCollections fieldset, .rdfCollectionRetention fieldset { min-width: 0; border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.retainedRdfCollections input, .rdfCollectionRetention input, .retainedRdfCollections textarea, .rdfCollectionRetention textarea { max-width: 100%; min-width: 0; box-sizing: border-box; }
+.retainedRdfCollections label:has(input[type="checkbox"]), .rdfCollectionRetention label:has(input[type="checkbox"]) { display: flex; flex-direction: row; align-items: flex-start; gap: 10px; margin: 16px 0; }
+.retainedRdfCollections input[type="checkbox"], .rdfCollectionRetention input[type="checkbox"] { width: 18px; height: 18px; flex: 0 0 18px; padding: 0; }
+.retainedRdfCollections ul { list-style: none; padding: 0; }
+.retainedRdfCollections li { margin: 16px 0; }
+.retainedRdfCollections code, .rdfCollectionRetention code { font-size: .8rem; overflow-wrap: anywhere; }
+.retainedCollectionActions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.retainedCollectionActions > button { min-width: 0; max-width: 100%; }

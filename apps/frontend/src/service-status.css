@@ -1,0 +1,58 @@
+.serviceDashboard { padding: clamp(1rem, 3vw, 2rem); margin-block: 1.5rem; }
+.serviceDashboard h2, .serviceDashboard h3 { margin: 0; }
+.serviceDashboard .sectionHeader { flex-wrap: wrap; gap: 1rem; }
+.serviceHeaderActions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.serviceToolbar, .serviceSummary { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.5rem; margin-block: 1rem; }
+.serviceToolbar label { display: flex; flex-direction: row; flex-wrap: wrap; gap: .6rem; align-items: center; min-width: 0; max-width: 100%; }
+.serviceToolbar input { width: auto; }
+.serviceToolbar select { min-width: 0; max-width: 100%; }
+.serviceGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr)); gap: 1rem; }
+.serviceCard { border: 1px solid var(--border); border-radius: 14px; padding: 1rem; background: var(--surface-soft); min-width: 0; }
+.serviceCardHeading { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.serviceBadge { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid currentColor; border-radius: 999px; padding: .2rem .6rem; font-size: .8rem; font-weight: 650; white-space: nowrap; }
+.serviceBadge::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: currentColor; }
+.serviceBadge.up { color: var(--success); }
+.serviceBadge.down, .serviceBadge.event-error { color: var(--error); }
+.serviceBadge.degraded, .serviceBadge.event-warning { color: #955100; }
+:root.dark .serviceBadge.degraded, :root.dark .serviceBadge.event-warning { color: var(--warning); }
+.serviceBadge.unknown, .serviceBadge.disabled, .serviceBadge.stale, .serviceBadge.event-info { color: var(--muted); }
+.serviceCard dl { font-size: .85rem; margin: 1rem 0 0; }
+.serviceCard dl div { display: flex; flex-wrap: wrap; gap: .2rem .8rem; justify-content: space-between; margin-top: .4rem; }
+.serviceCard dt { color: var(--muted); }
+.serviceCard dd { margin: 0; }
+.serviceNotice { border-left: 4px solid var(--error); padding: .8rem 1rem; background: var(--surface-soft); }
+.serviceHistoryHeading { margin-top: 2rem; }
+.serviceAlerts { margin-block: 1.5rem; }
+.serviceHistoryHeading label { display: flex; flex-direction: row; align-items: center; flex-wrap: wrap; gap: .6rem; }
+.serviceHistoryHeading select { width: auto; }
+.serviceEvents { list-style: none; padding: 0; max-height: 28rem; overflow-y: auto; }
+.serviceEvents li { display: flex; align-items: baseline; flex-wrap: wrap; gap: .6rem 1rem; padding: .9rem 0; border-bottom: 1px solid var(--border); }
+.serviceEvents time { color: var(--muted); font-size: .85rem; }
+.serviceEvents li > div { flex: 1 1 250px; }
+.serviceEvents p { margin: .3rem 0 0; }
+.globalOperationList { display: grid; gap: 1rem; max-height: 40rem; overflow-y: auto; }
+.globalOperationsPanel code { overflow-wrap: anywhere; }
+.globalOperationsPanel .serviceToolbar input { width: min(100%, 24rem); }
+.globalOperationList h4 { margin-block: 0 .5rem; }
+.initialExecutionList { display: grid; gap: 1rem; max-height: 40rem; overflow-y: auto; }
+.initialExecutionList h4 { margin-block: 0 .5rem; overflow-wrap: anywhere; }
+.initialExecutionList p { overflow-wrap: anywhere; }
+.initialExecutionList .serviceBadge { white-space: normal; max-width: 100%; }
+.initialExecutionsPanel code { overflow-wrap: anywhere; }
+.initialExecutionsPanel .serviceToolbar input { width: min(100%, 24rem); }
+.executionMonitorCounts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .6rem 1rem; }
+.executionMonitorCounts div { min-width: 0; }
+.executionMonitorCounts dt { color: var(--muted); font-size: .85rem; }
+.executionMonitorCounts dd { margin: .2rem 0; font-weight: 650; }
+.processCollectionPanel { margin-block: 1rem; }
+.processCollectionPanel label { display: grid; gap: .5rem; }
+.processCollectionPanel textarea { width: 100%; min-width: 0; box-sizing: border-box; font-family: monospace; }
+.processCollectionPanel code, .processCollectionPanel li { overflow-wrap: anywhere; }
+.portalStatusPanel { margin-block: 1.5rem; padding-block: 1.25rem; border-block: 1px solid var(--border-color, rgba(128, 128, 128, .25)); }
+.portalStatusPanel > details { margin-block: .8rem; }
+.portalStatusPanel summary { cursor: pointer; overflow-wrap: anywhere; }
+.portalStatusCard h4 { margin: 0; overflow-wrap: anywhere; }
+.portalStatusCard h4 small { font-weight: normal; }
+.portalStatusCard code { overflow-wrap: anywhere; font-size: .8rem; }
+.portalStatusCard dl { display: block; }
+.portalStatusCard dd { margin: .25rem 0 .65rem; overflow-wrap: anywhere; }

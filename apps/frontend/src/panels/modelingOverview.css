@@ -1,0 +1,14 @@
+.modelingOverview { margin-block: 1.25rem; padding: 1rem; border: 1px solid currentColor; border-radius: .75rem; }
+.modelingOverviewCounts { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-block: .75rem; }
+.modelingOverviewLayout { display: grid; grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr); gap: 1rem; }
+.modelingOverviewLayout nav { min-width: 0; }
+.modelingOverviewLayout nav ul { list-style: none; padding: 0; display: grid; gap: .5rem; max-height: 30rem; overflow-y: auto; }
+.modelingOverviewNode { width: 100%; display: grid; gap: .3rem; padding: .65rem; text-align: left; overflow-wrap: anywhere; }
+.modelingOverviewNode[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: -3px; }
+.modelingOverviewDetails { min-width: 0; overflow-wrap: anywhere; }
+.modelingOverviewTable { overflow-x: auto; max-width: 100%; }
+.modelingOverviewTable table { width: 100%; min-width: 38rem; text-align: left; }
+.modelingOverviewTable th, .modelingOverviewTable td { padding: .5rem; vertical-align: top; }
+.modelingOverviewColumns, .modelingOverviewDetails p > span { display: grid; gap: .25rem; }
+[id^="modeling-editor-"] { scroll-margin-top: 6rem; }
+@media (max-width: 800px) { .modelingOverviewLayout { grid-template-columns: 1fr; } .modelingOverviewLayout nav ul { max-height: 15rem; } }

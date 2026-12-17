@@ -1,0 +1,20 @@
+<svg width="270" height="56" viewBox="0 0 270 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sodpub-bg" x1="4" y1="4" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#131B2E"/>
+      <stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="sodpub-accent" x1="12" y1="12" x2="44" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB457"/>
+      <stop offset="1" stop-color="#FF7A18"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="48" height="48" rx="16" fill="url(#sodpub-bg)" stroke="rgba(255,255,255,0.18)"/>
+  <rect x="14" y="27" width="5" height="11" rx="2.5" fill="url(#sodpub-accent)"/>
+  <rect x="22" y="22" width="5" height="16" rx="2.5" fill="url(#sodpub-accent)"/>
+  <rect x="30" y="16" width="5" height="22" rx="2.5" fill="url(#sodpub-accent)"/>
+  <path d="M18 18.5C22.5 18.5 25 22.5 29.5 22.5C33 22.5 35 19 39 19" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="39" cy="19" r="2.5" fill="#60A5FA"/>
+  <text x="68" y="26" fill="white" font-size="22" font-weight="700" font-family="Inter, Arial, sans-serif">SODPUB</text>
+  <text x="68" y="42" fill="#A8B3CF" font-size="12" font-weight="500" font-family="Inter, Arial, sans-serif">Semantic Open Data Publishing</text>
+</svg>

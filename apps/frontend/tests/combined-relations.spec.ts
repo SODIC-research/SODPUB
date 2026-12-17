@@ -1,0 +1,108 @@
+import { queueRdfExport } from './queuedRdf.js';
+import { test, expect } from '@playwright/test';
+
+test('inspect a combined cycle across acyclic selections, retain evidence and clear it after removal', async ({ page, request }) => {
+  const headers = { Authorization: 'Bearer sodpub-browser-test-token', 'x-sodpub-role': 'data-steward,operator' };
+  await page.addInitScript(() => { localStorage.setItem('sodpub-language', 'en'); localStorage.setItem('sodpub-workbench-mode', 'steward'); });
+  const created = await request.post('http://127.0.0.1:18080/api/jobs', { headers, multipart: {
+    title: 'Combined relationship cycle', file: { name: 'combined.csv', mimeType: 'text/csv', buffer: Buffer.from('id,next,previous\na,b,\nb,,a\n') }
+  } });
+  expect(created.status()).toBe(201);
+  const base = `http://127.0.0.1:18080/api/jobs/${(await created.json()).jobId}`;
+  const post = (route: string, data: unknown) => request.post(base + route, { headers, data });
+  expect((await post('/review', { decisions: [] })).status()).toBe(200);
+  expect((await request.get(base + '/instance-rdf/history')).status()).toBe(401);
+  expect((await request.get(base + '/instance-rdf/history', { headers: { ...headers, 'x-sodpub-role': 'operator' } })).status()).toBe(403);
+  const emptyHistory = await request.get(base + '/instance-rdf/history', { headers });
+  expect(emptyHistory.headers()['cache-control']).toContain('no-store');
+  expect(await emptyHistory.json()).toEqual({ schemaVersion: 'sodpub-instance-rdf-history-1', total: 0, entries: [] });
+  const source = { baseIRI: 'https://example.test/', turtle: `@prefix owl: <http://www.w3.org/2002/07/owl#>. @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+    <Record> a owl:Class. <next> a owl:ObjectProperty; rdfs:domain <Record>; rdfs:range <Record>.
+    <previous> a owl:ObjectProperty; rdfs:domain <Record>; rdfs:range <Record>.` };
+  const ontology = await (await post('/ontologies/preview', source)).json();
+  expect((await post('/ontologies/import', { ...source, importId: ontology.importId, sourceName: 'combined.ttl', actor: 'Importer', confirmed: true })).status()).toBe(200);
+  const definition = { columnIndex: 0, iriPrefix: 'https://example.test/records/', classIRI: 'https://example.test/Record', ontologyImportId: ontology.importId };
+  const model = await (await post('/row-subject-model/preview', definition)).json();
+  expect((await post('/row-subject-model/save', { ...definition, revision: model.revision, actor: 'Reviewer', rationale: 'Row identities', confirmed: true })).status()).toBe(200);
+  for (const [columnIndex, name] of [[1, 'next'], [2, 'previous']] as const) {
+    const options = await (await request.get(base + '/row-subject-model/relations', { headers })).json();
+    const input = { revision: options.revision, columnIndex, propertyIRI: 'https://example.test/' + name, referencePolicy: { acyclic: true } };
+    const checked = await (await post('/row-subject-model/check-relation', input)).json();
+    expect(checked.assessment.constraintViolations.cycles).toBe(0);
+    expect((await post('/row-subject-model/review-relation', { ...input, assessmentRevision: checked.assessmentRevision, action: 'accepted', actor: 'Reviewer', rationale: 'Acyclic selection', confirmed: true })).status()).toBe(200);
+  }
+  await page.goto('/'); await page.getByRole('button', { name: 'Assistent schließen', exact: true }).click();
+  const rdf = page.getByRole('article', { name: 'Export RDF row entities', exact: true });
+  await rdf.getByRole('button', { name: 'Load RDF preview', exact: true }).click();
+  const combined = rdf.getByRole('region', { name: 'Combined relationship analysis', exact: true });
+  await expect(combined.getByText('Cyclic groups: 1', { exact: false })).toContainText('Entities in cyclic groups: 2');
+  await expect(combined).toContainText('Several individually acyclic properties');
+  const findings = combined.getByRole('table', { name: 'Up to 20 source references inside cyclic groups' });
+  await expect(findings.getByRole('row')).toHaveCount(3);
+  await expect(findings).toContainText('https://example.test/next');
+  await expect(findings).toContainText('https://example.test/previous');
+  await rdf.getByLabel('Export reviewed by', { exact: true }).fill('Exporter');
+  await rdf.getByRole('checkbox').check();
+  await queueRdfExport(page, rdf);
+  await expect(rdf.locator('[data-rdf-revision]')).not.toHaveCount(0);
+  const preview = await (await request.get(base + '/instance-rdf/preview', { headers })).json();
+  const receiptResponse = await request.get(base + '/artifacts/file', { headers, params: { path: `metadata/instance-rdf/${preview.revision}/evidence.json` } });
+  expect(receiptResponse.ok()).toBeTruthy();
+  const receipt = await receiptResponse.json();
+  expect(receipt.preview.combinedRelations).toEqual(preview.combinedRelations);
+  const jointRule = rdf.getByRole('switch', { name: 'Require all relationships in this export to be jointly acyclic', exact: true });
+  await jointRule.check();
+  await expect(rdf.getByRole('button', { name: 'Queue confirmed RDF export', exact: true })).toHaveCount(0);
+  await rdf.getByRole('button', { name: 'Load RDF preview', exact: true }).click();
+  await expect(rdf.getByRole('alert')).toContainText('Export blocked');
+  await rdf.getByLabel('Export reviewed by', { exact: true }).fill('Exporter');
+  await rdf.getByRole('checkbox').check();
+  await expect(rdf.getByRole('button', { name: 'Queue confirmed RDF export', exact: true })).toBeDisabled();
+  const strictPreview = await (await request.get(base + '/instance-rdf/preview?acyclic=true', { headers })).json();
+  expect(strictPreview.exportable).toBe(false);
+  expect((await post('/instance-rdf/export', { revision: strictPreview.revision, graphPolicy: { acyclic: true }, actor: 'Exporter', confirmed: true })).status()).toBe(400);
+  expect((await post('/instance-rdf/export', { revision: preview.revision, graphPolicy: { acyclic: true }, actor: 'Exporter', confirmed: true })).status()).toBe(409);
+  expect((await request.get(base + '/instance-rdf/preview?acyclic=invalid', { headers })).status()).toBe(400);
+  await jointRule.uncheck();
+  await rdf.getByRole('button', { name: 'Reset export inputs', exact: true }).click();
+  const options = await (await request.get(base + '/row-subject-model/relations', { headers })).json();
+  expect((await post('/row-subject-model/review-relation', { revision: options.revision, columnIndex: 2, propertyIRI: 'https://example.test/previous', action: 'removed', actor: 'Reviewer', rationale: 'Open the combined cycle', confirmed: true })).status()).toBe(200);
+  expect((await request.get(base + '/instance-rdf/download?revision=' + preview.revision, { headers })).status()).toBe(409);
+  await page.reload(); await page.getByRole('button', { name: 'Assistent schließen', exact: true }).click();
+  await rdf.getByRole('button', { name: 'Load RDF preview', exact: true }).click();
+  await expect(combined.getByText('Cyclic groups: 0', { exact: false })).toBeVisible();
+  await expect(combined.getByRole('table')).toHaveCount(0);
+  await jointRule.check();
+  await rdf.getByRole('button', { name: 'Load RDF preview', exact: true }).click();
+  await expect(rdf.getByRole('status').filter({ hasText: 'Joint acyclicity rule passed' })).toBeVisible();
+  await rdf.getByLabel('Export reviewed by', { exact: true }).fill('Exporter');
+  await rdf.getByRole('checkbox').check();
+  await queueRdfExport(page, rdf);
+  await expect(rdf.locator('[data-rdf-revision]')).not.toHaveCount(0);
+  const accepted = await (await request.get(base + '/instance-rdf/preview?acyclic=true', { headers })).json();
+  expect(accepted.graphPolicy).toEqual({ acyclic: true });
+  expect((await request.get(base + '/instance-rdf/download?revision=' + accepted.revision, { headers })).status()).toBe(200);
+  expect((await post('/instance-rdf/export', { revision: accepted.revision, actor: 'Exporter', confirmed: true })).status()).toBe(409);
+  expect((await post('/instance-rdf/export', { revision: accepted.revision, graphPolicy: { acyclic: true }, actor: 'Exporter', confirmed: true })).status()).toBe(200);
+  const retained = await (await request.get(base + '/artifacts/file', { headers, params: { path: `metadata/instance-rdf/${preview.revision}/evidence.json` } })).json();
+  expect(retained).toEqual(receipt);
+  await page.reload(); await page.getByRole('button', { name: 'Assistent schlie\u00dfen', exact: true }).click();
+  const history = rdf.getByRole('region', { name: 'Retained RDF exports', exact: true });
+  await history.getByRole('button', { name: 'Load retained RDF exports', exact: true }).click();
+  const current = history.locator(`[data-rdf-revision="${accepted.revision}"]`);
+  await expect(current).toContainText('Current and checked');
+  await expect(current).toContainText('Exporter');
+  await expect(current).toContainText('Joint acyclicity confirmed for this export');
+  const stale = history.locator(`[data-rdf-revision="${preview.revision}"]`);
+  await expect(stale).toContainText('Superseded');
+  await expect(stale.getByRole('button')).toHaveCount(0);
+  const downloadEvent = page.waitForEvent('download');
+  await current.getByRole('button', { name: 'Download checked retained RDF revision', exact: true }).click();
+  expect((await downloadEvent).suggestedFilename()).toMatch(/^sodpub-instances-[a-f0-9]{12}\.ttl$/);
+  // A history status is only a snapshot; a later review must block this download.
+  const latest = await (await request.get(base + '/row-subject-model/relations', { headers })).json();
+  expect((await post('/row-subject-model/review-relation', { revision: latest.revision, columnIndex: 1, propertyIRI: 'https://example.test/next', action: 'removed', actor: 'Reviewer', rationale: 'Withdraw export links', confirmed: true })).status()).toBe(200);
+  await current.getByRole('button', { name: 'Download checked retained RDF revision', exact: true }).click();
+  await expect(history.getByRole('alert')).toBeVisible();
+  await expect(history.locator('[data-rdf-revision]')).toHaveCount(0);
+});

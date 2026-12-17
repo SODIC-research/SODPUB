@@ -1,0 +1,31 @@
+{
+  "name": "@sodpub/frontend",
+  "version": "1.145.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && tsc -p tsconfig.server.json && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.server.json",
+    "test:smoke": "npm run build && node scripts/frontendSmokeHarness.mjs ../../data/frontend-smoke",
+    "test:review": "playwright test"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "flexsearch": "^0.8.212",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-joyride": "^3.1.0",
+    "vite": "^6.0.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.7.3"
+  },
+  "license": "Apache-2.0",
+  "sodpubRuntimeContract": "sodpub-frontend-node-1",
+  "sodpubSupervisionContract": "sodpub-development-1"
+}

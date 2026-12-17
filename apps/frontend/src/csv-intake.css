@@ -1,0 +1,17 @@
+.csvIntakePreview { margin-block: 1rem; border: 1px solid var(--border-color, #8b9aaa66); border-radius: .8rem; padding: 1rem; min-width: 0; }
+.csvIntakePreview h3 { margin-top: 0; }
+.csvIntakePreview > p { font-size: .9rem; }
+.csvIntakePreview details { margin-block: .65rem; }
+.csvIntakePreview dd { margin-left: 0; overflow-wrap: anywhere; }
+.csvIntakePreview dt { font-size: .8rem; opacity: .8; }
+.csvIntakePreview pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.csvIntakeSummary { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.csvIntakeSummary dd { font-weight: 600; margin-top: .2rem; }
+.csvIntakeTableWrap { overflow: auto; max-height: 26rem; border: 1px solid var(--border-color, #8b9aaa66); border-radius: .5rem; }
+.csvIntakeTableWrap table { border-collapse: collapse; width: 100%; font-size: .8rem; }
+.csvIntakeTableWrap th, .csvIntakeTableWrap td { padding: .55rem; border: 1px solid var(--border-color, #8b9aaa44); vertical-align: top; min-width: 7rem; max-width: 22rem; text-align: left; }
+.csvIntakeTableWrap th:first-child { min-width: 2.5rem; }
+.csvIntakeTableWrap caption { padding: .6rem; text-align: left; }
+.csvIntakeValue { white-space: pre-wrap; overflow-wrap: anywhere; }
+.csvIntakePreview small { display: block; margin-top: .25rem; font-size: .7rem; opacity: .8; }
+@media (max-width: 500px) { .csvIntakeSummary { grid-template-columns: 1fr; } .csvIntakePreview { padding: .75rem; } }

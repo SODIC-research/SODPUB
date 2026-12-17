@@ -1,0 +1,63 @@
+import { queueRdfExport } from './queuedRdf.js';
+import { test, expect } from '@playwright/test';
+
+test('review required and unique literal values, reset checks, restore saved rules and export them', async ({ page, request }) => {
+  const headers = { Authorization: 'Bearer sodpub-browser-test-token', 'x-sodpub-role': 'data-steward,operator' };
+  await page.addInitScript(() => { localStorage.setItem('sodpub-language', 'en'); localStorage.setItem('sodpub-workbench-mode', 'steward'); });
+  const created = await request.post('http://127.0.0.1:18080/api/jobs', { headers, multipart: { title: 'Literal value rules',
+    file: { name: 'values.csv', mimeType: 'text/csv', buffer: Buffer.from('id,code,bad\n001,001,A\n002,1,A\n003,002,\n') } } });
+  expect(created.status()).toBe(201);
+  const base = `http://127.0.0.1:18080/api/jobs/${(await created.json()).jobId}`;
+  expect((await request.post(base + '/review', { headers, data: { decisions: [] } })).status()).toBe(200);
+  const source = { baseIRI: 'https://example.test/', turtle: `@prefix owl: <http://www.w3.org/2002/07/owl#>. @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+    <Record> a owl:Class. <code> a owl:DatatypeProperty; rdfs:domain <Record>; rdfs:range <http://www.w3.org/2001/XMLSchema#string>.` };
+  const ontology = await (await request.post(base + '/ontologies/preview', { headers, data: source })).json();
+  expect((await request.post(base + '/ontologies/import', { headers, data: { ...source, importId: ontology.importId, sourceName: 'values.ttl', actor: 'Importer', confirmed: true } })).status()).toBe(200);
+  const definition = { columnIndex: 0, iriPrefix: 'https://example.test/rows/', ontologyImportId: ontology.importId, classIRI: 'https://example.test/Record' };
+  const preview = await (await request.post(base + '/row-subject-model/preview', { headers, data: definition })).json();
+  expect((await request.post(base + '/row-subject-model/save', { headers, data: { ...definition, revision: preview.revision, actor: 'Reviewer', rationale: 'Row identities', confirmed: true } })).status()).toBe(200);
+  await page.goto('/'); await page.getByRole('button', { name: 'Assistent schließen', exact: true }).click();
+  const panel = page.getByRole('region', { name: 'Check imported property against a column', exact: true });
+  const required = panel.getByRole('switch', { name: 'Require a value in every data row' });
+  const unique = panel.getByRole('switch', { name: 'Require unique nonempty cell values' });
+  const check = panel.getByRole('button', { name: 'Check applicability', exact: true });
+  await panel.getByRole('button', { name: 'Load / refresh properties', exact: true }).click();
+  await panel.getByRole('combobox', { name: 'Column to check', exact: true }).selectOption('2');
+  await panel.getByRole('combobox', { name: 'Imported property', exact: true }).selectOption('https://example.test/code');
+  await required.check(); await unique.check(); await check.click();
+  await expect(panel.getByRole('status')).toContainText('Values do not satisfy');
+  await expect(panel.getByRole('list', { name: 'Up to 20 value-rule findings' })).toContainText('First occurrence in data row: 1');
+  await expect(panel.getByText('Missing required values: 1', { exact: false })).toContainText('Additional rows with the same value: 1');
+  await expect(panel.locator('option[value="accepted"]')).toHaveAttribute('disabled', '');
+  await panel.getByRole('combobox', { name: 'Column to check', exact: true }).selectOption('1');
+  await required.check(); await unique.check(); await check.click();
+  await expect(panel.getByRole('status')).toContainText('Compatible within this limited check');
+  await panel.getByRole('checkbox').check();
+  await required.uncheck();
+  await expect(panel.getByRole('button', { name: 'Save property decision', exact: true })).toHaveCount(0);
+  await required.check(); await check.click();
+  await expect(panel.getByRole('checkbox')).not.toBeChecked();
+  await panel.getByLabel('Assignment reviewed by', { exact: true }).fill('Reviewer');
+  await panel.getByLabel('Assignment rationale', { exact: true }).fill('Every row has a distinct code');
+  await panel.getByRole('checkbox').check();
+  await panel.getByRole('button', { name: 'Save property decision', exact: true }).click();
+  await expect(panel.getByRole('status').filter({ hasText: 'Decision saved.' })).toBeVisible();
+  await page.reload(); await page.getByRole('button', { name: 'Assistent schließen', exact: true }).click();
+  await panel.getByRole('button', { name: 'Load / refresh properties', exact: true }).click();
+  await panel.getByRole('combobox', { name: 'Column to check', exact: true }).selectOption('1');
+  await panel.getByRole('combobox', { name: 'Imported property', exact: true }).selectOption('https://example.test/code');
+  await expect(required).toBeChecked(); await expect(unique).toBeChecked();
+  await unique.uncheck(); await panel.getByRole('button', { name: 'Restore saved value rules' }).click();
+  await expect(unique).toBeChecked();
+  // Leave the inspection draft explicitly; the saved decision remains active.
+  page.once('dialog', dialog => dialog.accept());
+  await panel.getByRole('button', { name: 'Discard edits and reload', exact: true }).click();
+  const rdf = page.getByRole('article', { name: 'Export RDF row entities', exact: true });
+  await rdf.getByRole('button', { name: 'Load RDF preview', exact: true }).click();
+  await rdf.getByLabel('Export reviewed by', { exact: true }).fill('Exporter');
+  await rdf.getByRole('checkbox').check();
+  await queueRdfExport(page, rdf);
+  await expect(rdf.locator('[data-rdf-revision]')).not.toHaveCount(0);
+  const exported = await (await request.get(base + '/instance-rdf/preview', { headers })).json();
+  expect(exported.mappedColumns[0].valuePolicy).toEqual({ required: true, uniqueValues: true });
+});
