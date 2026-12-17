@@ -1,0 +1,7 @@
+{
+  "schemaVersion": "sodpub-literal-rule-template-1",
+  "valuePolicy": {
+    "lengthRange": { "min": 5, "max": 5 },
+    "lexicalRules": { "characterSet": "ascii-digits" }
+  }
+}

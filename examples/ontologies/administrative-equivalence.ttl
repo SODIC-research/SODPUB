@@ -1,0 +1,15 @@
+# Synthetic implementation example, not a surveyed ontology or independent reference judgment.
+@prefix ex: <https://example.org/sodpub/administrative-equivalence#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:MunicipalOffice a owl:Class ; rdfs:label "Municipal office"@en ; owl:equivalentClass ex:Agency .
+ex:Agency a owl:Class ; rdfs:subClassOf ex:Organization .
+ex:Organization a owl:Class .
+
+ex:officeLabel a owl:DatatypeProperty ; owl:equivalentProperty ex:officialName .
+ex:officialName a owl:DatatypeProperty ; rdfs:label "Office name"@en ; rdfs:domain ex:Agency ; rdfs:range xsd:string .
+
+ex:reportsTo a owl:ObjectProperty ; owl:equivalentProperty ex:parentAgency .
+ex:parentAgency a owl:ObjectProperty ; rdfs:domain ex:Agency ; rdfs:range ex:Agency .

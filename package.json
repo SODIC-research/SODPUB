@@ -1,0 +1,79 @@
+{
+  "name": "sodpub",
+  "version": "1.145.0",
+  "description": "Semantic Open Data Publishing and Improvement Framework: a research prototype for reviewed CSV improvements, semantic metadata and reproducible publication evidence.",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Florian Hahn",
+    "email": "florian.hahn@informatik.tu-chemnitz.de",
+    "url": "https://www.tu-chemnitz.de/informatik/dm/team/fh.php.en"
+  },
+  "homepage": "https://github.com/SODIC-research/SODPUB#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SODIC-research/SODPUB.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SODIC-research/SODPUB/issues"
+  },
+  "keywords": [
+    "open-data",
+    "open-government-data",
+    "csv",
+    "data-quality",
+    "semantic-web",
+    "dcat-ap-de",
+    "csvw",
+    "provenance",
+    "reproducible-research"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "type": "module",
+  "workspaces": [
+    "apps/frontend",
+    "services/api",
+    "services/worker",
+    "services/monitor",
+    "packages/core"
+  ],
+  "scripts": {
+    "dev": "npm run build -w @sodpub/core && node scripts/development.mjs",
+    "build": "npm run build -w @sodpub/core && npm run build -w @sodpub/api && npm run build -w @sodpub/worker && npm run build -w @sodpub/frontend && npm run build -w @sodpub/monitor && node scripts/buildIdentity.mjs all --mode local",
+    "start": "npm run start -w @sodpub/api",
+    "demo": "npm run build -w @sodpub/core && node packages/core/dist/cli.js examples/datasets/accidents-sample.csv data/demo",
+    "check": "npm run typecheck --workspaces",
+    "clean": "rimraf apps/*/dist services/*/dist packages/*/dist .sodpub-build",
+    "test": "npm run build -w @sodpub/core && node --test scripts/research.test.mjs scripts/releaseOutput.test.mjs scripts/profileAsset.test.mjs scripts/prepareDwdCorpus.test.mjs scripts/prepareAccidentCorpus.test.mjs scripts/prepareMuensterCorpus.test.mjs packages/core/dist/*.test.js",
+    "test:review": "npm run build -w @sodpub/core && npm run build -w @sodpub/api && npm run test:review -w @sodpub/frontend",
+    "validate:rdf": "node packages/core/dist/validateRdf.js",
+    "profile:fetch": "node scripts/fetchDcatProfile.mjs",
+    "test:dcat-profile": "node --test scripts/testDcatProfile.mjs",
+    "test:metadata-publication": "node --test scripts/testMetadataPublication.mjs scripts/testSemanticMappings.mjs scripts/testCkanPublication.mjs scripts/testPiveauPublication.mjs scripts/testPiveauHistory.mjs scripts/testPiveauStatus.mjs scripts/testPiveauComparison.mjs scripts/testObjectStorageExport.mjs scripts/testObjectStorageHistory.mjs scripts/testOntologyImports.mjs scripts/testRowSubjectModels.mjs scripts/testTargetRowRelations.mjs scripts/testImportedPropertyReviews.mjs scripts/testComposedRdf.mjs scripts/testRdfCollectionRetention.mjs scripts/testLocalWorkbench.mjs scripts/testDurableJson.mjs scripts/testDataSnapshots.mjs scripts/testLocalExecution.mjs scripts/testDevelopment.mjs",
+    "test:docker": "node scripts/testDocker.mjs",
+    "test:services": "node --test scripts/testServiceStatus.mjs",
+    "validate:dcat-ap-de": "node packages/core/dist/validateDcatProfile.js",
+    "study:allocate": "node packages/core/dist/studyCli.js allocate",
+    "study:score": "node packages/core/dist/studyCli.js score",
+    "validate:demo": "npm run build -w @sodpub/core && node scripts/validateDemo.mjs",
+    "batch:evaluate": "npm run build -w @sodpub/core && node packages/core/dist/batchEvaluate.js examples/datasets data/batch-evaluation",
+    "doctor": "npm run build -w @sodpub/core && node packages/core/dist/doctor.js",
+    "cli:catalog": "npm run build -w @sodpub/core && node -e \"import('@sodpub/core').then(m=>console.log(JSON.stringify(m.createCliCommandCatalog(), null, 2)))\"",
+    "research": "node scripts/research.mjs",
+    "test:api-integration": "npm run build && node services/api/dist/apiIntegrationHarness.js data/api-integration",
+    "test:frontend-smoke": "npm run build -w @sodpub/frontend && node apps/frontend/scripts/frontendSmokeHarness.mjs data/frontend-smoke",
+    "test:pilot-smoke": "npm run build && node services/api/dist/apiIntegrationHarness.js data/api-integration && node services/api/dist/connectorSmokeHarness.js data/connector-smoke && node services/api/dist/configuredConnectorHarness.js data/configured-connectors && node services/api/dist/neo4jConfiguredHarness.js data/neo4j-configured && node apps/frontend/scripts/frontendSmokeHarness.mjs data/frontend-smoke",
+    "test:connector-smoke": "npm run build && node services/api/dist/connectorSmokeHarness.js data/connector-smoke",
+    "test:configured-connectors": "npm run build && node services/api/dist/configuredConnectorHarness.js data/configured-connectors",
+    "test:neo4j-configured": "npm run build && node services/api/dist/neo4jConfiguredHarness.js data/neo4j-configured",
+    "api:openapi": "npm run build -w @sodpub/core && npm run build -w @sodpub/api && node services/api/dist/exportOpenApiSpec.js docs/api/openapi.json",
+    "release:check": "node scripts/checkRelease.mjs",
+    "release:source": "node scripts/createSourceRelease.mjs"
+  },
+  "devDependencies": {
+    "rimraf": "^6.0.1",
+    "typescript": "^5.7.3"
+  }
+}

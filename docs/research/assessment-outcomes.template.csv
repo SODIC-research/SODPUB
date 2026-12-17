@@ -1,0 +1,1 @@
+packageId,datasetId,assessorId,itemId,applicability,expectedAnswerOrRule,expectedAnswerEstablishedAt,sourceEvidence,observedAnswer,inspectedArtifact,inspectedArtifactSha256,rating,elapsedSeconds,rationale,blindingIssue,assessedAt

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "profile": "govdata-dcat-ap-de-3.0",
+  "capturedAt": "2026-09-17T17:48:34.868Z",
+  "attribution": "European Union, Publications Office of the European Union",
+  "changes": "RDF/XML parsed, duplicate statements removed and ground N-Triples sorted using sorted-ground-ntriples-v1; no semantic filtering.",
+  "files": [
+    {
+      "file": "vocab-10.rdf",
+      "url": "https://publications.europa.eu/resource/authority/distribution-status",
+      "sha256": "dee319e1446f03f71af30332d7a4241f813e16cc14927b80335aa753b4751481",
+      "sourceCapturedSha256": "bd6073e068e9e7a425937aec8b61d29ccca31bb1ca9a7c33b18866860127b5f3",
+      "bytes": 8126
+    },
+    {
+      "file": "vocab-3.rdf",
+      "url": "https://publications.europa.eu/resource/authority/language",
+      "sha256": "b6f6b4ee75e65d396dd4099adeb0ab3dc7392370f30e2c36ccbbc8a1321d3c36",
+      "sourceCapturedSha256": "d4c75633568c36287dd7191d357e0d68f731041c6b31da679d9ec234050d2134",
+      "bytes": 4314557
+    },
+    {
+      "file": "vocab-4.rdf",
+      "url": "https://publications.europa.eu/resource/authority/planned-availability",
+      "sha256": "c9c58a17c1ba0508ca3e66eea07eb956b8ad62715f327bba969d2cf9767521ec",
+      "sourceCapturedSha256": "a38463f18ae56f04b2b9eea5fbca95b99548b228e4b4c9faeb5942b3e27cbc26",
+      "bytes": 4895
+    },
+    {
+      "file": "vocab-5.rdf",
+      "url": "https://publications.europa.eu/resource/authority/frequency",
+      "sha256": "3d91bfe6fb2d0c87b1a1df1ea8ac413970db7016e7ece8470e2fdb658093cbc3",
+      "sourceCapturedSha256": "25b81033db5d00bbe862d9b001ac9aeafb948b585cea31e7c6d9dcc209cb31c1",
+      "bytes": 24850
+    },
+    {
+      "file": "vocab-6.rdf",
+      "url": "https://publications.europa.eu/resource/authority/dataset-type",
+      "sha256": "a6b853fc1cf7e2c2f82672642998eeb74d27ce55310541b316b5d07b0d9c51f3",
+      "sourceCapturedSha256": "256766a6476536443d7e0a1677a4c5c9d9578debeb78521ec523eb7c8dbcab66",
+      "bytes": 17244
+    },
+    {
+      "file": "vocab-7.rdf",
+      "url": "https://publications.europa.eu/resource/authority/data-theme",
+      "sha256": "594ba73b64ccf9a200139e0daee1fcb35b33a438fa72cb2a3dec01169b47f89d",
+      "sourceCapturedSha256": "113a33cce6ab92631574782d4907982c43ed7d9a38e5a8e6a5306e0821785549",
+      "bytes": 10027
+    },
+    {
+      "file": "vocab-8.rdf",
+      "url": "https://publications.europa.eu/resource/authority/access-right",
+      "sha256": "c329961fcb8e3adf6245a886c1f686db6b2fb514ec9161afca055b1ed63af5a9",
+      "sourceCapturedSha256": "b7cef61bd8a859726b67870ae18e06d98b86d0a421b3a40568bc66121d664b44",
+      "bytes": 5291
+    },
+    {
+      "file": "vocab-9.rdf",
+      "url": "https://publications.europa.eu/resource/authority/file-type",
+      "sha256": "1bd323f1e30087d0ab48dde6d1c19d0031c1285aba990846cb17197c9c33524a",
+      "sourceCapturedSha256": "95854a6a6aae5722c3b506b135f8e0eaa979a963ded515f05edbd17b519f03d5",
+      "bytes": 125449
+    }
+  ]
+}

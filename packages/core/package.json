@@ -1,0 +1,35 @@
+{
+  "name": "@sodpub/core",
+  "version": "1.145.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "cli": "npm run build && node dist/cli.js",
+    "validate-package": "npm run build && node dist/validatePackage.js",
+    "batch-evaluate": "npm run build && node dist/batchEvaluate.js",
+    "doctor": "npm run build && node dist/doctor.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "csv-parse": "^5.6.0",
+    "csv-stringify": "^6.5.2",
+    "n3": "2.7.12",
+    "pdfkit": "^0.16.0",
+    "rdf-validate-shacl": "0.6.5",
+    "rdfxml-streaming-parser": "3.3.0",
+    "slugify": "^1.6.6",
+    "uuid": "^11.0.5"
+  },
+  "devDependencies": {
+    "@rdfjs/types": "2.0.1",
+    "@types/archiver": "^6.0.3",
+    "@types/n3": "1.26.4",
+    "@types/node": "^22.10.7",
+    "@types/pdfkit": "^0.13.8",
+    "typescript": "^5.7.3"
+  },
+  "license": "Apache-2.0"
+}

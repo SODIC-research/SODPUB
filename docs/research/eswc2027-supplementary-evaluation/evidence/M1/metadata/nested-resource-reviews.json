@@ -1,0 +1,475 @@
+{
+  "schemaVersion": "sodpub-nested-resource-reviews-1",
+  "reviews": [
+    {
+      "action": "accepted",
+      "definition": {
+        "key": "gust",
+        "propertyIRI": "https://example.org/k4/vocab/maximumGust",
+        "classIRI": "http://www.w3.org/ns/sosa/Observation",
+        "iriPrefix": "https://example.org/k4/gust/",
+        "assignments": [
+          {
+            "columnIndex": 4,
+            "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+          }
+        ]
+      },
+      "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+      "source": {
+        "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+        "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+        "parentDefinition": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/record/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+        },
+        "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+        "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+        "parentReviewIndex": 4
+      },
+      "assessment": {
+        "methodVersion": "sodpub-nested-resources-1",
+        "definition": {
+          "key": "gust",
+          "propertyIRI": "https://example.org/k4/vocab/maximumGust",
+          "classIRI": "http://www.w3.org/ns/sosa/Observation",
+          "iriPrefix": "https://example.org/k4/gust/",
+          "assignments": [
+            {
+              "columnIndex": 4,
+              "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+            }
+          ]
+        },
+        "childDefinition": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/gust/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "http://www.w3.org/ns/sosa/Observation"
+        },
+        "status": "compatible-within-scope",
+        "rowCount": 20,
+        "childIdentityValid": true,
+        "childIdentityCounts": {
+          "empty": 0,
+          "whitespace": 0,
+          "dot-segment": 0,
+          "too-long": 0,
+          "duplicate": 0
+        },
+        "childIdentityIssues": [],
+        "linkDomainProven": true,
+        "linkRangeProven": true,
+        "domainMismatchRows": 0,
+        "domainFindings": [],
+        "overlappingSubjects": 0,
+        "iriCollisions": [],
+        "literals": [
+          {
+            "methodVersion": "sodpub-ontology-applicability-1",
+            "columnIndex": 4,
+            "columnName": "  FX",
+            "classIRI": "http://www.w3.org/ns/sosa/Observation",
+            "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+            "domains": [
+              {
+                "kind": "NamedNode",
+                "value": "http://www.w3.org/ns/sosa/Observation",
+                "language": ""
+              }
+            ],
+            "range": "http://www.w3.org/2001/XMLSchema#decimal",
+            "domain": "direct-match",
+            "status": "compatible-within-scope",
+            "counts": {
+              "empty": 0,
+              "valid": 20,
+              "invalid": 0,
+              "unassessed": 0
+            },
+            "rowCount": 20,
+            "findings": [],
+            "reasons": [],
+            "assignmentsApplied": false,
+            "inferenceApplied": false
+          }
+        ],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "K4-00011-11939",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11939",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+          },
+          {
+            "row": 2,
+            "identifier": "K4-00011-11974",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11974",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+          },
+          {
+            "row": 3,
+            "identifier": "K4-00011-11980",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11980",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+          },
+          {
+            "row": 4,
+            "identifier": "K4-00011-11985",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11985",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+          },
+          {
+            "row": 5,
+            "identifier": "K4-00011-11999",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11999",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+          }
+        ],
+        "scope": "one-named-child-per-source-row",
+        "conflictingKeys": []
+      },
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:06.339Z"
+    },
+    {
+      "action": "accepted",
+      "definition": {
+        "key": "mean",
+        "propertyIRI": "https://example.org/k4/vocab/meanWindSpeed",
+        "classIRI": "http://www.w3.org/ns/sosa/Observation",
+        "iriPrefix": "https://example.org/k4/mean/",
+        "assignments": [
+          {
+            "columnIndex": 5,
+            "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+          }
+        ]
+      },
+      "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+      "source": {
+        "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+        "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+        "parentDefinition": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/record/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+        },
+        "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+        "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+        "parentReviewIndex": 4
+      },
+      "assessment": {
+        "methodVersion": "sodpub-nested-resources-1",
+        "definition": {
+          "key": "mean",
+          "propertyIRI": "https://example.org/k4/vocab/meanWindSpeed",
+          "classIRI": "http://www.w3.org/ns/sosa/Observation",
+          "iriPrefix": "https://example.org/k4/mean/",
+          "assignments": [
+            {
+              "columnIndex": 5,
+              "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+            }
+          ]
+        },
+        "childDefinition": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/mean/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "http://www.w3.org/ns/sosa/Observation"
+        },
+        "status": "compatible-within-scope",
+        "rowCount": 20,
+        "childIdentityValid": true,
+        "childIdentityCounts": {
+          "empty": 0,
+          "whitespace": 0,
+          "dot-segment": 0,
+          "too-long": 0,
+          "duplicate": 0
+        },
+        "childIdentityIssues": [],
+        "linkDomainProven": true,
+        "linkRangeProven": true,
+        "domainMismatchRows": 0,
+        "domainFindings": [],
+        "overlappingSubjects": 0,
+        "iriCollisions": [],
+        "literals": [
+          {
+            "methodVersion": "sodpub-ontology-applicability-1",
+            "columnIndex": 5,
+            "columnName": "  FM",
+            "classIRI": "http://www.w3.org/ns/sosa/Observation",
+            "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+            "domains": [
+              {
+                "kind": "NamedNode",
+                "value": "http://www.w3.org/ns/sosa/Observation",
+                "language": ""
+              }
+            ],
+            "range": "http://www.w3.org/2001/XMLSchema#decimal",
+            "domain": "direct-match",
+            "status": "compatible-within-scope",
+            "counts": {
+              "empty": 0,
+              "valid": 20,
+              "invalid": 0,
+              "unassessed": 0
+            },
+            "rowCount": 20,
+            "findings": [],
+            "reasons": [],
+            "assignmentsApplied": false,
+            "inferenceApplied": false
+          }
+        ],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "K4-00011-11939",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11939",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+          },
+          {
+            "row": 2,
+            "identifier": "K4-00011-11974",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11974",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+          },
+          {
+            "row": 3,
+            "identifier": "K4-00011-11980",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11980",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+          },
+          {
+            "row": 4,
+            "identifier": "K4-00011-11985",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11985",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+          },
+          {
+            "row": 5,
+            "identifier": "K4-00011-11999",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11999",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+          }
+        ],
+        "scope": "one-named-child-per-source-row",
+        "conflictingKeys": []
+      },
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:06.424Z"
+    },
+    {
+      "action": "accepted",
+      "definition": {
+        "key": "station",
+        "propertyIRI": "http://purl.org/dc/terms/references",
+        "classIRI": "https://example.org/k4/vocab/Station",
+        "iriPrefix": "https://example.org/k4/station/",
+        "assignments": [
+          {
+            "columnIndex": 1,
+            "propertyIRI": "http://purl.org/dc/terms/identifier"
+          }
+        ],
+        "identity": {
+          "schemaVersion": "sodpub-shared-child-identity-1",
+          "columnIndices": [
+            1
+          ],
+          "literalConflict": "reject"
+        }
+      },
+      "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+      "source": {
+        "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+        "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+        "parentDefinition": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/record/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+        },
+        "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+        "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+        "parentReviewIndex": 4
+      },
+      "assessment": {
+        "methodVersion": "sodpub-shared-nested-resource-check-1",
+        "definition": {
+          "key": "station",
+          "propertyIRI": "http://purl.org/dc/terms/references",
+          "classIRI": "https://example.org/k4/vocab/Station",
+          "iriPrefix": "https://example.org/k4/station/",
+          "assignments": [
+            {
+              "columnIndex": 1,
+              "propertyIRI": "http://purl.org/dc/terms/identifier"
+            }
+          ],
+          "identity": {
+            "schemaVersion": "sodpub-shared-child-identity-1",
+            "columnIndices": [
+              1
+            ],
+            "literalConflict": "reject"
+          }
+        },
+        "childDefinition": {
+          "columnIndex": 1,
+          "iriPrefix": "https://example.org/k4/station/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "https://example.org/k4/vocab/Station"
+        },
+        "status": "compatible-within-scope",
+        "rowCount": 20,
+        "sharedIdentity": {
+          "schemaVersion": "sodpub-shared-child-identity-plan-1",
+          "identity": {
+            "schemaVersion": "sodpub-shared-child-identity-1",
+            "columnIndices": [
+              1
+            ],
+            "literalConflict": "reject"
+          },
+          "subjectDefinition": {
+            "columnIndex": 1,
+            "iriPrefix": "https://example.org/k4/station/",
+            "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+            "classIRI": "https://example.org/k4/vocab/Station"
+          },
+          "occurrences": 20,
+          "candidateEntities": 1,
+          "validEntities": 1,
+          "sharedEntities": 1,
+          "repeatedOccurrences": 19,
+          "invalidIdentityOccurrences": 0,
+          "occurrenceIdentifierCounts": {
+            "empty": 0,
+            "whitespace": 0,
+            "dot-segment": 0,
+            "too-long": 0
+          },
+          "entityIdentityCounts": {
+            "empty": 0,
+            "whitespace": 0,
+            "dot-segment": 0,
+            "too-long": 0,
+            "duplicate": 0
+          },
+          "identityIssues": [],
+          "examples": [
+            {
+              "row": 1,
+              "identifier": "11",
+              "subjectIRI": "https://example.org/k4/station/11",
+              "occurrences": 20
+            }
+          ],
+          "conflictingEntities": 0,
+          "conflictingOccurrences": 0,
+          "conflictingCells": 0,
+          "conflictFindings": [],
+          "identityValid": true,
+          "valuesConsistent": true,
+          "scope": {
+            "includedOccurrencesOnly": true,
+            "presenceAssessed": false,
+            "domainRangeAssessed": false,
+            "literalRulesAssessed": false,
+            "approvalGranted": false,
+            "rdfGenerated": false
+          }
+        },
+        "literalAssessmentUnit": "candidate-entities",
+        "childIdentityValid": true,
+        "childIdentityCounts": {
+          "empty": 0,
+          "whitespace": 0,
+          "dot-segment": 0,
+          "too-long": 0,
+          "duplicate": 0
+        },
+        "childIdentityIssues": [],
+        "linkDomainProven": true,
+        "linkRangeProven": true,
+        "domainMismatchRows": 0,
+        "domainFindings": [],
+        "overlappingSubjects": 0,
+        "iriCollisions": [],
+        "literals": [
+          {
+            "methodVersion": "sodpub-ontology-applicability-1",
+            "columnIndex": 1,
+            "columnName": "STATIONS_ID",
+            "classIRI": "https://example.org/k4/vocab/Station",
+            "propertyIRI": "http://purl.org/dc/terms/identifier",
+            "domains": [
+              {
+                "kind": "NamedNode",
+                "value": "https://example.org/k4/vocab/Station",
+                "language": ""
+              }
+            ],
+            "range": "http://www.w3.org/2001/XMLSchema#string",
+            "domain": "direct-match",
+            "status": "compatible-within-scope",
+            "counts": {
+              "empty": 0,
+              "valid": 1,
+              "invalid": 0,
+              "unassessed": 0
+            },
+            "rowCount": 1,
+            "findings": [],
+            "reasons": [],
+            "assignmentsApplied": false,
+            "inferenceApplied": false
+          }
+        ],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "11",
+            "subjectIRI": "https://example.org/k4/station/11",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+          }
+        ],
+        "scope": "shared-named-child-over-included-source-occurrences",
+        "conflictingKeys": [],
+        "identityBinding": {
+          "schemaVersion": "sodpub-shared-child-identity-binding-1",
+          "childDefinition": {
+            "columnIndex": 1,
+            "iriPrefix": "https://example.org/k4/station/",
+            "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+            "classIRI": "https://example.org/k4/vocab/Station"
+          },
+          "identity": {
+            "schemaVersion": "sodpub-shared-child-identity-1",
+            "columnIndices": [
+              1
+            ],
+            "literalConflict": "reject"
+          },
+          "ancestors": [],
+          "scope": "included-source-occurrences",
+          "acrossModelMerging": false
+        }
+      },
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:06.514Z"
+    }
+  ]
+}

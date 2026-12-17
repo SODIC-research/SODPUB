@@ -1,0 +1,28 @@
+# API data ownership implementation, 2026-10-20
+
+Source scope: enforce the previously assumed one cooperating API per data directory, coordinate API startup/shutdown and retain explicit maintenance recovery. Software remains **1.144.2 / Unreleased**. No API, listener, worker, Docker service, ownership CLI, account or existing dataset processing was started during implementation. No real owner/maintenance claim was acquired/recovered, no retained user state was changed and no broker, portal or database operation was performed. There was no release, commit or push.
+
+Implemented:
+
+- Shared owner/runtime observation contracts. Acquire an exclusive owner file under a short exclusive maintenance gate before authentication initialization, job recovery, post-processing journals, monitoring or audit writers. Resolve configured volume aliases first and refuse an existing/invalid claim. There is no local-mode bypass, automatic expiry, clock/PID-based takeover or distributed lease.
+- Recheck unchanged owner bytes on ordinary requests and a two-second timer. Latch claim loss, stop new domain handlers and queue dispatch, retain independent authenticated diagnostics and return unhealthy status without exposing process/host details through public health. A restored file does not automatically reactivate a stopped API.
+- Track asynchronous route/error-handler promises and callback middleware lifetime separately from client response disconnection. Stop later domain-handler admission using original request paths so mounted authentication middleware still permits diagnostics. Wrap multipart parser completion and dispose ordinary completed temporary uploads when shutdown prevents job admission. Wait for existing producers/handlers before final statistics/audit closure and claim release; uncertain cleanup retains operational ownership state.
+- Register termination handling while asynchronous startup is pending. Avoid opening a listener if stopping was already requested, share one shutdown promise, handle listener failure and retain a referenced shutdown deadline. Default server timeout is 30 seconds, bounded configuration is documented, and base Compose now grants 35 seconds. Existing writers may complete; shutdown does not invent rollback or successful outcomes.
+- Add offline read-only inspection and exact-inspection recovery with a caller-selected UUID, asserted operator/rationale and explicit all-processes-stopped confirmation. Preserve original bounded claim/gate bytes in a prepared receipt before removal; retain final recovered state separately. Same-host possibly live/inaccessible PIDs refuse recovery, without treating another hostname or a missing PID as evidence that all writers stopped. No HTTP recovery, startup deletion, automatic replay or receipt purge.
+- Add bilingual ownership service labels and a separate diagnostic dashboard panel that can still refresh when the general snapshot fails. Preserve automatic/manual refresh and mark old/unconfirmed observations accordingly. Add typed OpenAPI/session-independent diagnostic contracts, operating examples and updates to the root README, changelog, architecture/status and recovery guides. No dependency, npm script, package version, license or maintainer metadata was changed.
+
+Completed verification:
+
+| Command/action | Result |
+| --- | --- |
+| `npm.cmd run build -w @sodpub/core` | Passed with the shared ownership contracts. |
+| `npm.cmd run api:openapi` | Passed; rebuilt core/API and generated the ownership operation, record and observation schemas. |
+| `npm.cmd run build -w @sodpub/api` | Passed after final callback/upload tracking, mounted diagnostic paths, startup signal handling and shutdown changes. |
+| `npm.cmd run typecheck -w @sodpub/frontend` | Passed with independent ownership diagnostics and localized service labels. |
+| `npm.cmd run build -w @sodpub/frontend` | Passed after final frontend changes; 183 modules, entry chunk 531.68 kB and lazy service dashboard chunk 28.47 kB. The existing Vite warning for chunks above 500 kB remains. |
+| `npm.cmd run build -w @sodpub/worker` | Passed against the updated core. |
+| Generated JSON/source inspection | Ownership GET resolves to its typed schema with held/closing/lost/released states. All five workspace versions remain 1.144.2. Recovery/startup commands appear only as source/documented operating actions and were not executed. |
+
+These checks consist of compilation, production builds, documentation generation and source/schema inspection. Functional, browser, multi-process, concurrency, API-behavior, credential/authorization, filesystem, signal/power-loss/restart, Docker, database and broker tests were neither added nor run, as requested. They do not establish actual mutual exclusion, complete shutdown, safe recovery, portable filesystem semantics or empirical effectiveness.
+
+Limits: cooperating current API binaries, one filesystem owner and ordinary exclusive-create/unlink semantics. Explicit offline recovery relies on all relevant processes actually being stopped, including when clearing a retained maintenance gate. External/older writers can bypass the protocol. Already running effects can continue while draining; unreturned background work must use its own registered lifecycle and is not automatically discovered by handler tracking. Stuck callback middleware can retain ownership until the shutdown deadline/forced stop. There is no distributed fencing, automatic stale-lock repair, external operator identity verification, certified retention or automatic cleanup of uncertain state. See [operation and recovery semantics](../architecture/api-data-ownership.md).

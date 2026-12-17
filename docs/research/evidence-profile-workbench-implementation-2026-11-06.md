@@ -1,0 +1,29 @@
+# Profile-aware workbench reports — 6 November 2026
+
+Status: Unreleased connected implementation; functional/browser verification deferred. This completes the frontend report-selection path of the [dataset/full evidence scope](../architecture/evidence-profiles.md). The original [profile implementation record](evidence-profiles-implementation-2026-11-06.md) retains the writer/request/replay changes and their distinct compilation/static observations.
+
+## Connected behavior
+
+Source inspection after the profile increment found that the expert readiness/research views still requested development-reference bundles even when new dataset jobs intentionally omitted those files. The fixed report catalog now records the actual artifact directory used by each API reader, and classifies reference scope using the same pure profile-directory selection as the writers.
+
+Dataset scope supplies no request URL for two development-readiness reports (`frontend-readiness`, `maintainability`) and four research bundles under `api-router/`. Hooks remain in the same fixed order and number across job/profile/view transitions. Excluded cards remain visible with an explicit neutral omission label; they are neither read failures nor passed readiness checks. The evidence/readiness/research views show the selected scope and explanatory German/English text. Existing read-status accounting already excludes idle requests, so no new status is used as a success receipt.
+
+The integration, privacy, release and security report requests, runtime observations and original run log retain their previous demand conditions. Full/absent profiles retain all ten report selections. Generic API authorization, read/body/queue/context bounds, business schemas, CSV decisions, metadata/model/publication controls and original files are unchanged. A displayed generated research plan is not an empirical finding, survey comparison or authentic portal outcome.
+
+No API route, wire schema, root alias, dependency or Docker change is introduced. Existing API readers still report their actual read outcomes to direct clients; this increment only prevents the current frontend from requesting deliberately omitted bundles. Larger frontend chunks and broader UI/resource/runtime acceptance remain open.
+
+## Evidence and deferred work
+
+The previously restored development terminal was stopped with its supported `q` command and exit code 0. Native observations confirmed no Node processes, API/frontend listeners, owner, maintenance gate or restore barrier before editing. Immediate before copies and private static observations are retained under `data/implementation-evidence-profile-workbench-2026-11-06/`.
+
+Source-only TypeScript AST inspection matched all ten catalog artifact roots to the actual generic API route specifications and direct privacy/release readers. It retained all six original readiness and four research selections and their ordering; six selections use excluded reference directories. Both fixed maps retain one hook call site with profile-gated request URLs. This inspects syntax and literal metadata without importing or running product selection code. It does not establish hook scheduling, cancellation or browser behavior.
+
+The full `npm.cmd run build`, workspace `npm.cmd run check` and existing compiled API-specification exporter completed with exit code 0. Vite built 438 modules in 5.05 seconds, with a 985.01 kB entry chunk (279.10 kB gzip) and 714.08 kB insight chunk (165.81 kB gzip). The large-chunk warning remains; these compiler figures are not browser timing evidence.
+
+At **07:47:04 UTC**, raw filesystem/crypto inspection covered 3,784 distinct actual source/output files, 31 selected fingerprints and all four build manifests. Their common source identity was `56ff0076c1e92dafd305eb80aba3073d7aac2cec68d33cbc56c8629fb83caec7`, covering 1,229 source files / 14,855,944 bytes; the immediate delta was 1 added / 2 changed / 0 removed source files, all in the frontend. All recorded identity/group hashes, entries, totals and actual bytes matched. API/worker/monitor output bytes were unchanged; frontend asset bytes were checked through their output inventory. The six German/English profile-text keys matched, all inspected local links and API references resolved, and the generated OpenAPI bytes were unchanged, with no added/removed route or added/modified component.
+
+All six package versions remain 1.145.0. Package/lock, Docker/deployment files including `infra/docker/frontend.conf`, license/notice and the finalized ZIP remain unchanged; the ZIP retains SHA-256 `0466a908979e0674611da371b9c20da3a0bc57e3bfa1d4dfc16b9960d7cfa1c8`. No new report reader, frontend interaction, request-profile function, browser/API/replay/Node/Docker feature was executed as a test.
+
+Ordinary `npm.cmd run dev` was restored after another fresh native absence observation. At **07:49:43 UTC**, control terminal `24122` owned coordinator PID 16992, API PID 5620 and frontend PID 18108, with owner ID `a70a1896-b102-481d-9af5-7000e70c715e`. Actual ancestry/listeners/ownership agreed; maintenance and restore barriers were absent. Exactly one GET each to existing `/health`, `/api/auth/config` and frontend `/` returned 200. This observes existing development readiness, not browser or profile acceptance. The supported stop handle is retained privately in `data/local-development/current.json`.
+
+During 23–30 November, verify old/default/full/dataset jobs across job/access/view transitions; confirm omitted requests stay absent, labels/counts remain distinct and retained domain reports still load with their original authorization/failure handling. Include abort/late-response behavior, dirty guarded refresh, initial incomplete jobs, retry/completion, restored old uploads and final manifest/checksum/package reading. The whole tool and scientific/portal verification remain open.

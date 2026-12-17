@@ -1,0 +1,11 @@
+@prefix org: <https://example.org/organization/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Synthetic documentation input, not an executed validation or study result.
+org:Organization a owl:Class ; owl:disjointWith org:Person .
+org:Agency a owl:Class ; rdfs:subClassOf org:Organization .
+org:Person a owl:Class .
+org:name a owl:DatatypeProperty ; rdfs:domain org:Organization ; rdfs:range xsd:string .
+_:note rdfs:label "Original organization vocabulary note"@en .

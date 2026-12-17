@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "sodpub-nested-resource-template-1",
+  "definition": {
+    "key": "reference-system",
+    "propertyIRI": "https://example.org/sodpub/nested#hasReferenceSystem",
+    "classIRI": "https://example.org/sodpub/nested#ReferenceSystem",
+    "iriPrefix": "https://example.org/reference-systems/",
+    "assignments": [
+      { "columnIndex": 6, "propertyIRI": "https://example.org/sodpub/nested#crsCode", "valuePolicy": { "required": true, "allowedValues": ["EPSG:4326"] } }
+    ],
+    "parentKey": "geolocation"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "checks": {
+    "input": true,
+    "dependencies": true,
+    "retainedReportAndShapes": true,
+    "expectedCounts": true,
+    "expectedConformance": true,
+    "targetedConstraints": true,
+    "conformanceEqual": true,
+    "countsEqual": true,
+    "nativeInputHashesVerified": true,
+    "exitSemantics": true
+  },
+  "originalMatches": {
+    "found": [
+      "description",
+      "title",
+      "versionInfo"
+    ],
+    "matched": true
+  },
+  "replayMatches": {
+    "found": [
+      "description",
+      "title",
+      "versionInfo"
+    ],
+    "matched": true
+  },
+  "rawOrderedFindingsEqual": true,
+  "rawFindingMultisetsEqual": true,
+  "normalizedCompleteFindingsEqual": true,
+  "normalizedOriginal": [
+    {
+      "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+      "focusNode": {
+        "termType": "NamedNode",
+        "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+      },
+      "messages": [
+        {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": "",
+          "termType": "Literal",
+          "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden."
+        }
+      ],
+      "path": {
+        "termType": "NamedNode",
+        "value": "http://www.w3.org/2002/07/owl#versionInfo"
+      },
+      "severity": "http://www.w3.org/ns/shacl#Warning",
+      "sourceShape": {
+        "maxCount": 0,
+        "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+        "path": "http://www.w3.org/2002/07/owl#versionInfo",
+        "termType": "ResolvedPropertyShape"
+      },
+      "value": null
+    },
+    {
+      "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+      "focusNode": {
+        "termType": "NamedNode",
+        "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+      },
+      "messages": [
+        {
+          "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "language": "de",
+          "termType": "Literal",
+          "value": "dcat:Dataset: dcterms:description MUSS MINDESTEN einmal vorkommen."
+        }
+      ],
+      "path": {
+        "termType": "NamedNode",
+        "value": "http://purl.org/dc/terms/description"
+      },
+      "severity": "http://www.w3.org/ns/shacl#Violation",
+      "sourceShape": {
+        "termType": "NamedNode",
+        "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6"
+      },
+      "value": null
+    },
+    {
+      "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+      "focusNode": {
+        "termType": "NamedNode",
+        "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+      },
+      "messages": [
+        {
+          "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "language": "de",
+          "termType": "Literal",
+          "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen."
+        }
+      ],
+      "path": {
+        "termType": "NamedNode",
+        "value": "http://purl.org/dc/terms/title"
+      },
+      "severity": "http://www.w3.org/ns/shacl#Violation",
+      "sourceShape": {
+        "termType": "NamedNode",
+        "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+      },
+      "value": null
+    }
+  ],
+  "normalizedReplay": [
+    {
+      "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+      "focusNode": {
+        "termType": "NamedNode",
+        "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+      },
+      "messages": [
+        {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": "",
+          "termType": "Literal",
+          "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden."
+        }
+      ],
+      "path": {
+        "termType": "NamedNode",
+        "value": "http://www.w3.org/2002/07/owl#versionInfo"
+      },
+      "severity": "http://www.w3.org/ns/shacl#Warning",
+      "sourceShape": {
+        "maxCount": 0,
+        "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+        "path": "http://www.w3.org/2002/07/owl#versionInfo",
+        "termType": "ResolvedPropertyShape"
+      },
+      "value": null
+    },
+    {
+      "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+      "focusNode": {
+        "termType": "NamedNode",
+        "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+      },
+      "messages": [
+        {
+          "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "language": "de",
+          "termType": "Literal",
+          "value": "dcat:Dataset: dcterms:description MUSS MINDESTEN einmal vorkommen."
+        }
+      ],
+      "path": {
+        "termType": "NamedNode",
+        "value": "http://purl.org/dc/terms/description"
+      },
+      "severity": "http://www.w3.org/ns/shacl#Violation",
+      "sourceShape": {
+        "termType": "NamedNode",
+        "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6"
+      },
+      "value": null
+    },
+    {
+      "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+      "focusNode": {
+        "termType": "NamedNode",
+        "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+      },
+      "messages": [
+        {
+          "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "language": "de",
+          "termType": "Literal",
+          "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen."
+        }
+      ],
+      "path": {
+        "termType": "NamedNode",
+        "value": "http://purl.org/dc/terms/title"
+      },
+      "severity": "http://www.w3.org/ns/shacl#Violation",
+      "sourceShape": {
+        "termType": "NamedNode",
+        "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+      },
+      "value": null
+    }
+  ]
+}

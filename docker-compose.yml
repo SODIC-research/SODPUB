@@ -1,0 +1,145 @@
+services:
+  # Independent observer: no API dependency, data volume, repair or credentials.
+  monitor:
+    image: ${SODPUB_STATUS_IMAGE:-sodpub-monitor:1.145.0}
+    build:
+      context: .
+      dockerfile: services/monitor/Dockerfile
+    profiles: [monitor]
+    environment:
+      SODPUB_STATUS_HOST: 0.0.0.0
+      SODPUB_STATUS_PORT: "5174"
+      SODPUB_STATUS_KEY: ${SODPUB_STATUS_KEY:-}
+      SODPUB_STATUS_CONFIG: /app/services/monitor/config/active.json
+    init: true
+    read_only: true
+    stop_grace_period: 10s
+    ports:
+      - "127.0.0.1:${SODPUB_STATUS_PORT:-5174}:5174"
+    volumes:
+      - "${SODPUB_STATUS_CONFIG_FILE:-./services/monitor/config/docker.json}:/app/services/monitor/config/active.json:ro"
+
+  api:
+    image: ${SODPUB_API_IMAGE:-sodpub-api:1.145.0}
+    build: &api-build
+      context: .
+      dockerfile: services/api/Dockerfile
+    environment:
+      SODPUB_DATA_DIR: /app/data
+      SODPUB_AUTO_APPROVE: "false"
+      SODPUB_DCAT_PROFILE_CACHE: /app/profiles/dcat-ap-de-3.0
+      SODPUB_PUBLIC_BASE_URL: http://localhost:${SODPUB_FRONTEND_PORT:-5173}
+      SODPUB_FRONTEND_HEALTH_URL: http://frontend:8080/healthz
+      SODPUB_MONITOR_INTERVAL_MS: ${SODPUB_MONITOR_INTERVAL_MS:-15000}
+      SODPUB_SHUTDOWN_TIMEOUT_MS: ${SODPUB_SHUTDOWN_TIMEOUT_MS:-30000}
+      SODPUB_AUDIT_MAX_MB: ${SODPUB_AUDIT_MAX_MB:-512}
+    init: true
+    # Allow API requests, local queues and audit writes to drain before ownership is released.
+    stop_grace_period: 35s
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777,size=128m
+    ports:
+      - "127.0.0.1:${SODPUB_API_PORT:-8080}:8080"
+    volumes:
+      - sodpub-data:/app/data
+      - sodpub-profiles:/app/profiles:ro
+
+  # Explicit setup only; normal API requests never download validation profiles.
+  profile-init:
+    image: ${SODPUB_API_IMAGE:-sodpub-api:1.145.0}
+    build: *api-build
+    command: ["node", "scripts/fetchDcatProfile.mjs", "/app/profiles/dcat-ap-de-3.0"]
+    profiles: [setup]
+    read_only: true
+    volumes:
+      - sodpub-profiles:/app/profiles
+
+  frontend:
+    image: ${SODPUB_FRONTEND_IMAGE:-sodpub-frontend:1.145.0}
+    build:
+      context: .
+      dockerfile: apps/frontend/Dockerfile
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777,size=128m
+    ports:
+      - "127.0.0.1:${SODPUB_FRONTEND_PORT:-5173}:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:16-alpine@sha256:3c5c8892d184f738f4fe282d14ddaa613a38f00f4189d2d94725ebe6f2909ddb
+    profiles: [audit]
+    environment:
+      POSTGRES_DB: sodpub
+      POSTGRES_USER: sodpub
+      POSTGRES_PASSWORD: sodpub
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sodpub -d sodpub"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - sodpub-postgres:/var/lib/postgresql/data
+
+  minio:
+    # Historical local fixture; upstream is archived. Not a maintained deployment baseline.
+    # Build verified upstream GitHub assets; Quay and Docker Hub no longer serve this image.
+    image: sodpub-minio:RELEASE.2025-01-20T14-49-07Z
+    build:
+      context: ./infra/docker/minio
+    pull_policy: build
+    profiles: [integrations]
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: sodpub
+      MINIO_ROOT_PASSWORD: sodpub-secret
+    ports:
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:9001:9001"
+    volumes:
+      - sodpub-minio:/data
+
+  neo4j:
+    image: neo4j:5-community@sha256:3388e05ee53c8313d01acdf33e63ad175af95a92226dc8551160564439ce2c8c
+    profiles: [integrations]
+    environment:
+      NEO4J_AUTH: neo4j/sodpub-secret
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    volumes:
+      - sodpub-neo4j:/data
+
+  worker:
+    image: ${SODPUB_WORKER_IMAGE:-sodpub-worker:1.145.0}
+    build:
+      context: .
+      dockerfile: services/worker/Dockerfile
+    environment:
+      SODPUB_WORKER_MODE: contract
+      ZEEBE_ADDRESS: zeebe:26500
+    profiles:
+      - camunda
+
+  zeebe:
+    image: camunda/zeebe:8.5.8@sha256:12c2142139f03026ebb5c5f10a56c1c59699df23cd30134ced9d2aa43a21c4ef
+    environment:
+      ZEEBE_BROKER_GATEWAY_SECURITY_AUTHENTICATION_MODE: none
+    ports:
+      - "127.0.0.1:26500:26500"
+      - "127.0.0.1:9600:9600"
+    profiles:
+      - camunda
+    volumes:
+      - sodpub-zeebe:/usr/local/zeebe/data
+
+volumes:
+  sodpub-data:
+  sodpub-profiles:
+  sodpub-postgres:
+  sodpub-minio:
+  sodpub-neo4j:
+  sodpub-zeebe:

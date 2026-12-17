@@ -1,0 +1,8 @@
+@prefix ex: <https://example.org/sodpub/temporal#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Record a owl:Class ; rdfs:label "Temporal record"@en .
+ex:observedAt a owl:DatatypeProperty ; rdfs:domain ex:Record ; rdfs:range xsd:dateTime .
+ex:openingTime a owl:DatatypeProperty ; rdfs:domain ex:Record ; rdfs:range xsd:time .

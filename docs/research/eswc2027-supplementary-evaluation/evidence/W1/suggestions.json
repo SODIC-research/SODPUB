@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "chg_000001",
+    "rowIndex": null,
+    "column": "STATIONS_ID",
+    "oldValue": "STATIONS_ID",
+    "newValue": "stations_id",
+    "rule": "header.normalized_snake_case",
+    "confidence": 0.98,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "header.normalized_snake_case"
+    ],
+    "rationale": "Proposed rules: header.normalized_snake_case"
+  },
+  {
+    "id": "chg_000002",
+    "rowIndex": null,
+    "column": "MESS_DATUM",
+    "oldValue": "MESS_DATUM",
+    "newValue": "mess_datum",
+    "rule": "header.normalized_snake_case",
+    "confidence": 0.98,
+    "accepted": false,
+    "columnIndex": 2,
+    "columnTitle": "MESS_DATUM",
+    "rules": [
+      "header.normalized_snake_case"
+    ],
+    "rationale": "Proposed rules: header.normalized_snake_case"
+  },
+  {
+    "id": "chg_000003",
+    "rowIndex": null,
+    "column": "QN_3",
+    "oldValue": "QN_3",
+    "newValue": "qn_3",
+    "rule": "header.normalized_snake_case",
+    "confidence": 0.98,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "header.normalized_snake_case"
+    ],
+    "rationale": "Proposed rules: header.normalized_snake_case"
+  },
+  {
+    "id": "chg_000004",
+    "rowIndex": null,
+    "column": "  FX",
+    "oldValue": "  FX",
+    "newValue": "fx",
+    "rule": "header.normalized_snake_case",
+    "confidence": 0.98,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "header.normalized_snake_case"
+    ],
+    "rationale": "Proposed rules: header.normalized_snake_case"
+  },
+  {
+    "id": "chg_000005",
+    "rowIndex": null,
+    "column": "  FM",
+    "oldValue": "  FM",
+    "newValue": "fm",
+    "rule": "header.normalized_snake_case",
+    "confidence": 0.98,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "header.normalized_snake_case"
+    ],
+    "rationale": "Proposed rules: header.normalized_snake_case"
+  },
+  {
+    "id": "chg_000006",
+    "rowIndex": 0,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000007",
+    "rowIndex": 0,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000008",
+    "rowIndex": 0,
+    "column": "  FX",
+    "oldValue": "  11.8",
+    "newValue": "11.8",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000009",
+    "rowIndex": 0,
+    "column": "  FM",
+    "oldValue": "   4.9",
+    "newValue": "4.9",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000010",
+    "rowIndex": 1,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000011",
+    "rowIndex": 1,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000012",
+    "rowIndex": 1,
+    "column": "  FX",
+    "oldValue": "  10.5",
+    "newValue": "10.5",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000013",
+    "rowIndex": 1,
+    "column": "  FM",
+    "oldValue": "   3.7",
+    "newValue": "3.7",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000014",
+    "rowIndex": 2,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000015",
+    "rowIndex": 2,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000016",
+    "rowIndex": 2,
+    "column": "  FX",
+    "oldValue": "   8.7",
+    "newValue": "8.7",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000017",
+    "rowIndex": 2,
+    "column": "  FM",
+    "oldValue": "   1.9",
+    "newValue": "1.9",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000018",
+    "rowIndex": 3,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000019",
+    "rowIndex": 3,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000020",
+    "rowIndex": 3,
+    "column": "  FX",
+    "oldValue": "  18.3",
+    "newValue": "18.3",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000021",
+    "rowIndex": 3,
+    "column": "  FM",
+    "oldValue": "   7.1",
+    "newValue": "7.1",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000022",
+    "rowIndex": 4,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000023",
+    "rowIndex": 4,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000024",
+    "rowIndex": 4,
+    "column": "  FX",
+    "oldValue": "   7.2",
+    "newValue": "7.2",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000025",
+    "rowIndex": 4,
+    "column": "  FM",
+    "oldValue": "   3.0",
+    "newValue": "3.0",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000026",
+    "rowIndex": 5,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000027",
+    "rowIndex": 5,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000028",
+    "rowIndex": 5,
+    "column": "  FX",
+    "oldValue": "   5.0",
+    "newValue": "5.0",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000029",
+    "rowIndex": 5,
+    "column": "  FM",
+    "oldValue": "   1.4",
+    "newValue": "1.4",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000030",
+    "rowIndex": 6,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000031",
+    "rowIndex": 6,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000032",
+    "rowIndex": 6,
+    "column": "  FX",
+    "oldValue": "  11.1",
+    "newValue": "11.1",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000033",
+    "rowIndex": 6,
+    "column": "  FM",
+    "oldValue": "   3.4",
+    "newValue": "3.4",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000034",
+    "rowIndex": 7,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000035",
+    "rowIndex": 7,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000036",
+    "rowIndex": 7,
+    "column": "  FX",
+    "oldValue": "  11.0",
+    "newValue": "11.0",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000037",
+    "rowIndex": 7,
+    "column": "  FM",
+    "oldValue": "   4.5",
+    "newValue": "4.5",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000038",
+    "rowIndex": 8,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000039",
+    "rowIndex": 8,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000040",
+    "rowIndex": 8,
+    "column": "  FX",
+    "oldValue": "   9.6",
+    "newValue": "9.6",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000041",
+    "rowIndex": 8,
+    "column": "  FM",
+    "oldValue": "   2.7",
+    "newValue": "2.7",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000042",
+    "rowIndex": 9,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000043",
+    "rowIndex": 9,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000044",
+    "rowIndex": 9,
+    "column": "  FX",
+    "oldValue": "   6.6",
+    "newValue": "6.6",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000045",
+    "rowIndex": 9,
+    "column": "  FM",
+    "oldValue": "   2.3",
+    "newValue": "2.3",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000046",
+    "rowIndex": 10,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000047",
+    "rowIndex": 10,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000048",
+    "rowIndex": 10,
+    "column": "  FX",
+    "oldValue": "   7.8",
+    "newValue": "7.8",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000049",
+    "rowIndex": 10,
+    "column": "  FM",
+    "oldValue": "   1.5",
+    "newValue": "1.5",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000050",
+    "rowIndex": 11,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000051",
+    "rowIndex": 11,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000052",
+    "rowIndex": 11,
+    "column": "  FX",
+    "oldValue": "  11.8",
+    "newValue": "11.8",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000053",
+    "rowIndex": 11,
+    "column": "  FM",
+    "oldValue": "   4.0",
+    "newValue": "4.0",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000054",
+    "rowIndex": 12,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000055",
+    "rowIndex": 12,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000056",
+    "rowIndex": 12,
+    "column": "  FX",
+    "oldValue": "   8.3",
+    "newValue": "8.3",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000057",
+    "rowIndex": 12,
+    "column": "  FM",
+    "oldValue": "   2.1",
+    "newValue": "2.1",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000058",
+    "rowIndex": 13,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000059",
+    "rowIndex": 13,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000060",
+    "rowIndex": 13,
+    "column": "  FX",
+    "oldValue": "   6.1",
+    "newValue": "6.1",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000061",
+    "rowIndex": 13,
+    "column": "  FM",
+    "oldValue": "   1.8",
+    "newValue": "1.8",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000062",
+    "rowIndex": 14,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000063",
+    "rowIndex": 14,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000064",
+    "rowIndex": 14,
+    "column": "  FX",
+    "oldValue": "  10.1",
+    "newValue": "10.1",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000065",
+    "rowIndex": 14,
+    "column": "  FM",
+    "oldValue": "   2.1",
+    "newValue": "2.1",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000066",
+    "rowIndex": 15,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000067",
+    "rowIndex": 15,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000068",
+    "rowIndex": 15,
+    "column": "  FX",
+    "oldValue": "   8.3",
+    "newValue": "8.3",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000069",
+    "rowIndex": 15,
+    "column": "  FM",
+    "oldValue": "   1.6",
+    "newValue": "1.6",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000070",
+    "rowIndex": 16,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000071",
+    "rowIndex": 16,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000072",
+    "rowIndex": 16,
+    "column": "  FX",
+    "oldValue": "  11.5",
+    "newValue": "11.5",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000073",
+    "rowIndex": 16,
+    "column": "  FM",
+    "oldValue": "   4.7",
+    "newValue": "4.7",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000074",
+    "rowIndex": 17,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000075",
+    "rowIndex": 17,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000076",
+    "rowIndex": 17,
+    "column": "  FX",
+    "oldValue": "   7.0",
+    "newValue": "7.0",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000077",
+    "rowIndex": 17,
+    "column": "  FM",
+    "oldValue": "   3.2",
+    "newValue": "3.2",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000078",
+    "rowIndex": 18,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000079",
+    "rowIndex": 18,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000080",
+    "rowIndex": 18,
+    "column": "  FX",
+    "oldValue": "  11.7",
+    "newValue": "11.7",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000081",
+    "rowIndex": 18,
+    "column": "  FM",
+    "oldValue": "   4.2",
+    "newValue": "4.2",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000082",
+    "rowIndex": 19,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000083",
+    "rowIndex": 19,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000084",
+    "rowIndex": 19,
+    "column": "  FX",
+    "oldValue": "   5.2",
+    "newValue": "5.2",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  },
+  {
+    "id": "chg_000085",
+    "rowIndex": 19,
+    "column": "  FM",
+    "oldValue": "   1.5",
+    "newValue": "1.5",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": false,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Proposed rules: value.trim_whitespace"
+  }
+]

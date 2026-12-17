@@ -1,0 +1,682 @@
+[
+  [
+    "chg_000001",
+    null,
+    1,
+    "STATIONS_ID",
+    "stations_id",
+    "header.normalized_snake_case"
+  ],
+  [
+    "chg_000002",
+    null,
+    2,
+    "MESS_DATUM",
+    "mess_datum",
+    "header.normalized_snake_case"
+  ],
+  [
+    "chg_000003",
+    null,
+    3,
+    "QN_3",
+    "qn_3",
+    "header.normalized_snake_case"
+  ],
+  [
+    "chg_000004",
+    null,
+    4,
+    "  FX",
+    "fx",
+    "header.normalized_snake_case"
+  ],
+  [
+    "chg_000005",
+    null,
+    5,
+    "  FM",
+    "fm",
+    "header.normalized_snake_case"
+  ],
+  [
+    "chg_000006",
+    0,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000007",
+    0,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000008",
+    0,
+    4,
+    "  11.8",
+    "11.8",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000009",
+    0,
+    5,
+    "   4.9",
+    "4.9",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000010",
+    1,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000011",
+    1,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000012",
+    1,
+    4,
+    "  10.5",
+    "10.5",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000013",
+    1,
+    5,
+    "   3.7",
+    "3.7",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000014",
+    2,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000015",
+    2,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000016",
+    2,
+    4,
+    "   8.7",
+    "8.7",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000017",
+    2,
+    5,
+    "   1.9",
+    "1.9",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000018",
+    3,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000019",
+    3,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000020",
+    3,
+    4,
+    "  18.3",
+    "18.3",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000021",
+    3,
+    5,
+    "   7.1",
+    "7.1",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000022",
+    4,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000023",
+    4,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000024",
+    4,
+    4,
+    "   7.2",
+    "7.2",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000025",
+    4,
+    5,
+    "   3.0",
+    "3.0",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000026",
+    5,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000027",
+    5,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000028",
+    5,
+    4,
+    "   5.0",
+    "5.0",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000029",
+    5,
+    5,
+    "   1.4",
+    "1.4",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000030",
+    6,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000031",
+    6,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000032",
+    6,
+    4,
+    "  11.1",
+    "11.1",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000033",
+    6,
+    5,
+    "   3.4",
+    "3.4",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000034",
+    7,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000035",
+    7,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000036",
+    7,
+    4,
+    "  11.0",
+    "11.0",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000037",
+    7,
+    5,
+    "   4.5",
+    "4.5",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000038",
+    8,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000039",
+    8,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000040",
+    8,
+    4,
+    "   9.6",
+    "9.6",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000041",
+    8,
+    5,
+    "   2.7",
+    "2.7",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000042",
+    9,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000043",
+    9,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000044",
+    9,
+    4,
+    "   6.6",
+    "6.6",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000045",
+    9,
+    5,
+    "   2.3",
+    "2.3",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000046",
+    10,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000047",
+    10,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000048",
+    10,
+    4,
+    "   7.8",
+    "7.8",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000049",
+    10,
+    5,
+    "   1.5",
+    "1.5",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000050",
+    11,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000051",
+    11,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000052",
+    11,
+    4,
+    "  11.8",
+    "11.8",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000053",
+    11,
+    5,
+    "   4.0",
+    "4.0",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000054",
+    12,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000055",
+    12,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000056",
+    12,
+    4,
+    "   8.3",
+    "8.3",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000057",
+    12,
+    5,
+    "   2.1",
+    "2.1",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000058",
+    13,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000059",
+    13,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000060",
+    13,
+    4,
+    "   6.1",
+    "6.1",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000061",
+    13,
+    5,
+    "   1.8",
+    "1.8",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000062",
+    14,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000063",
+    14,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000064",
+    14,
+    4,
+    "  10.1",
+    "10.1",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000065",
+    14,
+    5,
+    "   2.1",
+    "2.1",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000066",
+    15,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000067",
+    15,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000068",
+    15,
+    4,
+    "   8.3",
+    "8.3",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000069",
+    15,
+    5,
+    "   1.6",
+    "1.6",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000070",
+    16,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000071",
+    16,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000072",
+    16,
+    4,
+    "  11.5",
+    "11.5",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000073",
+    16,
+    5,
+    "   4.7",
+    "4.7",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000074",
+    17,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000075",
+    17,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000076",
+    17,
+    4,
+    "   7.0",
+    "7.0",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000077",
+    17,
+    5,
+    "   3.2",
+    "3.2",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000078",
+    18,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000079",
+    18,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000080",
+    18,
+    4,
+    "  11.7",
+    "11.7",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000081",
+    18,
+    5,
+    "   4.2",
+    "4.2",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000082",
+    19,
+    1,
+    "         11",
+    "11",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000083",
+    19,
+    3,
+    "   10",
+    "10",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000084",
+    19,
+    4,
+    "   5.2",
+    "5.2",
+    "value.trim_whitespace"
+  ],
+  [
+    "chg_000085",
+    19,
+    5,
+    "   1.5",
+    "1.5",
+    "value.trim_whitespace"
+  ]
+]

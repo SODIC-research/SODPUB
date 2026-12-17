@@ -1,0 +1,7 @@
+id,age,status,specialValue,relatedId
+001,18,active,alpha,002
+002,64.5,active,beta,001
+003,65,active,,
+004,21,inactive,,
+005,,active,,
+006,unknown,active,,

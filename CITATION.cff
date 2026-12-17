@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use SODPUB, please cite this software."
+title: "SODPUB: Semantic Open Data Publishing Framework"
+authors:
+  - family-names: Hahn
+    given-names: Florian
+version: 1.145.0
+license: Apache-2.0
+date-released: '2026-10-21'
+repository-code: "https://github.com/SODIC-research/SODPUB"
+url: "https://github.com/SODIC-research/SODPUB"
+abstract: "Research prototype for CSV improvement, reviewed semantic metadata and reproducible publication evidence. This source version is finalized locally; public release publication is a separate step."

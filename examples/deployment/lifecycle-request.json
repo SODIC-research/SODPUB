@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "sodpub-deployment-lifecycle-request-1",
+  "startup": {
+    "directory": "../../data/deployment-startup-2026-11-23",
+    "attemptSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "action": "stop",
+  "actor": "REPLACE_WITH_OPERATOR_NAME",
+  "rationale": "Stop the explicitly bound existing containers while leaving the independent monitor unchanged.",
+  "waitSeconds": 120,
+  "leaveMonitorUnchanged": true,
+  "bindings": [
+    { "service": "api", "containerId": "0000000000000000000000000000000000000000000000000000000000000001" },
+    { "service": "frontend", "containerId": "0000000000000000000000000000000000000000000000000000000000000002" }
+  ]
+}

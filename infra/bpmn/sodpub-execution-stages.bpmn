@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_SodpubStages" targetNamespace="https://sodpub.org/workflow/execution/v2">
+  <bpmn:message id="Message_Start" name="sodpub.pipeline.start.v2" />
+  <bpmn:message id="Message_Reviewed" name="sodpub.pipeline.reviewed.v2"><bpmn:extensionElements><zeebe:subscription correlationKey="= sodpubJobId + &quot;:&quot; + sodpubCorrelationToken" /></bpmn:extensionElements></bpmn:message>
+  <bpmn:process id="sodpub_reviewed_pipeline_v2" name="SODPUB eight-task reviewed pipeline" isExecutable="true">
+    <bpmn:documentation>Eight separately activated broker tasks invoke actual API-owned core computation with sealed handoffs. Review is retained before continuation. Initial archive completion does not approve metadata, privacy, freeze or portal transfer. No distributed computation ownership or independent broker trace is asserted.</bpmn:documentation>
+    <bpmn:startEvent id="Start" name="Retained upload">
+      <bpmn:outgoing>Flow_0</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="Start_Message" messageRef="Message_Start" />
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="precheck" name="Technical pre-check">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.precheck.v2" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_0</bpmn:incoming>
+      <bpmn:outgoing>Flow_1</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="profile" name="Dataset profiling">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.profile.v2" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_1</bpmn:incoming>
+      <bpmn:outgoing>Flow_2</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="validate" name="Validate source quality">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.validate.v2" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_2</bpmn:incoming>
+      <bpmn:outgoing>Flow_3</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="suggest" name="Retain suggestions">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.suggest.v2" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_3</bpmn:incoming>
+      <bpmn:outgoing>Flow_4</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:intermediateCatchEvent id="Review" name="Await retained review">
+      <bpmn:incoming>Flow_4</bpmn:incoming>
+      <bpmn:outgoing>Flow_5</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="Review_Message" messageRef="Message_Reviewed" />
+    </bpmn:intermediateCatchEvent>
+    <bpmn:serviceTask id="improve" name="Apply retained review">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.improve.v2" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_5</bpmn:incoming>
+      <bpmn:outgoing>Flow_6</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="metadata" name="Generate initial metadata">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.metadata.v2" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_6</bpmn:incoming>
+      <bpmn:outgoing>Flow_7</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="provenance" name="Generate provenance">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.provenance.v2" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_7</bpmn:incoming>
+      <bpmn:outgoing>Flow_8</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="report" name="Reports, evidence and initial ZIP">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.report.v2" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_8</bpmn:incoming>
+      <bpmn:outgoing>Flow_9</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="End" name="Initial package produced">
+      <bpmn:incoming>Flow_9</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_0" sourceRef="Start" targetRef="precheck" />
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="precheck" targetRef="profile" />
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="profile" targetRef="validate" />
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="validate" targetRef="suggest" />
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="suggest" targetRef="Review" />
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="Review" targetRef="improve" />
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="improve" targetRef="metadata" />
+    <bpmn:sequenceFlow id="Flow_7" sourceRef="metadata" targetRef="provenance" />
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="provenance" targetRef="report" />
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="report" targetRef="End" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_Stages"><bpmndi:BPMNPlane id="Plane_Stages" bpmnElement="sodpub_reviewed_pipeline_v2">
+    <bpmndi:BPMNShape id="Start_di" bpmnElement="Start"><dc:Bounds x="100" y="122" width="36" height="36" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="precheck_di" bpmnElement="precheck"><dc:Bounds x="300" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="profile_di" bpmnElement="profile"><dc:Bounds x="500" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="validate_di" bpmnElement="validate"><dc:Bounds x="700" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="suggest_di" bpmnElement="suggest"><dc:Bounds x="900" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Review_di" bpmnElement="Review"><dc:Bounds x="1100" y="122" width="36" height="36" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="improve_di" bpmnElement="improve"><dc:Bounds x="1300" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="metadata_di" bpmnElement="metadata"><dc:Bounds x="1500" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="provenance_di" bpmnElement="provenance"><dc:Bounds x="1700" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="report_di" bpmnElement="report"><dc:Bounds x="1900" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="End_di" bpmnElement="End"><dc:Bounds x="2100" y="122" width="36" height="36" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_0_di" bpmnElement="Flow_0"><di:waypoint x="136" y="140" /><di:waypoint x="300" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_1_di" bpmnElement="Flow_1"><di:waypoint x="450" y="140" /><di:waypoint x="500" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_2_di" bpmnElement="Flow_2"><di:waypoint x="650" y="140" /><di:waypoint x="700" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_3_di" bpmnElement="Flow_3"><di:waypoint x="850" y="140" /><di:waypoint x="900" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_4_di" bpmnElement="Flow_4"><di:waypoint x="1050" y="140" /><di:waypoint x="1100" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_5_di" bpmnElement="Flow_5"><di:waypoint x="1136" y="140" /><di:waypoint x="1300" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_6_di" bpmnElement="Flow_6"><di:waypoint x="1450" y="140" /><di:waypoint x="1500" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_7_di" bpmnElement="Flow_7"><di:waypoint x="1650" y="140" /><di:waypoint x="1700" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_8_di" bpmnElement="Flow_8"><di:waypoint x="1850" y="140" /><di:waypoint x="1900" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_9_di" bpmnElement="Flow_9"><di:waypoint x="2050" y="140" /><di:waypoint x="2100" y="140" /></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

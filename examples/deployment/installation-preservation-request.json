@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "sodpub-installation-preservation-request-1",
+  "deployment": {
+    "manifest": "../../data/deployment-observation-2026-11-23/capture.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "images": [
+    {
+      "imageId": "sha256:0000000000000000000000000000000000000000000000000000000000000001",
+      "source": {
+        "kind": "docker-save"
+      }
+    },
+    {
+      "imageId": "sha256:0000000000000000000000000000000000000000000000000000000000000002",
+      "source": {
+        "kind": "docker-save"
+      }
+    }
+  ],
+  "configurationFiles": [
+    {
+      "id": "compose-base",
+      "file": "../../docker-compose.yml",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "profileSnapshots": [],
+  "apiDataSnapshot": null,
+  "supplementaryFiles": [],
+  "mountReferences": [
+    {
+      "selectionId": "api",
+      "destination": "/app/data",
+      "retained": {
+        "kind": "uncovered",
+        "id": null
+      },
+      "note": "Replace this declaration with a pinned API-data snapshot when preserving installation data."
+    },
+    {
+      "selectionId": "api",
+      "destination": "/app/profiles",
+      "retained": {
+        "kind": "uncovered",
+        "id": null
+      },
+      "note": "Provide and reference the exact selected profile snapshot separately."
+    }
+  ],
+  "externalDependencies": [
+    {
+      "id": "publication-portal",
+      "disposition": "not-preserved",
+      "artifactId": null,
+      "note": "Review actual CKAN/piveau and other external dependencies for this installation."
+    }
+  ]
+}

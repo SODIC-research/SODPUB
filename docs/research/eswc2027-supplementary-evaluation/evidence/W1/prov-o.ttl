@@ -1,0 +1,691 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix sodpub: <https://example.org/sodpub/ontology#> .
+
+<https://example.org/sodpub/agent/sodpub> rdf:type prov:SoftwareAgent .
+<https://example.org/sodpub/agent/sodpub> rdfs:label "SODPUB" .
+<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> rdf:type prov:Entity .
+<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> rdfs:label "Original CSV dataset" .
+<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> rdf:type prov:Activity .
+<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> rdfs:label "SODPUB CSV improvement workflow" .
+<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> prov:used <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> prov:wasAssociatedWith <https://example.org/sodpub/agent/sodpub> .
+<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> prov:endedAtTime "2026-12-15T14:25:51.247Z"^^xsd:dateTime .
+<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/improved-csv> rdf:type prov:Entity .
+<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/improved-csv> rdfs:label "Improved CSV dataset" .
+<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/improved-csv> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/improved-csv> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:suggestionId "chg_000001" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:columnKey "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:columnTitle "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:targetKind "header" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:oldValue "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:newValue "stations_id" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> prov:value "stations_id" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> prov:value "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:ruleSequence _:n3-16 .
+_:n3-16 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:columnIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:confidence "0.98"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000001> sodpub:appliedRule <https://example.org/sodpub/rule/header.normalized_snake_case> .
+_:n3-16 rdf:_1 <https://example.org/sodpub/rule/header.normalized_snake_case> .
+<https://example.org/sodpub/rule/header.normalized_snake_case> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/header.normalized_snake_case> dcterms:identifier "header.normalized_snake_case" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:suggestionId "chg_000004" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:columnKey "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:columnTitle "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:targetKind "header" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:oldValue "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:newValue "fx" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> prov:value "fx" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> prov:value "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:ruleSequence _:n3-17 .
+_:n3-17 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:columnIndex 4 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:confidence "0.98"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000004> sodpub:appliedRule <https://example.org/sodpub/rule/header.normalized_snake_case> .
+_:n3-17 rdf:_1 <https://example.org/sodpub/rule/header.normalized_snake_case> .
+<https://example.org/sodpub/rule/header.normalized_snake_case> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/header.normalized_snake_case> dcterms:identifier "header.normalized_snake_case" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:suggestionId "chg_000007" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnKey "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnTitle "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:oldValue "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:newValue "10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:value "10" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:value "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:ruleSequence _:n3-18 .
+_:n3-18 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnIndex 3 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:rowIndex 0 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-18 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:suggestionId "chg_000010" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:columnKey "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:columnTitle "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:oldValue "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:newValue "11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> prov:value "11" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> prov:value "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:ruleSequence _:n3-19 .
+_:n3-19 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:columnIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:rowIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000010> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-19 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:suggestionId "chg_000013" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:columnKey "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:columnTitle "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:oldValue "   3.7" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:newValue "3.7" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> prov:value "3.7" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> prov:value "   3.7" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:ruleSequence _:n3-20 .
+_:n3-20 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:columnIndex 5 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:rowIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000013> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-20 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:suggestionId "chg_000016" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:columnKey "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:columnTitle "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:oldValue "   8.7" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:newValue "8.7" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> prov:value "8.7" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> prov:value "   8.7" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:ruleSequence _:n3-21 .
+_:n3-21 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:columnIndex 4 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:rowIndex 2 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000016> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-21 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:suggestionId "chg_000019" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:columnKey "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:columnTitle "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:oldValue "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:newValue "10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> prov:value "10" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> prov:value "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:ruleSequence _:n3-22 .
+_:n3-22 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:columnIndex 3 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:rowIndex 3 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000019> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-22 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:suggestionId "chg_000022" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:columnKey "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:columnTitle "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:oldValue "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:newValue "11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> prov:value "11" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> prov:value "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:ruleSequence _:n3-23 .
+_:n3-23 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:columnIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:rowIndex 4 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000022> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-23 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:suggestionId "chg_000025" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:columnKey "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:columnTitle "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:oldValue "   3.0" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:newValue "3.0" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> prov:value "3.0" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> prov:value "   3.0" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:ruleSequence _:n3-24 .
+_:n3-24 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:columnIndex 5 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:rowIndex 4 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000025> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-24 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:suggestionId "chg_000028" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:columnKey "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:columnTitle "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:oldValue "   5.0" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:newValue "5.0" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> prov:value "5.0" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> prov:value "   5.0" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:ruleSequence _:n3-25 .
+_:n3-25 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:columnIndex 4 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:rowIndex 5 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000028> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-25 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:suggestionId "chg_000031" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:columnKey "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:columnTitle "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:oldValue "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:newValue "10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> prov:value "10" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> prov:value "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:ruleSequence _:n3-26 .
+_:n3-26 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:columnIndex 3 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:rowIndex 6 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000031> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-26 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:suggestionId "chg_000034" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:columnKey "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:columnTitle "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:oldValue "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:newValue "11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> prov:value "11" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> prov:value "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:ruleSequence _:n3-27 .
+_:n3-27 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:columnIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:rowIndex 7 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000034> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-27 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:suggestionId "chg_000037" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:columnKey "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:columnTitle "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:oldValue "   4.5" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:newValue "4.5" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> prov:value "4.5" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> prov:value "   4.5" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:ruleSequence _:n3-28 .
+_:n3-28 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:columnIndex 5 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:rowIndex 7 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000037> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-28 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:suggestionId "chg_000040" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:columnKey "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:columnTitle "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:oldValue "   9.6" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:newValue "9.6" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> prov:value "9.6" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> prov:value "   9.6" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:ruleSequence _:n3-29 .
+_:n3-29 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:columnIndex 4 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:rowIndex 8 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000040> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-29 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:suggestionId "chg_000043" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:columnKey "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:columnTitle "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:oldValue "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:newValue "10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> prov:value "10" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> prov:value "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:ruleSequence _:n3-30 .
+_:n3-30 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:columnIndex 3 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:rowIndex 9 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000043> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-30 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:suggestionId "chg_000046" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:columnKey "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:columnTitle "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:oldValue "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:newValue "11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> prov:value "11" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> prov:value "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:ruleSequence _:n3-31 .
+_:n3-31 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:columnIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:rowIndex 10 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000046> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-31 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:suggestionId "chg_000049" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:columnKey "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:columnTitle "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:oldValue "   1.5" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:newValue "1.5" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> prov:value "1.5" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> prov:value "   1.5" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:ruleSequence _:n3-32 .
+_:n3-32 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:columnIndex 5 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:rowIndex 10 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000049> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-32 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:suggestionId "chg_000052" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:columnKey "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:columnTitle "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:oldValue "  11.8" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:newValue "11.8" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> prov:value "11.8" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> prov:value "  11.8" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:ruleSequence _:n3-33 .
+_:n3-33 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:columnIndex 4 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:rowIndex 11 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000052> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-33 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:suggestionId "chg_000055" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:columnKey "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:columnTitle "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:oldValue "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:newValue "10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> prov:value "10" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> prov:value "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:ruleSequence _:n3-34 .
+_:n3-34 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:columnIndex 3 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:rowIndex 12 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000055> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-34 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:suggestionId "chg_000058" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:columnKey "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:columnTitle "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:oldValue "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:newValue "11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> prov:value "11" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> prov:value "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:ruleSequence _:n3-35 .
+_:n3-35 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:columnIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:rowIndex 13 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000058> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-35 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:suggestionId "chg_000061" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:columnKey "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:columnTitle "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:oldValue "   1.8" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:newValue "1.8" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> prov:value "1.8" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> prov:value "   1.8" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:ruleSequence _:n3-36 .
+_:n3-36 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:columnIndex 5 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:rowIndex 13 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000061> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-36 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:suggestionId "chg_000064" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:columnKey "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:columnTitle "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:oldValue "  10.1" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:newValue "10.1" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> prov:value "10.1" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> prov:value "  10.1" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:ruleSequence _:n3-37 .
+_:n3-37 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:columnIndex 4 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:rowIndex 14 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000064> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-37 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:suggestionId "chg_000067" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:columnKey "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:columnTitle "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:oldValue "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:newValue "10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> prov:value "10" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> prov:value "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:ruleSequence _:n3-38 .
+_:n3-38 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:columnIndex 3 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:rowIndex 15 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000067> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-38 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:suggestionId "chg_000070" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:columnKey "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:columnTitle "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:oldValue "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:newValue "11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> prov:value "11" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> prov:value "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:ruleSequence _:n3-39 .
+_:n3-39 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:columnIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:rowIndex 16 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000070> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-39 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:suggestionId "chg_000073" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:columnKey "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:columnTitle "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:oldValue "   4.7" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:newValue "4.7" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> prov:value "4.7" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> prov:value "   4.7" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:ruleSequence _:n3-40 .
+_:n3-40 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:columnIndex 5 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:rowIndex 16 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000073> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-40 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:suggestionId "chg_000076" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:columnKey "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:columnTitle "  FX" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:oldValue "   7.0" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:newValue "7.0" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> prov:value "7.0" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> prov:value "   7.0" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:ruleSequence _:n3-41 .
+_:n3-41 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:columnIndex 4 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:rowIndex 17 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000076> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-41 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:suggestionId "chg_000079" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:columnKey "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:columnTitle "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:oldValue "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:newValue "10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> prov:value "10" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> prov:value "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:ruleSequence _:n3-42 .
+_:n3-42 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:columnIndex 3 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:rowIndex 18 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000079> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-42 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:suggestionId "chg_000082" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:columnKey "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:columnTitle "STATIONS_ID" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:oldValue "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:newValue "11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> prov:value "11" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> prov:value "         11" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:ruleSequence _:n3-43 .
+_:n3-43 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:columnIndex 1 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:rowIndex 19 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000082> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-43 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:suggestionId "chg_000085" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:columnKey "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:columnTitle "  FM" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:oldValue "   1.5" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:newValue "1.5" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> prov:value "1.5" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> prov:value "   1.5" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:ruleSequence _:n3-44 .
+_:n3-44 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:columnIndex 5 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:rowIndex 19 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000085> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-44 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .

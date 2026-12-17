@@ -1,0 +1,9 @@
+@prefix local: <https://example.org/administration/> .
+@prefix org: <https://example.org/organization/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Synthetic documentation input; this blank label is independent of the other file.
+local:MunicipalOffice a owl:Class ; owl:equivalentClass org:Agency .
+local:officeName a owl:DatatypeProperty ; rdfs:subPropertyOf org:name .
+_:note rdfs:label "Independent local alignment note"@en .

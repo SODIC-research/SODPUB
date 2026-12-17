@@ -1,0 +1,18 @@
+# Explicit operator profile catalog plus private credential environment file.
+# Docker Compose 2.30+ for literal credential values. Does not deploy portals.
+services:
+  api:
+    environment:
+      SODPUB_PORTAL_PROFILES_FILE: /run/sodpub/portal-profiles.json
+      SODPUB_PORTAL_MONITOR_ENABLED: ${SODPUB_PORTAL_MONITOR_ENABLED:-false}
+    env_file:
+      - path: ${SODPUB_PORTAL_CREDENTIALS_FILE_HOST:?Set an operator-owned private credential environment file}
+        required: true
+        format: raw
+    volumes:
+      - type: bind
+        source: ${SODPUB_PORTAL_PROFILES_FILE_HOST:?Set the operator-owned portal profile JSON file}
+        target: /run/sodpub/portal-profiles.json
+        read_only: true
+        bind:
+          create_host_path: false

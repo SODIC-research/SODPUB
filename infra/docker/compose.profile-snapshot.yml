@@ -1,0 +1,11 @@
+# Explicit offline setup only; the source directory must contain all locked assets.
+services:
+  profile-init:
+    command: ["node", "scripts/fetchDcatProfile.mjs", "/app/profiles/dcat-ap-de-3.0", "--from", "/profile-source"]
+    volumes:
+      - type: bind
+        source: ${SODPUB_PROFILE_SOURCE_DIR:?Set SODPUB_PROFILE_SOURCE_DIR to an absolute snapshot directory}
+        target: /profile-source
+        read_only: true
+        bind:
+          create_host_path: false

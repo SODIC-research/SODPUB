@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "sodpub-corpus-intake-1",
+  "candidateId": "K4",
+  "datasetId": "K4-dwd-00011-wind-2024",
+  "status": "awaiting-independent-assessment",
+  "license": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Deutscher Wetterdienst (DWD), Climate Data Center: Taegliche Stationsbeobachtungen, KL, Station 00011 Donaueschingen (Landeplatz).",
+    "changes": "Selected 2024 wind fields and 20 rows; added study row IDs; CSV serialization changed; original selected field strings and headers preserved."
+  },
+  "localSnapshotDirectory": "data/corpus-candidates/K4-dwd-2026-10-02",
+  "sourceCsv": "examples/datasets/evaluation-candidates/K4-dwd-wind-2024.csv",
+  "sourceCsvSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+  "selectionFile": "docs/research/corpus/K4-dwd-2024.selection.json",
+  "selectionSha256": "d1e58712e2148fc8159292a95eaac8bd374bf1ce699ee322b7da6aa9ceae23ef",
+  "downloads": [
+    {
+      "file": "description.pdf",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/BESCHREIBUNG_obsgermany-climate-daily-kl_de.pdf",
+      "retrievedAt": "2026-10-02T17:59:27.064Z",
+      "lastModified": "Mon, 10 Jun 2024 17:30:04 GMT",
+      "bytes": 34789,
+      "sha256": "668db6a3541ac99f576646d5b79bfc49d8dbee6bdd4ed265031795047b359451"
+    },
+    {
+      "file": "index.html",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/",
+      "retrievedAt": "2026-10-02T17:59:26.412Z",
+      "lastModified": null,
+      "bytes": 198319,
+      "sha256": "ac5b567a45c1533f192174116fff9f0147084f1e4f41d7fde68dfe688d5ba1da"
+    },
+    {
+      "file": "license.pdf",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/Nutzungsbedingungen_German.pdf",
+      "retrievedAt": "2026-10-02T17:59:27.118Z",
+      "lastModified": "Wed, 15 May 2024 15:05:20 GMT",
+      "bytes": 62317,
+      "sha256": "331abc4bc8d090e75f7fdf4e2c94a328f3b7e5d20f86a94e3d48eeb97a6d2db9"
+    },
+    {
+      "file": "stations.txt",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/KL_Tageswerte_Beschreibung_Stationen.txt",
+      "retrievedAt": "2026-10-02T17:59:27.028Z",
+      "lastModified": "Fri, 02 Oct 2026 09:00:09 GMT",
+      "bytes": 1388997,
+      "sha256": "93b07c16c59e8b65aad187a4dbdd5ffa80ff0bc4e5b996b57c63dbe7bc76ec9c"
+    },
+    {
+      "file": "tageswerte_KL_00011_19800901_20251231_hist.zip",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/tageswerte_KL_00011_19800901_20251231_hist.zip",
+      "retrievedAt": "2026-10-02T18:00:23.440Z",
+      "lastModified": "Wed, 17 Jun 2026 10:15:04 GMT",
+      "bytes": 97803,
+      "sha256": "c0f31c3f1ead211fc871e1b16b411833fc8f153fa07735412bf688e1639e28c3",
+      "stationId": "00011",
+      "stationLine": "00011 19800901 20261001            680     47.9736    8.5205 Donaueschingen (Landeplatz)              Baden-Württemberg                        Frei",
+      "rule": "Smallest numeric station ID whose station-list interval covers 2024; unique historical archive covering 2024."
+    }
+  ],
+  "extractedMembers": [
+    {
+      "file": "Metadaten_Stationsname_Betreibername_00011.html",
+      "bytes": 1431,
+      "sha256": "14699b3cecf1d1563e7bf11ecf35cea0f4b1ce41c22aae3728004783547f2029",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Stationsname_Betreibername_00011.txt",
+      "bytes": 211,
+      "sha256": "13379b5ccc4f7daf1be9bb7e6efa2723ea32e8b12cc18b87bb1eeb3f71dff369",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Parameter_klima_tag_00011.html",
+      "bytes": 5977,
+      "sha256": "72645e48d3196a18ae2fd9f8caec2a207df421180a2a2003a3c01192f15d899e",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Parameter_klima_tag_00011.txt",
+      "bytes": 2367,
+      "sha256": "e84260398c6189f053d6c9f6b9c5718774414037350b49a75eb73f369b6e601c",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Geraete_Windgeschwindigkeit_00011.html",
+      "bytes": 5670,
+      "sha256": "ecf7033ee99eaffb4374e04f8da9483d3d783f61b01d78033c5701da4f19720e",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Geraete_Windgeschwindigkeit_00011.txt",
+      "bytes": 1155,
+      "sha256": "fb35ed65ba81d293bf2b53137015ed8aaf7fdab6deaa8f6ce2841ae5fdd7daa7",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Geraete_Windspitze_Maximum_00011.html",
+      "bytes": 5670,
+      "sha256": "9132d33b94091b9d909f7b74ace2d28a457450462830e0c717a515ad49103c51",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Geraete_Windspitze_Maximum_00011.txt",
+      "bytes": 1155,
+      "sha256": "fb35ed65ba81d293bf2b53137015ed8aaf7fdab6deaa8f6ce2841ae5fdd7daa7",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Geographie_00011.txt",
+      "bytes": 325,
+      "sha256": "ec721690be0c9f8114e897c31fd5a6e40c5983e237b909bbbe439eb7769a040e",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Fehldaten_00011_19800901_20251231.html",
+      "bytes": 251531,
+      "sha256": "7525a6bd3882110fad4943f3bff88177538b5e5f05d58a69fedbe8b34ba3e734",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Fehldaten_00011_19800901_20251231.txt",
+      "bytes": 101103,
+      "sha256": "e99718dad6f077032a179e5f7849569bb57d7d99742664579ab714a680bc9aa2",
+      "matchesArchive": true
+    },
+    {
+      "file": "Metadaten_Fehlwerte_00011_19800901_20251231.txt",
+      "bytes": 100500,
+      "sha256": "862df82deddf7bf12b75cdf2e6df01b3c7cc9690702571b657bff8e5de5abb5d",
+      "matchesArchive": true
+    },
+    {
+      "file": "produkt_klima_tag_19800901_20251231_00011.txt",
+      "bytes": 1402538,
+      "sha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+      "matchesArchive": true
+    }
+  ],
+  "verification": {
+    "downloadReceiptsMatch": true,
+    "archiveMembersMatch": true,
+    "replayCsvAndManifestIdentical": true,
+    "selectedValuesMatchOriginal": true,
+    "eligibleRows": 366,
+    "selectedRows": 20,
+    "independentHumanRatings": false,
+    "sodpubSuggestionsInspected": false
+  },
+  "amendment": "Before sampling or mapper execution, replace the provisional QN_4/RSK/TMK/UPM fields with QN_3/FX/FM: selected station provides documented wind observations. Station selection rule unchanged."
+}

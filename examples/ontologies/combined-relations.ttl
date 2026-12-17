@@ -1,0 +1,7 @@
+@prefix ex: <https://example.org/sodpub/combined#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Record a owl:Class .
+ex:forward a owl:ObjectProperty ; rdfs:domain ex:Record ; rdfs:range ex:Record .
+ex:backward a owl:ObjectProperty ; rdfs:domain ex:Record ; rdfs:range ex:Record .

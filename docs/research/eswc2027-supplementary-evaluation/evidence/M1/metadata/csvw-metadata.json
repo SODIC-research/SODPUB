@@ -1,0 +1,88 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "url": "../improved/dataset_improved.csv",
+  "dialect": {
+    "delimiter": ";",
+    "header": true,
+    "encoding": "utf-8"
+  },
+  "tableSchema": {
+    "columns": [
+      {
+        "name": "study_row_id",
+        "titles": "study_row_id",
+        "datatype": "string",
+        "null": [
+          "",
+          "NA",
+          "N/A",
+          "null"
+        ],
+        "propertyUrl": "https://example.org/k4/vocab/studyRowId"
+      },
+      {
+        "name": "STATIONS_ID",
+        "titles": "STATIONS_ID",
+        "datatype": "integer",
+        "null": [
+          "",
+          "NA",
+          "N/A",
+          "null"
+        ]
+      },
+      {
+        "name": "MESS_DATUM",
+        "titles": "MESS_DATUM",
+        "datatype": "string",
+        "null": [
+          "",
+          "NA",
+          "N/A",
+          "null"
+        ],
+        "propertyUrl": "https://example.org/k4/vocab/referenceDateCode"
+      },
+      {
+        "name": "QN_3",
+        "titles": "QN_3",
+        "datatype": "string",
+        "null": [
+          "",
+          "NA",
+          "N/A",
+          "null"
+        ],
+        "propertyUrl": "https://example.org/k4/vocab/qualityCode"
+      },
+      {
+        "name": "  FX",
+        "titles": "  FX",
+        "datatype": "decimal",
+        "null": [
+          "",
+          "NA",
+          "N/A",
+          "null"
+        ]
+      },
+      {
+        "name": "  FM",
+        "titles": "  FM",
+        "datatype": "decimal",
+        "null": [
+          "",
+          "NA",
+          "N/A",
+          "null"
+        ]
+      }
+    ]
+  },
+  "notes": [
+    {
+      "type": "sodpub-job",
+      "value": "c06e50dc-f29b-4938-9b38-c5585eeda5a7"
+    }
+  ]
+}

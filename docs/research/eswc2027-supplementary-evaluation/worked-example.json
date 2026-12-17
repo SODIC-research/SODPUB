@@ -1,0 +1,675 @@
+{
+  "id": "W1",
+  "kind": "retrospective-extraction",
+  "primary": "data/eswc2027-resource-evaluation/2026-12-15-run-03",
+  "primaryPin": "5845f4ef253df96ceabcb6364acd199530c7cdbed527149e5c211d13e987321b",
+  "version": "1.145.0",
+  "sourceSha256": "e4afcd4c96841df9dbc1aa09546a635d1d08a3b47a177193d292a5e2ad6768b4",
+  "selection": "W1 uses retained data row 1 and proposals 7, 8, 9. Verify original, recorded and replayed cells, decisions, ChangeSet and exact PROV block.",
+  "dataset": {
+    "id": "K4",
+    "stem": "K4-dwd-2024",
+    "filename": "K4-dwd-wind-2024.csv",
+    "fields": 6,
+    "publisher": "Deutscher Wetterdienst",
+    "theme": "TECH",
+    "license": "http://dcat-ap.de/def/licenses/cc-by/4.0",
+    "selectedRows": 20,
+    "sourceRows": 12663,
+    "eligibleRows": 366,
+    "input": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+      "bytes": 1171,
+      "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+    },
+    "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+    "selection": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.selection.json",
+      "bytes": 6311,
+      "sha256": "d1e58712e2148fc8159292a95eaac8bd374bf1ce699ee322b7da6aa9ceae23ef"
+    },
+    "intake": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.intake.json",
+      "bytes": 6535,
+      "sha256": "bb94753704e051a49bb9742da262ff51c95f5f6dbed859d54ffc857f46e93214"
+    },
+    "ontology": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/ontology.ttl",
+      "bytes": 819,
+      "sha256": "9e6742dc9f482c69f3cdeda80fe9baf5886cb16684b7b49bc94448160714f5ce"
+    }
+  },
+  "sourceMember": {
+    "file": "produkt_klima_tag_19800901_20251231_00011.txt",
+    "bytes": 1402538,
+    "sha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+    "matchesArchive": true
+  },
+  "archive": {
+    "file": "tageswerte_KL_00011_19800901_20251231_hist.zip",
+    "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/tageswerte_KL_00011_19800901_20251231_hist.zip",
+    "retrievedAt": "2026-10-02T18:00:23.440Z",
+    "lastModified": "Wed, 17 Jun 2026 10:15:04 GMT",
+    "bytes": 97803,
+    "sha256": "c0f31c3f1ead211fc871e1b16b411833fc8f153fa07735412bf688e1639e28c3",
+    "stationId": "00011",
+    "stationLine": "00011 19800901 20261001            680     47.9736    8.5205 Donaueschingen (Landeplatz)              Baden-Württemberg                        Frei",
+    "rule": "Smallest numeric station ID whose station-list interval covers 2024; unique historical archive covering 2024."
+  },
+  "actor": "eswc2027-evaluation-harness",
+  "independentReview": false,
+  "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+  "submittedAt": "2026-12-15T14:25:49.725Z",
+  "submissionMode": "individual-or-bulk",
+  "ledgerMode": "human-review",
+  "ledgerGeneratedAt": "2026-12-15T14:25:50.914Z",
+  "originalHeader": "study_row_id;STATIONS_ID;MESS_DATUM;QN_3;  FX;  FM",
+  "originalRow": "K4-00011-11939;         11;20240107;   10;  11.8;   4.9",
+  "resultHeader": [
+    "study_row_id",
+    "stations_id",
+    "MESS_DATUM",
+    "QN_3",
+    "fx",
+    "  FM"
+  ],
+  "resultRow": [
+    "K4-00011-11939",
+    "         11",
+    "20240107",
+    "10",
+    "  11.8",
+    "   4.9"
+  ],
+  "sourcePosition": {
+    "outputRow": 1,
+    "studyRowId": "K4-00011-11939",
+    "originalDataRow": 11939,
+    "date": "20240107",
+    "selectionHash": "0ef2e317551eef686fdbc1e88b6c9ab702403a4b3c5811ce73e41d82b15d67d0"
+  },
+  "columnConvention": "Zero-based data row and column in K4. CSV line and field are one-based with header on line 1. Provider positions from the selection manifest.",
+  "rule": {
+    "id": "value.trim_whitespace",
+    "layer": "technical",
+    "title": "Trim surrounding whitespace",
+    "description": "Removes leading and trailing whitespace from cell values without changing the semantic value.",
+    "standardReference": "CSV normalization best practice",
+    "automationLevel": "automatic",
+    "riskLevel": "low"
+  },
+  "primaryE2Counts": {
+    "proposals": 85,
+    "actualModifications": 29,
+    "rejected": 28,
+    "acceptedNoops": 28,
+    "cellsMatch": true,
+    "provMatches": true,
+    "internalReviewMode": "human-review",
+    "independentDomainReview": false
+  },
+  "examples": [
+    {
+      "id": "chg_000007",
+      "classification": "applied",
+      "rowIndex": 0,
+      "columnIndex": 3,
+      "csvLine": 2,
+      "csvField": 4,
+      "sourceColumn": {
+        "field": "QN_3",
+        "sourceIndex": 2,
+        "preservedHeader": "QN_3"
+      },
+      "originalColumn": "QN_3",
+      "resultColumn": "QN_3",
+      "originalValue": "   10",
+      "proposedValue": "10",
+      "accepted": true,
+      "applied": true,
+      "actualValue": "10",
+      "replayedValue": "10",
+      "proposal": {
+        "id": "chg_000007",
+        "rowIndex": 0,
+        "column": "QN_3",
+        "oldValue": "   10",
+        "newValue": "10",
+        "rule": "value.trim_whitespace",
+        "confidence": 0.99,
+        "accepted": false,
+        "columnIndex": 3,
+        "columnTitle": "QN_3",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "rationale": "Proposed rules: value.trim_whitespace"
+      },
+      "submittedDecision": {
+        "suggestionId": "chg_000007",
+        "accepted": true,
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+      },
+      "recordedDecision": {
+        "suggestionId": "chg_000007",
+        "accepted": true,
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+        "newValue": "10",
+        "applied": true
+      },
+      "reviewLedgerEntry": {
+        "suggestionId": "chg_000007",
+        "rule": "value.trim_whitespace",
+        "rowIndex": 0,
+        "column": "QN_3",
+        "columnIndex": 3,
+        "columnTitle": "QN_3",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "oldValue": "   10",
+        "proposedNewValue": "10",
+        "finalNewValue": "10",
+        "accepted": true,
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+        "confidence": 0.99,
+        "valueEditedDuringReview": false
+      },
+      "reviewedSuggestion": {
+        "id": "chg_000007",
+        "rowIndex": 0,
+        "column": "QN_3",
+        "oldValue": "   10",
+        "newValue": "10",
+        "rule": "value.trim_whitespace",
+        "confidence": 0.99,
+        "accepted": true,
+        "columnIndex": 3,
+        "columnTitle": "QN_3",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+      },
+      "changeSetEntry": {
+        "id": "chg_000007",
+        "rowIndex": 0,
+        "column": "QN_3",
+        "oldValue": "   10",
+        "newValue": "10",
+        "rule": "value.trim_whitespace",
+        "confidence": 0.99,
+        "accepted": true,
+        "columnIndex": 3,
+        "columnTitle": "QN_3",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+      },
+      "provIdentifierLines": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "zeroBasedIndices": {
+        "proposal": 6,
+        "submission": 6,
+        "recordedDecision": 6,
+        "ledger": 6,
+        "reviewedSuggestion": 6,
+        "changeSet": 2,
+        "rule": 1
+      }
+    },
+    {
+      "id": "chg_000008",
+      "classification": "rejected",
+      "rowIndex": 0,
+      "columnIndex": 4,
+      "csvLine": 2,
+      "csvField": 5,
+      "sourceColumn": {
+        "field": "FX",
+        "sourceIndex": 3,
+        "preservedHeader": "  FX"
+      },
+      "originalColumn": "  FX",
+      "resultColumn": "fx",
+      "originalValue": "  11.8",
+      "proposedValue": "11.8",
+      "accepted": false,
+      "applied": false,
+      "actualValue": "  11.8",
+      "replayedValue": "  11.8",
+      "proposal": {
+        "id": "chg_000008",
+        "rowIndex": 0,
+        "column": "  FX",
+        "oldValue": "  11.8",
+        "newValue": "11.8",
+        "rule": "value.trim_whitespace",
+        "confidence": 0.99,
+        "accepted": false,
+        "columnIndex": 4,
+        "columnTitle": "  FX",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "rationale": "Proposed rules: value.trim_whitespace"
+      },
+      "submittedDecision": {
+        "suggestionId": "chg_000008",
+        "accepted": false,
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+      },
+      "recordedDecision": {
+        "suggestionId": "chg_000008",
+        "accepted": false,
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+        "newValue": "11.8",
+        "applied": false
+      },
+      "reviewLedgerEntry": {
+        "suggestionId": "chg_000008",
+        "rule": "value.trim_whitespace",
+        "rowIndex": 0,
+        "column": "  FX",
+        "columnIndex": 4,
+        "columnTitle": "  FX",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "oldValue": "  11.8",
+        "proposedNewValue": "11.8",
+        "finalNewValue": "11.8",
+        "accepted": false,
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+        "confidence": 0.99,
+        "valueEditedDuringReview": false
+      },
+      "reviewedSuggestion": {
+        "id": "chg_000008",
+        "rowIndex": 0,
+        "column": "  FX",
+        "oldValue": "  11.8",
+        "newValue": "11.8",
+        "rule": "value.trim_whitespace",
+        "confidence": 0.99,
+        "accepted": false,
+        "columnIndex": 4,
+        "columnTitle": "  FX",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+      },
+      "changeSetEntry": null,
+      "provIdentifierLines": [],
+      "zeroBasedIndices": {
+        "proposal": 7,
+        "submission": 7,
+        "recordedDecision": 7,
+        "ledger": 7,
+        "reviewedSuggestion": 7,
+        "changeSet": null,
+        "rule": 1
+      }
+    },
+    {
+      "id": "chg_000009",
+      "classification": "accepted-no-op",
+      "rowIndex": 0,
+      "columnIndex": 5,
+      "csvLine": 2,
+      "csvField": 6,
+      "sourceColumn": {
+        "field": "FM",
+        "sourceIndex": 4,
+        "preservedHeader": "  FM"
+      },
+      "originalColumn": "  FM",
+      "resultColumn": "  FM",
+      "originalValue": "   4.9",
+      "proposedValue": "4.9",
+      "accepted": true,
+      "applied": false,
+      "actualValue": "   4.9",
+      "replayedValue": "   4.9",
+      "proposal": {
+        "id": "chg_000009",
+        "rowIndex": 0,
+        "column": "  FM",
+        "oldValue": "   4.9",
+        "newValue": "4.9",
+        "rule": "value.trim_whitespace",
+        "confidence": 0.99,
+        "accepted": false,
+        "columnIndex": 5,
+        "columnTitle": "  FM",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "rationale": "Proposed rules: value.trim_whitespace"
+      },
+      "submittedDecision": {
+        "suggestionId": "chg_000009",
+        "accepted": true,
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+        "newValue": "   4.9"
+      },
+      "recordedDecision": {
+        "suggestionId": "chg_000009",
+        "accepted": true,
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+        "newValue": "   4.9",
+        "applied": false
+      },
+      "reviewLedgerEntry": {
+        "suggestionId": "chg_000009",
+        "rule": "value.trim_whitespace",
+        "rowIndex": 0,
+        "column": "  FM",
+        "columnIndex": 5,
+        "columnTitle": "  FM",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "oldValue": "   4.9",
+        "proposedNewValue": "4.9",
+        "finalNewValue": "   4.9",
+        "accepted": true,
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+        "confidence": 0.99,
+        "valueEditedDuringReview": true
+      },
+      "reviewedSuggestion": {
+        "id": "chg_000009",
+        "rowIndex": 0,
+        "column": "  FM",
+        "oldValue": "   4.9",
+        "newValue": "   4.9",
+        "rule": "value.trim_whitespace",
+        "confidence": 0.99,
+        "accepted": true,
+        "columnIndex": 5,
+        "columnTitle": "  FM",
+        "rules": [
+          "value.trim_whitespace"
+        ],
+        "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review"
+      },
+      "changeSetEntry": null,
+      "provIdentifierLines": [],
+      "zeroBasedIndices": {
+        "proposal": 8,
+        "submission": 8,
+        "recordedDecision": 8,
+        "ledger": 8,
+        "reviewedSuggestion": 8,
+        "changeSet": null,
+        "rule": 1
+      }
+    }
+  ],
+  "provO": {
+    "source": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/prov-o.ttl",
+      "bytes": 82334,
+      "sha256": "cfb0f4a5169d33f9cb9c9be1f1a29c6afee664aa30f6457d84306196344e7801"
+    },
+    "linesOneBased": [
+      71,
+      93
+    ],
+    "prefixes": "@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix dcterms: <http://purl.org/dc/terms/> .\n@prefix foaf: <http://xmlns.com/foaf/0.1/> .\n@prefix adms: <http://www.w3.org/ns/adms#> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix sodpub: <https://example.org/sodpub/ontology#> .",
+    "workflowContextLines1to26": "@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix dcterms: <http://purl.org/dc/terms/> .\n@prefix foaf: <http://xmlns.com/foaf/0.1/> .\n@prefix adms: <http://www.w3.org/ns/adms#> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix sodpub: <https://example.org/sodpub/ontology#> .\n\n<https://example.org/sodpub/agent/sodpub> rdf:type prov:SoftwareAgent .\n<https://example.org/sodpub/agent/sodpub> rdfs:label \"SODPUB\" .\n<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> rdf:type prov:Entity .\n<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> rdfs:label \"Original CSV dataset\" .\n<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> rdf:type prov:Activity .\n<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> rdfs:label \"SODPUB CSV improvement workflow\" .\n<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> prov:used <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .\n<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> prov:wasAssociatedWith <https://example.org/sodpub/agent/sodpub> .\n<https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> prov:endedAtTime \"2026-12-15T14:25:51.247Z\"^^xsd:dateTime .\n<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/improved-csv> rdf:type prov:Entity .\n<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/improved-csv> rdfs:label \"Improved CSV dataset\" .\n<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/improved-csv> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .\n<https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/improved-csv> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .",
+    "exactBlock": "<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> rdf:type prov:Entity .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:suggestionId \"chg_000007\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnKey \"QN_3\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnTitle \"QN_3\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:targetKind \"cell\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:oldValue \"   10\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:newValue \"10\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:value \"10\" .\n<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> rdf:type prov:Entity .\n<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .\n<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:value \"   10\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:ruleSequence _:n3-18 .\n_:n3-18 rdf:type rdf:Seq .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnIndex 3 .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:rowIndex 0 .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:rationale \"Prespecified technical evaluation; automated asserted actor, no independent domain judgment.\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:confidence \"0.99\"^^xsd:double .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .\n_:n3-18 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .\n<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .\n<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier \"value.trim_whitespace\" .",
+    "excerpt": "@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix dcterms: <http://purl.org/dc/terms/> .\n@prefix foaf: <http://xmlns.com/foaf/0.1/> .\n@prefix adms: <http://www.w3.org/ns/adms#> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix sodpub: <https://example.org/sodpub/ontology#> .\n\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> rdf:type prov:Entity .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:suggestionId \"chg_000007\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnKey \"QN_3\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnTitle \"QN_3\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:targetKind \"cell\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:oldValue \"   10\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:newValue \"10\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:value \"10\" .\n<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> rdf:type prov:Entity .\n<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .\n<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:value \"   10\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:ruleSequence _:n3-18 .\n_:n3-18 rdf:type rdf:Seq .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnIndex 3 .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:rowIndex 0 .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:rationale \"Prespecified technical evaluation; automated asserted actor, no independent domain judgment.\" .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:confidence \"0.99\"^^xsd:double .\n<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .\n_:n3-18 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .\n<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .\n<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier \"value.trim_whitespace\" .\n"
+  },
+  "sha256Pairs": {
+    "sourceCsv": {
+      "original": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/original/dataset.csv",
+        "bytes": 1171,
+        "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+      },
+      "replayed": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/original/dataset.csv",
+        "bytes": 1171,
+        "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+      },
+      "byteIdentical": true
+    },
+    "reviewedCsv": {
+      "original": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/improved/dataset_improved.csv",
+        "bytes": 1048,
+        "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+      },
+      "replayed": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/improved/dataset_improved.csv",
+        "bytes": 1048,
+        "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+      },
+      "byteIdentical": true
+    },
+    "reviewedSuggestions": {
+      "original": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/source-reviewed-suggestions.json",
+        "bytes": 29507,
+        "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+      },
+      "replayed": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/replay-reviewed-suggestions.json",
+        "bytes": 29507,
+        "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+      },
+      "byteIdentical": true
+    }
+  },
+  "originalReplayRecord": {
+    "schemaVersion": "sodpub-reviewed-replay-result-1",
+    "sourceJobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+    "replayJobId": "3a145fb2-5234-4a9a-817a-7168f8e2e9c3",
+    "manifestSha256": "fe76f85169b14fd6fe430af6010fd226a3caa569f47d4224ae6ddda3baff4b0d",
+    "softwareIdentitySha256": "cfbbc253d448e8062889c4c314a58e3080505d9c845bb16ca9c3c9304e0ca9cf",
+    "replaySoftwareIdentitySha256": "cfbbc253d448e8062889c4c314a58e3080505d9c845bb16ca9c3c9304e0ca9cf",
+    "originalRuntime": {
+      "node": "v24.14.0",
+      "platform": "win32",
+      "arch": "x64",
+      "timezone": "UTC",
+      "locale": "de-DE",
+      "dependencies": "lockfile-only-not-installed-bytes"
+    },
+    "replayRuntime": {
+      "node": "v24.14.0",
+      "platform": "win32",
+      "arch": "x64",
+      "timezone": "UTC",
+      "locale": "de-DE",
+      "dependencies": "lockfile-only-not-installed-bytes"
+    },
+    "runtimeMatches": true,
+    "startedAt": "2026-12-15T14:26:21.368Z",
+    "scope": "initial-csv-review-only",
+    "comparison": "improved-csv-and-reviewed-suggestions",
+    "finishedAt": "2026-12-15T14:26:28.099Z",
+    "status": "matched",
+    "csvMatches": true,
+    "reviewedSuggestionsMatch": true,
+    "expectedCsv": {
+      "bytes": 1048,
+      "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+    },
+    "actualCsv": {
+      "bytes": 1048,
+      "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+    },
+    "originalReviewedSuggestionsSha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c",
+    "replayReviewedSuggestionsSha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c",
+    "packageRelativePath": "3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output.zip",
+    "exclusions": [
+      "timestamps/job-identifiers",
+      "all-other-generated-artifact-equivalence",
+      "post-processing/reviews/publication",
+      "installed-dependency-byte-verification",
+      "empirical-effectiveness"
+    ]
+  },
+  "projectionMethod": "Exported product review projection on separately reread package proposals/decisions, checked against each retained protocol digest; not an independent review algorithm",
+  "evidence": [
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/protocol.json",
+      "bytes": 5039,
+      "sha256": "4d179986c5eb087c9f1d4f2f9e7fbafc598db1976c5e72b96b58e5f7269d64d8"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+      "bytes": 1171,
+      "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.selection.json",
+      "bytes": 6311,
+      "sha256": "d1e58712e2148fc8159292a95eaac8bd374bf1ce699ee322b7da6aa9ceae23ef"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.intake.json",
+      "bytes": 6535,
+      "sha256": "bb94753704e051a49bb9742da262ff51c95f5f6dbed859d54ffc857f46e93214"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.md",
+      "bytes": 8789,
+      "sha256": "1d2581d34d4acb14867485d398ea9d3c07b447eccceb735bb2f839286e23c879"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E1-K4-source-preservation.json",
+      "bytes": 1762,
+      "sha256": "06603ed83ff199a4aa08c613379e2b3b4f49cbc230d966d1b0c233e523e3b6b9"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E2-K4-decision-traceability.json",
+      "bytes": 2006,
+      "sha256": "c7aa4956111fe7bba8169f5d6a2ab983a499986a1b5ad6b3d07ca0a764361518"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E3-K4-reviewed-csv-replay.json",
+      "bytes": 6202,
+      "sha256": "b621dea55a7e3111c9f6fb07a6be9017583da1fd820db41a244156ff6531a84d"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/replay-result.json",
+      "bytes": 1905,
+      "sha256": "9354d1ba0ed44ca71043039951f319c4f217c2359e862d070e84c4c89d00b4ce"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/decisions.json",
+      "bytes": 15831,
+      "sha256": "7462374dc8f73d06220e9eb69ba6cac077bb806393562ba7da4d39e1df5b400a"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/source-reviewed-suggestions.json",
+      "bytes": 29507,
+      "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/replay-reviewed-suggestions.json",
+      "bytes": 29507,
+      "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/traceability-oracle.json",
+      "bytes": 6753,
+      "sha256": "9b9d3621f0c218e6a833ba8a18de675394d223694a46e717dbc03f5b3b9845aa"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/manifest.json",
+      "bytes": 123476,
+      "sha256": "ee5ae6c72228bd68af6b5c5f47da1601ceade1ac238c98125975ea9d84689910"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/original/dataset.csv",
+      "bytes": 1171,
+      "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/improved/dataset_improved.csv",
+      "bytes": 1048,
+      "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/reproducibility/reviewed-replay.json",
+      "bytes": 18096,
+      "sha256": "fe76f85169b14fd6fe430af6010fd226a3caa569f47d4224ae6ddda3baff4b0d"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/improved/dataset_improved.csv",
+      "bytes": 1048,
+      "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/original/dataset.csv",
+      "bytes": 1171,
+      "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/reproducibility/reviewed-replay.json",
+      "bytes": 18096,
+      "sha256": "dd96dd806c08f83e64455ab1926c34b59be56148761194c025215702d1a151cc"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/suggestions.json",
+      "bytes": 31559,
+      "sha256": "821aefdff024be651975b893adb432b9f8039d48d09d923bf5d53ddc6f8e6a8d"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decision-ledger.json",
+      "bytes": 46565,
+      "sha256": "c8836806b3112311e91b0939877a645d7d3fc452e2116b7e98ce7ab4ae949fe1"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/rule-catalog.json",
+      "bytes": 2066,
+      "sha256": "a5b6b614338e4c06d393e74fd06dfcb3267b2ed1e0dc09674119853f986fd124"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decisions.json",
+      "bytes": 19870,
+      "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/changeset.json",
+      "bytes": 12339,
+      "sha256": "d5a4c3af3165b1e0033da8e82633d94519a7040a54a75bae66ab6938cb3dd7f5"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/prov-o.ttl",
+      "bytes": 82334,
+      "sha256": "cfb0f4a5169d33f9cb9c9be1f1a29c6afee664aa30f6457d84306196344e7801"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-submission.json",
+      "bytes": 17451,
+      "sha256": "aa13b8e9f68f182a7c4102e38d8ba2af1723abdf58fe4d4e20522c0cc61ae821"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "sodpub-installation-materialization-request-1",
+  "preservation": {
+    "directory": "../../data/installation-preserved-2026-11-23",
+    "manifestSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "actor": "REPLACE_WITH_OPERATOR_NAME",
+  "rationale": "Prepare a new offline installation from the selected preserved inputs.",
+  "configurationTargets": [
+    { "id": "compose-base", "path": "configuration/docker-compose.yml" }
+  ],
+  "profileTargets": []
+}

@@ -1,0 +1,36 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix sodpub: <https://example.org/sodpub/ontology#> .
+
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> rdf:type prov:Entity .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasGeneratedBy <https://example.org/sodpub/run/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasDerivedFrom <https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:suggestionId "chg_000007" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnKey "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnTitle "QN_3" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:targetKind "cell" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:oldValue "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:newValue "10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:value "10" .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> rdf:type prov:Entity .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:wasDerivedFrom <https://example.org/sodpub/entity/cdafd83d-035a-4115-be33-34a2985bd2e6/original-csv> .
+<https://example.org/sodpub/source-value/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> prov:value "   10" .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:ruleSequence _:n3-18 .
+_:n3-18 rdf:type rdf:Seq .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:columnIndex 3 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:rowIndex 0 .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:rationale "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:confidence "0.99"^^xsd:double .
+<https://example.org/sodpub/change/cdafd83d-035a-4115-be33-34a2985bd2e6/chg_000007> sodpub:appliedRule <https://example.org/sodpub/rule/value.trim_whitespace> .
+_:n3-18 rdf:_1 <https://example.org/sodpub/rule/value.trim_whitespace> .
+<https://example.org/sodpub/rule/value.trim_whitespace> rdf:type prov:Plan .
+<https://example.org/sodpub/rule/value.trim_whitespace> dcterms:identifier "value.trim_whitespace" .

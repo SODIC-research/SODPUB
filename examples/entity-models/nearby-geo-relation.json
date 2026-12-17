@@ -1,0 +1,8 @@
+{
+  "key": "nearby-geo",
+  "sourceKey": "geolocation",
+  "targetKey": "geolocation",
+  "propertyIRI": "https://example.org/sodpub/nested#nearbyGeo",
+  "reference": { "mode": "columns", "columnIndices": [7] },
+  "referencePolicy": { "forbidSelfReferences": true, "acyclic": true }
+}

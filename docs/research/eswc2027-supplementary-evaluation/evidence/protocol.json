@@ -1,0 +1,203 @@
+{
+  "schema": "eswc2027-supplement-1",
+  "purpose": "One retrospective extraction W1 and five separate supplementary cases H0-H3 and M1. No pooling with the primary evaluation.",
+  "caseUnit": "One SHACL assessment and replay per input, one modeled export and recorded-software replay of all 20 K4 rows. Technical decisions only.",
+  "selection": "W1 uses retained data row 1 and proposals 7, 8, 9. Verify original, recorded and replayed cells, decisions, ChangeSet and exact PROV block.",
+  "review": "Separate isolated upload. Reject header and QN_3 proposals. Accept only the retained station and wind whitespace trims after matching all projected proposals. Preserve all remaining fields including YYYYMMDD.",
+  "conditions": {
+    "title": {
+      "nodeShape": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape",
+      "propertyShape": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9",
+      "path": "http://purl.org/dc/terms/title",
+      "component": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+      "severity": "http://www.w3.org/ns/shacl#Violation",
+      "count": 1,
+      "lines": [
+        "dcat-ap-SHACL.ttl:1453-1457",
+        "dcat-ap-SHACL-DE.ttl:661-663"
+      ]
+    },
+    "description": {
+      "nodeShape": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape",
+      "propertyShape": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6",
+      "path": "http://purl.org/dc/terms/description",
+      "component": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+      "severity": "http://www.w3.org/ns/shacl#Violation",
+      "count": 1,
+      "lines": [
+        "dcat-ap-SHACL.ttl:1315-1319",
+        "dcat-ap-SHACL-DE.ttl:585-587"
+      ]
+    },
+    "versionInfo": {
+      "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+      "propertyShape": null,
+      "path": "http://www.w3.org/2002/07/owl#versionInfo",
+      "component": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+      "severity": "http://www.w3.org/ns/shacl#Warning",
+      "count": 0,
+      "lines": [
+        "dcat-ap-de-deprecated.ttl:50-58"
+      ]
+    }
+  },
+  "design": [
+    {
+      "id": "H0",
+      "edit": "Unchanged K4 E5 assessment input",
+      "constraints": [],
+      "expected": {
+        "conforms": true,
+        "counts": {
+          "violations": 0,
+          "warnings": 0,
+          "info": 0
+        }
+      },
+      "focusNode": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "patch": [],
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H0/metadata/dcat-ap-de.ttl",
+        "bytes": 4271,
+        "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c"
+      },
+      "inputPackage": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H0"
+    },
+    {
+      "id": "H1",
+      "edit": "Remove only the dataset title",
+      "constraints": [
+        "title"
+      ],
+      "expected": {
+        "conforms": false,
+        "counts": {
+          "violations": 1,
+          "warnings": 0,
+          "info": 0
+        }
+      },
+      "focusNode": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "patch": [
+        {
+          "op": "remove",
+          "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:title \"Technical resource evaluation sample K4\" ."
+        }
+      ],
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1/metadata/dcat-ap-de.ttl",
+        "bytes": 4139,
+        "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9"
+      },
+      "inputPackage": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1"
+    },
+    {
+      "id": "H2",
+      "edit": "Add a controlled deprecated owl:versionInfo literal to the dataset",
+      "constraints": [
+        "versionInfo"
+      ],
+      "expected": {
+        "conforms": false,
+        "counts": {
+          "violations": 0,
+          "warnings": 1,
+          "info": 0
+        }
+      },
+      "focusNode": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "patch": [
+        {
+          "op": "add",
+          "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> <http://www.w3.org/2002/07/owl#versionInfo> \"controlled-test-marker\" ."
+        }
+      ],
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H2/metadata/dcat-ap-de.ttl",
+        "bytes": 4416,
+        "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339"
+      },
+      "inputPackage": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H2"
+    },
+    {
+      "id": "H3",
+      "edit": "Remove the dataset title and description and add the same deprecated literal",
+      "constraints": [
+        "title",
+        "description",
+        "versionInfo"
+      ],
+      "expected": {
+        "conforms": false,
+        "counts": {
+          "violations": 2,
+          "warnings": 1,
+          "info": 0
+        }
+      },
+      "focusNode": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "patch": [
+        {
+          "op": "remove",
+          "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:title \"Technical resource evaluation sample K4\" ."
+        },
+        {
+          "op": "remove",
+          "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:description \"Prespecified technical evaluation; automated asserted actor, no independent domain judgment.\" ."
+        },
+        {
+          "op": "add",
+          "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> <http://www.w3.org/2002/07/owl#versionInfo> \"controlled-test-marker\" ."
+        }
+      ],
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H3/metadata/dcat-ap-de.ttl",
+        "bytes": 4093,
+        "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7"
+      },
+      "inputPackage": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H3"
+    }
+  ],
+  "semantic": {
+    "id": "M1",
+    "expected": {
+      "rows": 20,
+      "entities": 61,
+      "records": 20,
+      "observations": 40,
+      "stations": 1,
+      "relations": 60,
+      "triples": 222,
+      "decimals": 40,
+      "generator": "sodpub-shared-instance-rdf-1",
+      "softwarePolicy": "recorded",
+      "matchingTurtle": true,
+      "positivePolicy": true,
+      "strictPreviewExportable": false
+    }
+  },
+  "namespaces": {
+    "k4": "https://example.org/k4/vocab/",
+    "id": "https://example.org/k4/",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "dct": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#"
+  },
+  "role": "eswc-supplement-automated",
+  "note": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+  "delimiter": ";",
+  "automaticApproval": false,
+  "shacl": "No edits to locked assets. Native CLI exit 1 denotes completed nonconformance. Require the exact predicted counts, focus, path, component and severity, the native replay hash guard, flag and counts. Report raw array and order-independent complete finding comparison separately. Match blank source shapes only by the unique locked parent property, path, severity, constraint, count and message. Never drop multiplicity or other fields. No graph equivalence assertion.",
+  "model": "Explicit local profile. Source positions 0, 2 and 3 supply record strings. Two SOSA observation children have one decimal each. One shared station is keyed by the reviewed station code. Check every expected triple against the original rows and measured serialization. Require exportable graph, refused stricter preview, matching recorded identity, snapshot, source, CSVW, revision, generator, bytes, graph-policy evidence and native inspect-result.",
+  "statuses": "A failed check or exception fails its case. A missing prerequisite blocks later steps. Preserve incomplete attempts and all command outputs. No unrecorded fallback.",
+  "isolation": "Loopback API factory, dedicated data directory, no broker, no live publication. Close before standard-capacity snapshot. Use a new verified restore before replay.",
+  "origins": {
+    "sosa": "https://www.w3.org/TR/2017/REC-vocab-ssn-20171019/",
+    "dcmi": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/",
+    "dwd": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.md"
+  }
+}

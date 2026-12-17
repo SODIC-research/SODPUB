@@ -1,0 +1,19 @@
+# Retained operational audit: implementation record
+
+Date: 2026-10-18. Working-tree changes after source version 1.144.2; no source-version bump, release publication or empirical study execution.
+
+The broader architectural gap was operational evidence delivery across the complete tool. Audit calls previously depended directly on PostgreSQL, and audit schema initialization could stop API startup during a database outage. The preceding local executor caught audit failures to protect accepted decisions/packages, but did not retain a separate replayable operational outbox.
+
+The shared audit interface now retains existing job snapshots, operational events and reviewed decision batches locally. Immutable UUID/sequence/hash-chain records and a checked head/cursor survive process interruption. A background consumer projects them into PostgreSQL, committing a stable delivery receipt and SQL effects together. A lost commit acknowledgment or local cursor write reuses the same record identity; conflicting receipts do not overwrite history. This is idempotent projection of retained records, not exactly-once domain operations.
+
+The implementation covers existing audit calls across analysis, review, semantic/metadata changes, approvals/freeze, connector results and downloads. Local evidence-package generation remains independent of optional database delivery. Frontend usage analytics retain their separate existing store. Local filesystem failures still require attention; domain actions and audit writes do not share a transaction.
+
+New operator routes and a bilingual service-dashboard panel expose integrity/capacity, source filtering, bounded history, verified record downloads, destination/scope preview/confirmation and retry. Host/port/database/user identity is bound without retaining credentials in status. Existing local history is not automatically exported to a new database. The optional audit Compose overlay now waits for PostgreSQL process start rather than database health; API schema/delivery work retries in the background.
+
+The SQL installation adds delivery receipts, non-job scope and decision-origin columns without clearing existing rows; the PostgreSQL schema contract is version 2. Recording timestamps are retained, review batches use one transaction and older job snapshots cannot replace newer timestamps. Submitted requests and automatic policy decisions retain different origins; this does not prove individual human assessment, and older unknown origins are not relabeled human. Configurable retention counts committed record bytes, does not automatically prune published history and keeps incomplete/corrupt history visible as an operational problem.
+
+See the [architecture and limits](../architecture/operational-audit-ledger.md). One API process owns a data directory. Full backup/restore procedures, distributed ownership, stronger domain/audit transactions, independently trusted signatures, retention archival and real Zeebe execution remain separate work.
+
+Core/API compilation and OpenAPI generation passed; frontend TypeScript checking and the production build (162 transformed modules) passed; worker TypeScript checking passed. Functional, PostgreSQL transaction/replay, restart/fault-injection, browser, Docker and live-portal tests remain deferred at the maintainer's request. No recovery-success, complete-event-coverage or empirical-effectiveness claim is inferred from builds.
+
+The SQL implementation uses a checked-out client for its complete transaction, following the [node-postgres transaction guidance](https://node-postgres.com/features/transactions). Batch projection uses [PostgreSQL JSON recordsets](https://www.postgresql.org/docs/current/functions-json.html); receipt insertion uses [INSERT with ON CONFLICT](https://www.postgresql.org/docs/current/sql-insert.html). These primary references support the selected primitives; they do not replace the deferred execution tests.

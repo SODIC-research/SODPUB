@@ -1,0 +1,35 @@
+# Public CSV distribution implementation — 26 October 2026
+
+Status: **Unreleased source implementation; runtime verification deferred.** The maintainer prioritizes whole-tool Node.js/Docker programming through 22 November, with functional/browser/container/recovery checks and the separate scientific tool-survey ranking implementation during 23–30 November. This increment addresses an actual portal handoff gap: piveau sends metadata, while the earlier S3 path backs up private evidence rather than hosting just the approved result CSV.
+
+The ordinary development session 76115 was polled live, then stopped with its `q` control. The coordinator exited zero after both children stopped and the API reported ownership released. Source edits began after that confirmed stop. No forced kill, ownership recovery or claim removal was needed. Twenty-four selected pre-change files and the stop observation were retained privately under `data/implementation-public-distribution-2026-10-26/`.
+
+## Implemented path
+
+The [operator/workbench guide](../architecture/public-csv-distribution.md) documents explicit S3 publication configuration, future URL selection, ordinary metadata validation/signoffs, one reviewed result-CSV upload and a separate public byte check. Existing private evidence backup is unchanged. A new Compose override passes configuration only; it does not create or expose storage resources.
+
+One shared pure contract, one OpenAPI schema module, an API reader/uploader/retained-evidence assessment and a bilingual workbench panel connect the flow. The existing queue gains its eighth kind, `distribution-upload`, reusing complete-input/implementation/identity/source bindings, account-scoped intent reconciliation, execution, stop fences and uncertain-effect inspection. A shared publication-target selector replaces the old two-target ternary where queue guards need a third storage target. The original seven workflow stages and two portal targets remain; active hosting navigates to operations.
+
+One conditional PUT preserves exact selected CSV bytes and refuses existing-object overwrite. One explicitly authorized public GET compares bounded complete bytes/hash, including after a refused or uncertain upload. Original upload outcomes stay separate from public checks. This prevents HTTP 412 from becoming fabricated upload success while permitting independently observed matching existing data. Managed piveau URLs require retained matching byte evidence and current CSV/target bindings; external-hosting URLs keep their earlier contract. Preview performs no network access; piveau checks only retained local hosting records.
+
+Source inspection covers exclusive request directories, synced intent, durable before-read PUT outcome, fixed request counts, no automatic retry/unconditional fallback, absence of credential transport to the public URL, bounded reads, current gates, ordinary metadata locks and browser context/shape/hash fences. These are inspected source properties, **not observed endpoint/provider/browser/interruption outcomes**. No tests or fixtures were written or executed for this increment.
+
+## Verification evidence
+
+Build/type-check results and static file/build/schema/link observations are retained privately beside the pre-change files:
+
+- `npm run build`: exit 0 for core, API, worker, frontend and monitor, including build-record generation. The existing large frontend chunk warning remains.
+- `npm run check`: exit 0 across all five workspaces, including the monitor's existing JavaScript syntax check.
+- Existing compiled OpenAPI export: exit 0. The new GET success schema/429, eighth queue kind, third queue publication target and separate public-verification fields are present; all inspected local schema references resolve.
+- Actual file inspection: **41 selected fingerprints**, three new compiled core/API modules and **3,088 distinct source/output files** hashed against the four current manifests. No inspected source/output mismatch; source/output/identity digests are internally consistent and all four components bind one selected source inventory.
+- Common selected source: **997 files / 12,913,294 bytes**, SHA-256 `dcf995335a47d8126a70b67125b094d89aadf9a405f202a6e88770375736f972`. Outputs: API 2,037 files / 11,959,309 bytes; worker 1,494 / 7,858,440; frontend 33 / 1,987,644; monitor 20 / 76,361. These are bounded build inventories, not installed-dependency or loaded-code attestations.
+- Static built frontend markers are present for the endpoint, panel heading, German text and public verification result. Both new locale sets contain the same **48 keys**. Inspected local guide targets exist. These observations are not a browser rendering/navigation test.
+- Root package/lock, original Compose file and four Dockerfiles are unchanged. The new optional Compose override is an additional explicit configuration file. All six package versions remain 1.145.0; the finalized source ZIP retains SHA-256 `0466a908979e0674611da371b9c20da3a0bc57e3bfa1d4dfc16b9960d7cfa1c8`.
+
+The private first static-recorder attempt ran before the pending type-check result file existed and therefore ended without a final observation. Its diagnostic is retained separately. After the actual type-check process exited zero, the recorder completed; it imports only Node filesystem/path/crypto utilities and never invokes product code. No runtime outcome is inferred from these checks.
+
+A subsequent static source review tightened managed URL classification: normalized origin and decoded path reserve the complete configured prefix; another managed job or CSV cannot bypass the check as an external URL through spelling/encoding differences. Before this source change, the restored ordinary development session 35882 was polled live and cleanly stopped with `q`, exit 0 and ownership release. The earlier completed build/static/development records and manifests are preserved as `pre-namespace-*`. The final build/type/schema observations above describe the corrected source, not those earlier intermediates. This was a source review/fix, not a URL fixture or runtime probe.
+
+New preview/uploader/public-reader/retained-receipt/client functions were not invoked by the agent. No S3 PUT/public CSV GET, portal publication, bucket/policy change, Docker action, browser scenario or new functional guard/fixture was exercised. Ordinary development restoration is limited to the already authorized normal coordinator and its legacy startup checks. Full tool completion and final publication remain unproven until the planned verification window supplies actual evidence.
+
+The final ordinary API/frontend session is restored through `npm run dev`; the coordinator reported Ready. Its actual direct-child/listener/owner binding and the three legacy GETs (`/health`, `/api/auth/config`, frontend `/`) are retained privately in `development-running.json` and the current development control record. All returned HTTP 200. This confirms the ordinary startup scope only, not the new hosting, public verification or piveau paths.

@@ -1,0 +1,4562 @@
+{
+  "schema": "eswc2027-supplement-results-1",
+  "title": "SODPUB: Evidence-Centric Workflows for Reproducible Semantic Open Data Publishing",
+  "scope": "One retrospective illustration and five supplementary technical cases using K4 in the same installation. No pooling with the 45 primary cases or across attempts.",
+  "identity": {
+    "version": "1.145.0",
+    "sourceSha256": "e4afcd4c96841df9dbc1aa09546a635d1d08a3b47a177193d292a5e2ad6768b4",
+    "primaryFreeze": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/freeze-manifest.json",
+      "bytes": 1997154,
+      "sha256": "5845f4ef253df96ceabcb6364acd199530c7cdbed527149e5c211d13e987321b"
+    },
+    "primaryEvidenceManifest": {
+      "path": "docs/research/eswc2027-resource-evaluation/evidence-manifest.json",
+      "bytes": 38425645,
+      "sha256": "d5f2b0e0b5138bb442ed53ccdb5f4ce20f8184629f86ca33c32cf2a38cf87440"
+    },
+    "sourceArchive": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/software/sodpub-1.145.0-source.zip",
+      "bytes": 5481679,
+      "sha256": "4479713af2e89750ed03b82d843a906e96ba0c8f8361a25778bee2d14b965ad9"
+    },
+    "frozenAt": "2026-12-15T21:06:54.209Z",
+    "freeze": {
+      "path": "data/eswc2027-supplementary-evaluation/attempt-01/freeze.json",
+      "bytes": 10534,
+      "sha256": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c"
+    },
+    "protocol": {
+      "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/protocol.json",
+      "bytes": 9063,
+      "sha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+    },
+    "software": {
+      "version": "1.145.0",
+      "sourceSha256": "e4afcd4c96841df9dbc1aa09546a635d1d08a3b47a177193d292a5e2ad6768b4",
+      "sourceFiles": 1272,
+      "compiledApiCoreSha256": "e17a46df434102b4c925439323fd7f9ac12050e92fd7b17687b7021fca74d19c",
+      "compiledFiles": 2559,
+      "apiBuildIdentitySha256": "847fdfe8fdc60967261b916f9d03487684cd9255001f337d9faf55f1b2df8a09",
+      "dependencyEntries": 18290,
+      "installedEntryArraySha256": "6341ca98e0f6fa575729f7c16c337e72b87bbad3a8e71a3bb2f316a1621244d6",
+      "installedInventory": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/installed-dependencies.json",
+        "bytes": 3241103,
+        "sha256": "4395ae5ef966f9883694f3dc08be801938eb39071084af594f66833acd0100e9"
+      },
+      "lock": {
+        "path": "package-lock.json",
+        "bytes": 245631,
+        "sha256": "04c71b7cbf7951261b07d8c33964a5b8e634ebe54208b6983cd7c1f7e4518f41"
+      },
+      "profileLock": {
+        "path": "infra/shacl/dcat-ap-de-3.0.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      "node": "v24.14.0",
+      "binary": {
+        "path": "C:\\Program Files\\nodejs\\node.exe",
+        "bytes": 91380224,
+        "sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088"
+      },
+      "platform": "win32",
+      "arch": "x64",
+      "versions": {
+        "node": "24.14.0",
+        "acorn": "8.15.0",
+        "ada": "3.4.2",
+        "amaro": "1.1.7",
+        "ares": "1.34.6",
+        "brotli": "1.2.0",
+        "cldr": "48.0",
+        "icu": "78.2",
+        "llhttp": "9.3.0",
+        "merve": "1.0.0",
+        "modules": "137",
+        "napi": "10",
+        "nbytes": "0.1.1",
+        "ncrypto": "0.0.1",
+        "nghttp2": "1.68.0",
+        "openssl": "3.5.5",
+        "simdjson": "4.2.4",
+        "simdutf": "6.4.0",
+        "sqlite": "3.51.2",
+        "tz": "2025c",
+        "undici": "7.21.0",
+        "unicode": "17.0",
+        "uv": "1.51.0",
+        "uvwasi": "0.0.23",
+        "v8": "13.6.233.17-node.41",
+        "zlib": "1.3.1-e00f703",
+        "zstd": "1.5.7"
+      },
+      "flags": [],
+      "timezone": "UTC",
+      "locale": "de-DE",
+      "os": {
+        "type": "Windows_NT",
+        "version": "Windows 11 Pro N",
+        "release": "10.0.26300",
+        "cpu": "AMD Ryzen 7 2700X Eight-Core Processor",
+        "logicalCpus": 16,
+        "memory": 34281271296
+      },
+      "harness": [
+        {
+          "path": "docs/research/eswc2027-supplementary-evaluation/protocol/supplement.mjs",
+          "bytes": 37856,
+          "sha256": "a769ce6892f500a7c6380c33edcba04f6a1f5c79f3cdb05556093d1283a5d0a0"
+        },
+        {
+          "path": "scripts/eswcResourceEvaluationServer.mjs",
+          "bytes": 1481,
+          "sha256": "f795083264e3a204055fdd35a1420d1c8a711f1b3d1a4359fd54d691372381e9"
+        },
+        {
+          "path": "scripts/buildIdentity.mjs",
+          "bytes": 10739,
+          "sha256": "4d2a9a2992a7e73c1acf5687335a61352b2fffb50a5b5b03754323968df54eec"
+        }
+      ],
+      "runtimeLibraries": {
+        "n3": "2.7.12",
+        "csv-parse": "5.6.0",
+        "rdf-validate-shacl": "0.6.5",
+        "rdfxml-streaming-parser": "3.3.0"
+      }
+    },
+    "completed": {
+      "startedAt": "2026-12-15T21:07:08.439Z",
+      "finishedAt": "2026-12-15T21:09:53.597Z",
+      "run": "data/eswc2027-supplementary-evaluation/attempt-01",
+      "freezeSha256": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c",
+      "unchanged": true,
+      "cases": [
+        {
+          "id": "H0",
+          "status": "passed",
+          "record": {
+            "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H0.json",
+            "bytes": 6638,
+            "sha256": "48048a8994b29b0720182aaad6036de8d0e1e54d4bced0a0e66b161ae890e54e"
+          }
+        },
+        {
+          "id": "H1",
+          "status": "passed",
+          "record": {
+            "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H1.json",
+            "bytes": 10566,
+            "sha256": "1ee058441c8d500fd08d77b4f402165d2e7d21cc9f651361f728b6dcdbc22c82"
+          }
+        },
+        {
+          "id": "H2",
+          "status": "passed",
+          "record": {
+            "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H2.json",
+            "bytes": 10376,
+            "sha256": "8a43737caeb36c1e0a0c69785d7be97017c2e9ba39ec0398175f32b7de33dfb3"
+          }
+        },
+        {
+          "id": "H3",
+          "status": "passed",
+          "record": {
+            "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H3.json",
+            "bytes": 18257,
+            "sha256": "2198ea4ff6bb962d2759d0eefdd9b7efcd3bf31d872faba0843387f56e6a9d6f"
+          }
+        },
+        {
+          "id": "M1",
+          "status": "passed",
+          "record": {
+            "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/M1.json",
+            "bytes": 43116,
+            "sha256": "56a5876d354349bd2458a985d484e6990f78054269a00f5f13afdceb8a3f2a1d"
+          }
+        }
+      ]
+    },
+    "originalInputsRechecked": 68,
+    "reinstalled": false,
+    "cleanRebuild": false,
+    "independentReproduction": false
+  },
+  "primary": {
+    "root": "data/eswc2027-resource-evaluation/2026-12-15-run-03",
+    "caseCount": 45,
+    "frozenAt": "2026-12-15T14:24:34.629Z",
+    "finishedAt": "2026-12-15T14:36:14.813Z",
+    "dataset": {
+      "id": "K4",
+      "stem": "K4-dwd-2024",
+      "filename": "K4-dwd-wind-2024.csv",
+      "fields": 6,
+      "publisher": "Deutscher Wetterdienst",
+      "theme": "TECH",
+      "license": "http://dcat-ap.de/def/licenses/cc-by/4.0",
+      "selectedRows": 20,
+      "sourceRows": 12663,
+      "eligibleRows": 366,
+      "input": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+        "bytes": 1171,
+        "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+      },
+      "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+      "selection": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.selection.json",
+        "bytes": 6311,
+        "sha256": "d1e58712e2148fc8159292a95eaac8bd374bf1ce699ee322b7da6aa9ceae23ef"
+      },
+      "intake": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.intake.json",
+        "bytes": 6535,
+        "sha256": "bb94753704e051a49bb9742da262ff51c95f5f6dbed859d54ffc857f46e93214"
+      },
+      "ontology": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/ontology.ttl",
+        "bytes": 819,
+        "sha256": "9e6742dc9f482c69f3cdeda80fe9baf5886cb16684b7b49bc94448160714f5ce"
+      }
+    },
+    "sourceMember": {
+      "file": "produkt_klima_tag_19800901_20251231_00011.txt",
+      "bytes": 1402538,
+      "sha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+      "matchesArchive": true
+    },
+    "archive": {
+      "file": "tageswerte_KL_00011_19800901_20251231_hist.zip",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/tageswerte_KL_00011_19800901_20251231_hist.zip",
+      "retrievedAt": "2026-10-02T18:00:23.440Z",
+      "lastModified": "Wed, 17 Jun 2026 10:15:04 GMT",
+      "bytes": 97803,
+      "sha256": "c0f31c3f1ead211fc871e1b16b411833fc8f153fa07735412bf688e1639e28c3",
+      "stationId": "00011",
+      "stationLine": "00011 19800901 20261001            680     47.9736    8.5205 Donaueschingen (Landeplatz)              Baden-Württemberg                        Frei",
+      "rule": "Smallest numeric station ID whose station-list interval covers 2024; unique historical archive covering 2024."
+    },
+    "attribution": "Deutscher Wetterdienst (DWD), Climate Data Center, *Tägliche Stationsbeobachtungen (KL)*, station 00011 Donaueschingen (Landeplatz), [historical archive](https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/tageswerte_KL_00011_19800901_20251231_hist.zip), retrieved 2 October 2026 according to the retained intake, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The K4 sample selects 20 of 366 eligible days in 2024, keeps five source fields and adds a study row identifier. CSV serialization changed. See the [selection](evidence/K4/source.selection.json) and [intake](evidence/K4/source.intake.json).",
+    "primaryValidationInput": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/namespace/api-data/cdafd83d-035a-4115-be33-34a2985bd2e6/sodpub-output/validation/official-dcat/0aea2f6c-8488-47d8-ab60-f8f4dc960e8a/input.ttl",
+      "bytes": 4271,
+      "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c"
+    }
+  },
+  "extraction": {
+    "id": "W1",
+    "includedInTotals": false,
+    "kind": "retrospective-extraction",
+    "examples": [
+      {
+        "id": "chg_000007",
+        "classification": "applied",
+        "actualValue": "10"
+      },
+      {
+        "id": "chg_000008",
+        "classification": "rejected",
+        "actualValue": "  11.8"
+      },
+      {
+        "id": "chg_000009",
+        "classification": "accepted-no-op",
+        "actualValue": "   4.9"
+      }
+    ],
+    "digests": {
+      "sourceCsv": {
+        "original": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/original/dataset.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "replayed": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/original/dataset.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "byteIdentical": true
+      },
+      "reviewedCsv": {
+        "original": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/improved/dataset_improved.csv",
+          "bytes": 1048,
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+        },
+        "replayed": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/improved/dataset_improved.csv",
+          "bytes": 1048,
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+        },
+        "byteIdentical": true
+      },
+      "reviewedSuggestions": {
+        "original": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/source-reviewed-suggestions.json",
+          "bytes": 29507,
+          "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+        },
+        "replayed": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/replay-reviewed-suggestions.json",
+          "bytes": 29507,
+          "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+        },
+        "byteIdentical": true
+      }
+    },
+    "record": {
+      "path": "docs/research/eswc2027-supplementary-evaluation/worked-example.json",
+      "bytes": 33691,
+      "sha256": "cd68ddc3b1f93cadae7c0b46442f2c9bb526b16dcce06506707136f4e32f6121"
+    }
+  },
+  "freezeCommand": [
+    "freeze",
+    "attempt-01"
+  ],
+  "executeCommand": [
+    "execute",
+    "attempt-01",
+    "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c"
+  ],
+  "driver": {
+    "path": "docs/research/eswc2027-supplementary-evaluation/protocol/supplement.mjs",
+    "bytes": 37856,
+    "sha256": "a769ce6892f500a7c6380c33edcba04f6a1f5c79f3cdb05556093d1283a5d0a0"
+  },
+  "attempt": "attempt-01",
+  "supplementaryCaseCounts": {
+    "passed": 5,
+    "failed": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "incomplete": 0
+  },
+  "caseUnit": "One SHACL assessment and replay per input, one modeled export and recorded-software replay of all 20 K4 rows. Technical decisions only.",
+  "graphControlCountedSeparately": false,
+  "shaclProfile": {
+    "schemaVersion": "sodpub-external-shacl-profile-1",
+    "profile": "govdata-dcat-ap-de-3.0",
+    "upstreamProfile": "v30_de_spec",
+    "capturedAt": "2026-09-17T17:48:34.868Z",
+    "upstream": {
+      "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+      "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+    },
+    "engine": {
+      "name": "rdf-validate-shacl",
+      "version": "0.6.5"
+    },
+    "importPolicy": "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+    "files": [
+      {
+        "file": "dcat-ap-SHACL.ttl",
+        "role": "shapes",
+        "url": "https://raw.githubusercontent.com/init-dcat-ap-de/DCAT-AP/7600adb91abd4d724625de3325f856806065da73/releases/3.0.0/shacl/dcat-ap-SHACL.ttl",
+        "baseIRI": "https://raw.githubusercontent.com/init-dcat-ap-de/DCAT-AP/7600adb91abd4d724625de3325f856806065da73/releases/3.0.0/shacl/dcat-ap-SHACL.ttl",
+        "format": "text/turtle",
+        "sha256": "92f76609d78d257123e75bc6b7155df5cc0a63f14c29fbc12b0ac95c56af2059"
+      },
+      {
+        "file": "dcat-ap-SHACL-DE.ttl",
+        "role": "shapes",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-SHACL-DE.ttl",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-SHACL-DE.ttl",
+        "format": "text/turtle",
+        "sha256": "f37caba134234963a0555b05ae84c26163b5493a366b154a2b5688320d67f7a0"
+      },
+      {
+        "file": "dcat-ap-de-deprecated.ttl",
+        "role": "shapes",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-deprecated.ttl",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-deprecated.ttl",
+        "format": "text/turtle",
+        "sha256": "236c038de933af7b3fe7fff0e58d483b44f42ec2b74ede5d56775ac5f324d61c"
+      },
+      {
+        "file": "dcat-ap-spec-german-additions.ttl",
+        "role": "shapes",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-spec-german-additions.ttl",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-spec-german-additions.ttl",
+        "format": "text/turtle",
+        "sha256": "86a51b5eef5df4e6ea80e2cf33e4375ee61af2bb955fb80808975d90088765f6"
+      },
+      {
+        "file": "dcat-ap-de-controlledvocabularies.ttl",
+        "role": "shapes",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-controlledvocabularies.ttl",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-controlledvocabularies.ttl",
+        "format": "text/turtle",
+        "sha256": "5a83bf7d17f60598f8959062c74c536b7659972eee370e425817bd063efe49e8"
+      },
+      {
+        "file": "dcat-ap-de-imports.ttl",
+        "role": "imports",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-imports.ttl",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-imports.ttl",
+        "format": "text/turtle",
+        "sha256": "83a171feda8438e9661445ae167a70a7318422a99ba2294c0829a00abcb9e77c"
+      },
+      {
+        "file": "vocab-0.rdf",
+        "role": "vocabulary",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/mirror/foaf_0_1.rdf",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/master/validator/resources/mirror/foaf_0_1.rdf",
+        "format": "application/rdf+xml",
+        "sha256": "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5"
+      },
+      {
+        "file": "vocab-1.rdf",
+        "role": "vocabulary",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/mirror/vcard.ttl",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/master/validator/resources/mirror/vcard.ttl",
+        "format": "text/turtle",
+        "sha256": "0802aca2eaf7f8b66225044439d83d6e7438789e7d8cb8cea0b4bb5afe612a5b"
+      },
+      {
+        "file": "vocab-10.rdf",
+        "role": "vocabulary",
+        "url": "https://publications.europa.eu/resource/authority/distribution-status",
+        "baseIRI": "http://publications.europa.eu/resource/authority/distribution-status",
+        "format": "text/turtle",
+        "sha256": "dee319e1446f03f71af30332d7a4241f813e16cc14927b80335aa753b4751481",
+        "sourceFormat": "application/rdf+xml",
+        "sourceCapturedSha256": "bd6073e068e9e7a425937aec8b61d29ccca31bb1ca9a7c33b18866860127b5f3",
+        "normalization": "sorted-ground-ntriples-v1"
+      },
+      {
+        "file": "vocab-11.rdf",
+        "role": "vocabulary",
+        "url": "https://www.dcat-ap.de/def/contributors/20240606.rdf",
+        "baseIRI": "https://www.dcat-ap.de/def/contributors/20240606.rdf",
+        "format": "application/rdf+xml",
+        "sha256": "61f6b44afcdd57078da68057a2b17f51ac61c56f23d1d6b4fec663e71e95e946"
+      },
+      {
+        "file": "vocab-12.rdf",
+        "role": "vocabulary",
+        "url": "https://www.dcat-ap.de/def/licenses/20210721.rdf",
+        "baseIRI": "https://www.dcat-ap.de/def/licenses/20210721.rdf",
+        "format": "application/rdf+xml",
+        "sha256": "ef89adcb49a363e773a65175d09a79c44550bd7af9e7ec077ed2c75c03793cba"
+      },
+      {
+        "file": "vocab-13.rdf",
+        "role": "vocabulary",
+        "url": "https://www.dcat-ap.de/def/politicalGeocoding/Level/1_0.rdf",
+        "baseIRI": "https://www.dcat-ap.de/def/politicalGeocoding/Level/1_0.rdf",
+        "format": "application/rdf+xml",
+        "sha256": "c793069b0b0f64b9185e558f00da063c49d7dfa87a70098379e81ba4645d196f"
+      },
+      {
+        "file": "vocab-14.rdf",
+        "role": "vocabulary",
+        "url": "https://spdx.org/rdf/terms/spdx-ontology.owl.xml",
+        "baseIRI": "https://spdx.org/rdf/terms/spdx-ontology.owl.xml",
+        "format": "application/rdf+xml",
+        "sha256": "c42c200b06004631fc1fb0754b8d45003952b2779d795b0df27200fd1eb9cb6c"
+      },
+      {
+        "file": "vocab-15.rdf",
+        "role": "vocabulary",
+        "url": "https://raw.githubusercontent.com/SEMICeu/ADMS-AP/master/purl.org/ADMS_SKOS_v1.00.rdf",
+        "baseIRI": "https://raw.githubusercontent.com/SEMICeu/ADMS-AP/master/purl.org/ADMS_SKOS_v1.00.rdf",
+        "format": "application/rdf+xml",
+        "sha256": "18f5c694fd53f56d081f69b865e66c4bf57ad61ad2779e079190103036f0babc"
+      },
+      {
+        "file": "vocab-2.rdf",
+        "role": "vocabulary",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/mirror/org.ttl",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/master/validator/resources/mirror/org.ttl",
+        "format": "text/turtle",
+        "sha256": "903975a53b3613f9aa34ff9e4f6975d8a0b43d47941f717032548276cb1cd317"
+      },
+      {
+        "file": "vocab-3.rdf",
+        "role": "vocabulary",
+        "url": "https://publications.europa.eu/resource/authority/language",
+        "baseIRI": "http://publications.europa.eu/resource/authority/language",
+        "format": "text/turtle",
+        "sha256": "b6f6b4ee75e65d396dd4099adeb0ab3dc7392370f30e2c36ccbbc8a1321d3c36",
+        "sourceFormat": "application/rdf+xml",
+        "sourceCapturedSha256": "d4c75633568c36287dd7191d357e0d68f731041c6b31da679d9ec234050d2134",
+        "normalization": "sorted-ground-ntriples-v1"
+      },
+      {
+        "file": "vocab-4.rdf",
+        "role": "vocabulary",
+        "url": "https://publications.europa.eu/resource/authority/planned-availability",
+        "baseIRI": "http://publications.europa.eu/resource/authority/planned-availability",
+        "format": "text/turtle",
+        "sha256": "c9c58a17c1ba0508ca3e66eea07eb956b8ad62715f327bba969d2cf9767521ec",
+        "sourceFormat": "application/rdf+xml",
+        "sourceCapturedSha256": "a38463f18ae56f04b2b9eea5fbca95b99548b228e4b4c9faeb5942b3e27cbc26",
+        "normalization": "sorted-ground-ntriples-v1"
+      },
+      {
+        "file": "vocab-5.rdf",
+        "role": "vocabulary",
+        "url": "https://publications.europa.eu/resource/authority/frequency",
+        "baseIRI": "http://publications.europa.eu/resource/authority/frequency",
+        "format": "text/turtle",
+        "sha256": "3d91bfe6fb2d0c87b1a1df1ea8ac413970db7016e7ece8470e2fdb658093cbc3",
+        "sourceFormat": "application/rdf+xml",
+        "sourceCapturedSha256": "25b81033db5d00bbe862d9b001ac9aeafb948b585cea31e7c6d9dcc209cb31c1",
+        "normalization": "sorted-ground-ntriples-v1"
+      },
+      {
+        "file": "vocab-6.rdf",
+        "role": "vocabulary",
+        "url": "https://publications.europa.eu/resource/authority/dataset-type",
+        "baseIRI": "http://publications.europa.eu/resource/authority/dataset-type",
+        "format": "text/turtle",
+        "sha256": "a6b853fc1cf7e2c2f82672642998eeb74d27ce55310541b316b5d07b0d9c51f3",
+        "sourceFormat": "application/rdf+xml",
+        "sourceCapturedSha256": "256766a6476536443d7e0a1677a4c5c9d9578debeb78521ec523eb7c8dbcab66",
+        "normalization": "sorted-ground-ntriples-v1"
+      },
+      {
+        "file": "vocab-7.rdf",
+        "role": "vocabulary",
+        "url": "https://publications.europa.eu/resource/authority/data-theme",
+        "baseIRI": "http://publications.europa.eu/resource/authority/data-theme",
+        "format": "text/turtle",
+        "sha256": "594ba73b64ccf9a200139e0daee1fcb35b33a438fa72cb2a3dec01169b47f89d",
+        "sourceFormat": "application/rdf+xml",
+        "sourceCapturedSha256": "113a33cce6ab92631574782d4907982c43ed7d9a38e5a8e6a5306e0821785549",
+        "normalization": "sorted-ground-ntriples-v1"
+      },
+      {
+        "file": "vocab-8.rdf",
+        "role": "vocabulary",
+        "url": "https://publications.europa.eu/resource/authority/access-right",
+        "baseIRI": "http://publications.europa.eu/resource/authority/access-right",
+        "format": "text/turtle",
+        "sha256": "c329961fcb8e3adf6245a886c1f686db6b2fb514ec9161afca055b1ed63af5a9",
+        "sourceFormat": "application/rdf+xml",
+        "sourceCapturedSha256": "b7cef61bd8a859726b67870ae18e06d98b86d0a421b3a40568bc66121d664b44",
+        "normalization": "sorted-ground-ntriples-v1"
+      },
+      {
+        "file": "vocab-9.rdf",
+        "role": "vocabulary",
+        "url": "https://publications.europa.eu/resource/authority/file-type",
+        "baseIRI": "http://publications.europa.eu/resource/authority/file-type",
+        "format": "text/turtle",
+        "sha256": "1bd323f1e30087d0ab48dde6d1c19d0031c1285aba990846cb17197c9c33524a",
+        "sourceFormat": "application/rdf+xml",
+        "sourceCapturedSha256": "95854a6a6aae5722c3b506b135f8e0eaa979a963ded515f05edbd17b519f03d5",
+        "normalization": "sorted-ground-ntriples-v1"
+      },
+      {
+        "file": "govdata-LICENSE.txt",
+        "role": "notice",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/LICENSE",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/LICENSE",
+        "format": "text/plain",
+        "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+      },
+      {
+        "file": "govdata-README.md",
+        "role": "notice",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/README.md",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/README.md",
+        "format": "text/plain",
+        "sha256": "2165d144e8012cd0c2ec21a356aa4498d498d19b4cb55ce746440fd09c90d1fe"
+      },
+      {
+        "file": "govdata-config.properties",
+        "role": "notice",
+        "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/config.properties",
+        "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/config.properties",
+        "format": "text/plain",
+        "sha256": "efae26e74e31fd7683a58eabd56c8dcacf5457ad0f25ef543e70bb0a1fc01bd9"
+      },
+      {
+        "file": "dcat-ap-README.md",
+        "role": "notice",
+        "url": "https://raw.githubusercontent.com/init-dcat-ap-de/DCAT-AP/7600adb91abd4d724625de3325f856806065da73/README.md",
+        "baseIRI": "https://raw.githubusercontent.com/init-dcat-ap-de/DCAT-AP/7600adb91abd4d724625de3325f856806065da73/README.md",
+        "format": "text/plain",
+        "sha256": "db30a844cc82c41cde0dcf067ec5b12d38d814d525cbb87eb150d1ad0d6e2764"
+      }
+    ],
+    "conditions": {
+      "title": {
+        "nodeShape": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape",
+        "propertyShape": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9",
+        "path": "http://purl.org/dc/terms/title",
+        "component": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+        "severity": "http://www.w3.org/ns/shacl#Violation",
+        "count": 1,
+        "lines": [
+          "dcat-ap-SHACL.ttl:1453-1457",
+          "dcat-ap-SHACL-DE.ttl:661-663"
+        ]
+      },
+      "description": {
+        "nodeShape": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape",
+        "propertyShape": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6",
+        "path": "http://purl.org/dc/terms/description",
+        "component": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+        "severity": "http://www.w3.org/ns/shacl#Violation",
+        "count": 1,
+        "lines": [
+          "dcat-ap-SHACL.ttl:1315-1319",
+          "dcat-ap-SHACL-DE.ttl:585-587"
+        ]
+      },
+      "versionInfo": {
+        "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+        "propertyShape": null,
+        "path": "http://www.w3.org/2002/07/owl#versionInfo",
+        "component": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+        "severity": "http://www.w3.org/ns/shacl#Warning",
+        "count": 0,
+        "lines": [
+          "dcat-ap-de-deprecated.ttl:50-58"
+        ]
+      }
+    },
+    "assessmentBundle": {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/assessments.tar.gz",
+      "bytes": 965531,
+      "sha256": "9408b5bd3afffddcff18e0832318ad554c6600a5c102ee000287f855c176b7a8"
+    },
+    "matching": "No edits to locked assets. Native CLI exit 1 denotes completed nonconformance. Require the exact predicted counts, focus, path, component and severity, the native replay hash guard, flag and counts. Report raw array and order-independent complete finding comparison separately. Match blank source shapes only by the unique locked parent property, path, severity, constraint, count and message. Never drop multiplicity or other fields. No graph equivalence assertion."
+  },
+  "cases": [
+    {
+      "id": "H0",
+      "run": "data/eswc2027-supplementary-evaluation/attempt-01",
+      "status": "passed",
+      "expected": {
+        "conforms": true,
+        "counts": {
+          "violations": 0,
+          "warnings": 0,
+          "info": 0
+        }
+      },
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H0/metadata/dcat-ap-de.ttl",
+        "bytes": 4271,
+        "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c"
+      },
+      "startedAt": "2026-12-15T21:07:08.442Z",
+      "evidence": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0"
+      ],
+      "pin": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c",
+      "original": {
+        "schemaVersion": "sodpub-official-dcat-validation-1",
+        "status": "completed",
+        "generatedAt": "2026-12-15T21:07:09.753Z",
+        "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "profile": "govdata-dcat-ap-de-3.0",
+        "upstreamProfile": "v30_de_spec",
+        "upstream": {
+          "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+          "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+        },
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "conforms": true,
+        "counts": {
+          "violations": 0,
+          "warnings": 0,
+          "info": 0
+        },
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+          "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c",
+          "quadCount": 27
+        },
+        "shapeQuads": 3089,
+        "contextQuads": 31552,
+        "results": [],
+        "limitations": [
+          "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+          "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+          "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+          "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+        ],
+        "evidence": {
+          "shapesSha256": "22db2452000d2bbcb852d3504886bcd5d43d4d313c7197414ba2dcc4b58ee486",
+          "reportSha256": "1c6913dfc2286bb15831cde6629bd699be54ba7421eeaeb58644680b1cf2df45"
+        }
+      },
+      "replayed": {
+        "schemaVersion": "sodpub-official-dcat-validation-1",
+        "status": "completed",
+        "generatedAt": "2026-12-15T21:07:11.470Z",
+        "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "profile": "govdata-dcat-ap-de-3.0",
+        "upstreamProfile": "v30_de_spec",
+        "upstream": {
+          "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+          "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+        },
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "conforms": true,
+        "counts": {
+          "violations": 0,
+          "warnings": 0,
+          "info": 0
+        },
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+          "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c",
+          "quadCount": 27
+        },
+        "shapeQuads": 3089,
+        "contextQuads": 31552,
+        "results": [],
+        "limitations": [
+          "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+          "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+          "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+          "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+        ],
+        "inputHashesVerified": true
+      },
+      "comparison": {
+        "checks": {
+          "input": true,
+          "dependencies": true,
+          "retainedReportAndShapes": true,
+          "expectedCounts": true,
+          "expectedConformance": true,
+          "targetedConstraints": true,
+          "conformanceEqual": true,
+          "countsEqual": true,
+          "nativeInputHashesVerified": true,
+          "exitSemantics": true
+        },
+        "originalMatches": {
+          "found": [],
+          "matched": true
+        },
+        "replayMatches": {
+          "found": [],
+          "matched": true
+        },
+        "rawOrderedFindingsEqual": true,
+        "rawFindingMultisetsEqual": true,
+        "normalizedCompleteFindingsEqual": true,
+        "normalizedOriginal": [],
+        "normalizedReplay": []
+      },
+      "durationMs": 3163.0095999999994,
+      "finishedAt": "2026-12-15T21:07:11.607Z",
+      "commands": [
+        {
+          "label": "H0-assess",
+          "startedAt": "2026-12-15T21:07:08.445Z",
+          "finishedAt": "2026-12-15T21:07:09.915Z",
+          "durationMs": 1470.2227000000003,
+          "exitCode": 0,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "packages/core/dist/validateDcatProfile.js",
+            "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H0",
+            "data/eswc2027-supplementary-evaluation/attempt-01/frozen/profile",
+            "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/assessment"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H0-assess/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H0-assess/stderr.log"
+        },
+        {
+          "label": "H0-replay",
+          "startedAt": "2026-12-15T21:07:09.922Z",
+          "finishedAt": "2026-12-15T21:07:11.577Z",
+          "durationMs": 1654.9840000000004,
+          "exitCode": 0,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "packages/core/dist/validateDcatProfile.js",
+            "--replay",
+            "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/assessment"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H0-replay/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H0-replay/stderr.log"
+        }
+      ],
+      "design": {
+        "id": "H0",
+        "edit": "Unchanged K4 E5 assessment input",
+        "constraints": [],
+        "expected": {
+          "conforms": true,
+          "counts": {
+            "violations": 0,
+            "warnings": 0,
+            "info": 0
+          }
+        },
+        "focusNode": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "patch": [],
+        "input": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H0/metadata/dcat-ap-de.ttl",
+          "bytes": 4271,
+          "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c"
+        },
+        "inputPackage": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H0"
+      },
+      "assessmentDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/assessment",
+      "dependencyLock": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/assessment/profile.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      "nativeReplayOutcome": "completed, flag and severity counts matched",
+      "findingComparisonScope": "All fields in the returned arrays. Original report hash verified. No second report graph compared."
+    },
+    {
+      "id": "H1",
+      "run": "data/eswc2027-supplementary-evaluation/attempt-01",
+      "status": "passed",
+      "expected": {
+        "conforms": false,
+        "counts": {
+          "violations": 1,
+          "warnings": 0,
+          "info": 0
+        }
+      },
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1/metadata/dcat-ap-de.ttl",
+        "bytes": 4139,
+        "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9"
+      },
+      "startedAt": "2026-12-15T21:07:11.609Z",
+      "evidence": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1"
+      ],
+      "pin": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c",
+      "original": {
+        "schemaVersion": "sodpub-official-dcat-validation-1",
+        "status": "completed",
+        "generatedAt": "2026-12-15T21:07:13.148Z",
+        "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "profile": "govdata-dcat-ap-de-3.0",
+        "upstreamProfile": "v30_de_spec",
+        "upstream": {
+          "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+          "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+        },
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "conforms": false,
+        "counts": {
+          "violations": 1,
+          "warnings": 0,
+          "info": 0
+        },
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+          "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9",
+          "quadCount": 26
+        },
+        "shapeQuads": 3089,
+        "contextQuads": 31552,
+        "results": [
+          {
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/title"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen.",
+                "language": "de",
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+          "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+          "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+          "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+        ],
+        "evidence": {
+          "shapesSha256": "22db2452000d2bbcb852d3504886bcd5d43d4d313c7197414ba2dcc4b58ee486",
+          "reportSha256": "b4e4ddb80c234e70ba306e33a32267c008a2e57eed09216b72746e46cc278ee7"
+        }
+      },
+      "replayed": {
+        "schemaVersion": "sodpub-official-dcat-validation-1",
+        "status": "completed",
+        "generatedAt": "2026-12-15T21:07:14.773Z",
+        "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "profile": "govdata-dcat-ap-de-3.0",
+        "upstreamProfile": "v30_de_spec",
+        "upstream": {
+          "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+          "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+        },
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "conforms": false,
+        "counts": {
+          "violations": 1,
+          "warnings": 0,
+          "info": 0
+        },
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+          "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9",
+          "quadCount": 26
+        },
+        "shapeQuads": 3089,
+        "contextQuads": 31552,
+        "results": [
+          {
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/title"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen.",
+                "language": "de",
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+          "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+          "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+          "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+        ],
+        "inputHashesVerified": true
+      },
+      "comparison": {
+        "checks": {
+          "input": true,
+          "dependencies": true,
+          "retainedReportAndShapes": true,
+          "expectedCounts": true,
+          "expectedConformance": true,
+          "targetedConstraints": true,
+          "conformanceEqual": true,
+          "countsEqual": true,
+          "nativeInputHashesVerified": true,
+          "exitSemantics": true
+        },
+        "originalMatches": {
+          "found": [
+            "title"
+          ],
+          "matched": true
+        },
+        "replayMatches": {
+          "found": [
+            "title"
+          ],
+          "matched": true
+        },
+        "rawOrderedFindingsEqual": true,
+        "rawFindingMultisetsEqual": true,
+        "normalizedCompleteFindingsEqual": true,
+        "normalizedOriginal": [
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+                "language": "de",
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/title"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+            },
+            "value": null
+          }
+        ],
+        "normalizedReplay": [
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+                "language": "de",
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/title"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+            },
+            "value": null
+          }
+        ]
+      },
+      "durationMs": 3283.4429,
+      "finishedAt": "2026-12-15T21:07:14.892Z",
+      "commands": [
+        {
+          "label": "H1-assess",
+          "startedAt": "2026-12-15T21:07:11.609Z",
+          "finishedAt": "2026-12-15T21:07:13.281Z",
+          "durationMs": 1671.8366999999998,
+          "exitCode": 1,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "packages/core/dist/validateDcatProfile.js",
+            "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1",
+            "data/eswc2027-supplementary-evaluation/attempt-01/frozen/profile",
+            "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/assessment"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H1-assess/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H1-assess/stderr.log"
+        },
+        {
+          "label": "H1-replay",
+          "startedAt": "2026-12-15T21:07:13.284Z",
+          "finishedAt": "2026-12-15T21:07:14.866Z",
+          "durationMs": 1582.9099999999999,
+          "exitCode": 1,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "packages/core/dist/validateDcatProfile.js",
+            "--replay",
+            "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/assessment"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H1-replay/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H1-replay/stderr.log"
+        }
+      ],
+      "design": {
+        "id": "H1",
+        "edit": "Remove only the dataset title",
+        "constraints": [
+          "title"
+        ],
+        "expected": {
+          "conforms": false,
+          "counts": {
+            "violations": 1,
+            "warnings": 0,
+            "info": 0
+          }
+        },
+        "focusNode": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "patch": [
+          {
+            "op": "remove",
+            "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:title \"Technical resource evaluation sample K4\" ."
+          }
+        ],
+        "input": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1/metadata/dcat-ap-de.ttl",
+          "bytes": 4139,
+          "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9"
+        },
+        "inputPackage": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1"
+      },
+      "assessmentDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/assessment",
+      "dependencyLock": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/assessment/profile.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      "nativeReplayOutcome": "completed, flag and severity counts matched",
+      "findingComparisonScope": "All fields in the returned arrays. Original report hash verified. No second report graph compared."
+    },
+    {
+      "id": "H2",
+      "run": "data/eswc2027-supplementary-evaluation/attempt-01",
+      "status": "passed",
+      "expected": {
+        "conforms": false,
+        "counts": {
+          "violations": 0,
+          "warnings": 1,
+          "info": 0
+        }
+      },
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H2/metadata/dcat-ap-de.ttl",
+        "bytes": 4416,
+        "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339"
+      },
+      "startedAt": "2026-12-15T21:07:14.895Z",
+      "evidence": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2"
+      ],
+      "pin": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c",
+      "original": {
+        "schemaVersion": "sodpub-official-dcat-validation-1",
+        "status": "completed",
+        "generatedAt": "2026-12-15T21:07:16.295Z",
+        "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "profile": "govdata-dcat-ap-de-3.0",
+        "upstreamProfile": "v30_de_spec",
+        "upstream": {
+          "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+          "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+        },
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "conforms": false,
+        "counts": {
+          "violations": 0,
+          "warnings": 1,
+          "info": 0
+        },
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+          "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339",
+          "quadCount": 28
+        },
+        "shapeQuads": 3089,
+        "contextQuads": 31552,
+        "results": [
+          {
+            "severity": "http://www.w3.org/ns/shacl#Warning",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://www.w3.org/2002/07/owl#versionInfo"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "BlankNode",
+              "value": "n3-2"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden.",
+                "language": "",
+                "datatype": "http://www.w3.org/2001/XMLSchema#string"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+          "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+          "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+          "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+        ],
+        "evidence": {
+          "shapesSha256": "22db2452000d2bbcb852d3504886bcd5d43d4d313c7197414ba2dcc4b58ee486",
+          "reportSha256": "8d2da18d0fc9e9cc6b53dc72d60eb40aff0c388e1c526d8d5e331c0d34877a96"
+        }
+      },
+      "replayed": {
+        "schemaVersion": "sodpub-official-dcat-validation-1",
+        "status": "completed",
+        "generatedAt": "2026-12-15T21:07:17.937Z",
+        "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "profile": "govdata-dcat-ap-de-3.0",
+        "upstreamProfile": "v30_de_spec",
+        "upstream": {
+          "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+          "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+        },
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "conforms": false,
+        "counts": {
+          "violations": 0,
+          "warnings": 1,
+          "info": 0
+        },
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+          "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339",
+          "quadCount": 28
+        },
+        "shapeQuads": 3089,
+        "contextQuads": 31552,
+        "results": [
+          {
+            "severity": "http://www.w3.org/ns/shacl#Warning",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://www.w3.org/2002/07/owl#versionInfo"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "BlankNode",
+              "value": "n3-2"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden.",
+                "language": "",
+                "datatype": "http://www.w3.org/2001/XMLSchema#string"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+          "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+          "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+          "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+        ],
+        "inputHashesVerified": true
+      },
+      "comparison": {
+        "checks": {
+          "input": true,
+          "dependencies": true,
+          "retainedReportAndShapes": true,
+          "expectedCounts": true,
+          "expectedConformance": true,
+          "targetedConstraints": true,
+          "conformanceEqual": true,
+          "countsEqual": true,
+          "nativeInputHashesVerified": true,
+          "exitSemantics": true
+        },
+        "originalMatches": {
+          "found": [
+            "versionInfo"
+          ],
+          "matched": true
+        },
+        "replayMatches": {
+          "found": [
+            "versionInfo"
+          ],
+          "matched": true
+        },
+        "rawOrderedFindingsEqual": true,
+        "rawFindingMultisetsEqual": true,
+        "normalizedCompleteFindingsEqual": true,
+        "normalizedOriginal": [
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                "language": "",
+                "termType": "Literal",
+                "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://www.w3.org/2002/07/owl#versionInfo"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Warning",
+            "sourceShape": {
+              "maxCount": 0,
+              "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+              "path": "http://www.w3.org/2002/07/owl#versionInfo",
+              "termType": "ResolvedPropertyShape"
+            },
+            "value": null
+          }
+        ],
+        "normalizedReplay": [
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                "language": "",
+                "termType": "Literal",
+                "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://www.w3.org/2002/07/owl#versionInfo"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Warning",
+            "sourceShape": {
+              "maxCount": 0,
+              "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+              "path": "http://www.w3.org/2002/07/owl#versionInfo",
+              "termType": "ResolvedPropertyShape"
+            },
+            "value": null
+          }
+        ]
+      },
+      "durationMs": 3157.6448999999993,
+      "finishedAt": "2026-12-15T21:07:18.052Z",
+      "commands": [
+        {
+          "label": "H2-assess",
+          "startedAt": "2026-12-15T21:07:14.896Z",
+          "finishedAt": "2026-12-15T21:07:16.441Z",
+          "durationMs": 1545.0454000000009,
+          "exitCode": 1,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "packages/core/dist/validateDcatProfile.js",
+            "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H2",
+            "data/eswc2027-supplementary-evaluation/attempt-01/frozen/profile",
+            "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/assessment"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H2-assess/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H2-assess/stderr.log"
+        },
+        {
+          "label": "H2-replay",
+          "startedAt": "2026-12-15T21:07:16.443Z",
+          "finishedAt": "2026-12-15T21:07:18.028Z",
+          "durationMs": 1585.9393,
+          "exitCode": 1,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "packages/core/dist/validateDcatProfile.js",
+            "--replay",
+            "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/assessment"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H2-replay/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H2-replay/stderr.log"
+        }
+      ],
+      "design": {
+        "id": "H2",
+        "edit": "Add a controlled deprecated owl:versionInfo literal to the dataset",
+        "constraints": [
+          "versionInfo"
+        ],
+        "expected": {
+          "conforms": false,
+          "counts": {
+            "violations": 0,
+            "warnings": 1,
+            "info": 0
+          }
+        },
+        "focusNode": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "patch": [
+          {
+            "op": "add",
+            "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> <http://www.w3.org/2002/07/owl#versionInfo> \"controlled-test-marker\" ."
+          }
+        ],
+        "input": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H2/metadata/dcat-ap-de.ttl",
+          "bytes": 4416,
+          "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339"
+        },
+        "inputPackage": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H2"
+      },
+      "assessmentDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/assessment",
+      "dependencyLock": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/assessment/profile.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      "nativeReplayOutcome": "completed, flag and severity counts matched",
+      "findingComparisonScope": "All fields in the returned arrays. Original report hash verified. No second report graph compared."
+    },
+    {
+      "id": "H3",
+      "run": "data/eswc2027-supplementary-evaluation/attempt-01",
+      "status": "passed",
+      "expected": {
+        "conforms": false,
+        "counts": {
+          "violations": 2,
+          "warnings": 1,
+          "info": 0
+        }
+      },
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H3/metadata/dcat-ap-de.ttl",
+        "bytes": 4093,
+        "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7"
+      },
+      "startedAt": "2026-12-15T21:07:18.054Z",
+      "evidence": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3"
+      ],
+      "pin": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c",
+      "original": {
+        "schemaVersion": "sodpub-official-dcat-validation-1",
+        "status": "completed",
+        "generatedAt": "2026-12-15T21:07:19.483Z",
+        "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "profile": "govdata-dcat-ap-de-3.0",
+        "upstreamProfile": "v30_de_spec",
+        "upstream": {
+          "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+          "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+        },
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "conforms": false,
+        "counts": {
+          "violations": 2,
+          "warnings": 1,
+          "info": 0
+        },
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+          "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7",
+          "quadCount": 26
+        },
+        "shapeQuads": 3089,
+        "contextQuads": 31552,
+        "results": [
+          {
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/description"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:description MUSS MINDESTEN einmal vorkommen.",
+                "language": "de",
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+              }
+            ]
+          },
+          {
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/title"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen.",
+                "language": "de",
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+              }
+            ]
+          },
+          {
+            "severity": "http://www.w3.org/ns/shacl#Warning",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://www.w3.org/2002/07/owl#versionInfo"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "BlankNode",
+              "value": "n3-2"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden.",
+                "language": "",
+                "datatype": "http://www.w3.org/2001/XMLSchema#string"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+          "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+          "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+          "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+        ],
+        "evidence": {
+          "shapesSha256": "22db2452000d2bbcb852d3504886bcd5d43d4d313c7197414ba2dcc4b58ee486",
+          "reportSha256": "9f2a31ed7327e0589356981f9c04db7202cf4fb5e89f1564e25a3ce254d765d9"
+        }
+      },
+      "replayed": {
+        "schemaVersion": "sodpub-official-dcat-validation-1",
+        "status": "completed",
+        "generatedAt": "2026-12-15T21:07:21.062Z",
+        "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "profile": "govdata-dcat-ap-de-3.0",
+        "upstreamProfile": "v30_de_spec",
+        "upstream": {
+          "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+          "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+        },
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "conforms": false,
+        "counts": {
+          "violations": 2,
+          "warnings": 1,
+          "info": 0
+        },
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+          "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7",
+          "quadCount": 26
+        },
+        "shapeQuads": 3089,
+        "contextQuads": 31552,
+        "results": [
+          {
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/description"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:description MUSS MINDESTEN einmal vorkommen.",
+                "language": "de",
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+              }
+            ]
+          },
+          {
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/title"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen.",
+                "language": "de",
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+              }
+            ]
+          },
+          {
+            "severity": "http://www.w3.org/ns/shacl#Warning",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://www.w3.org/2002/07/owl#versionInfo"
+            },
+            "value": null,
+            "sourceShape": {
+              "termType": "BlankNode",
+              "value": "n3-2"
+            },
+            "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+            "messages": [
+              {
+                "termType": "Literal",
+                "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden.",
+                "language": "",
+                "datatype": "http://www.w3.org/2001/XMLSchema#string"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+          "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+          "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+          "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+        ],
+        "inputHashesVerified": true
+      },
+      "comparison": {
+        "checks": {
+          "input": true,
+          "dependencies": true,
+          "retainedReportAndShapes": true,
+          "expectedCounts": true,
+          "expectedConformance": true,
+          "targetedConstraints": true,
+          "conformanceEqual": true,
+          "countsEqual": true,
+          "nativeInputHashesVerified": true,
+          "exitSemantics": true
+        },
+        "originalMatches": {
+          "found": [
+            "description",
+            "title",
+            "versionInfo"
+          ],
+          "matched": true
+        },
+        "replayMatches": {
+          "found": [
+            "description",
+            "title",
+            "versionInfo"
+          ],
+          "matched": true
+        },
+        "rawOrderedFindingsEqual": true,
+        "rawFindingMultisetsEqual": true,
+        "normalizedCompleteFindingsEqual": true,
+        "normalizedOriginal": [
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                "language": "",
+                "termType": "Literal",
+                "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://www.w3.org/2002/07/owl#versionInfo"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Warning",
+            "sourceShape": {
+              "maxCount": 0,
+              "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+              "path": "http://www.w3.org/2002/07/owl#versionInfo",
+              "termType": "ResolvedPropertyShape"
+            },
+            "value": null
+          },
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+                "language": "de",
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:description MUSS MINDESTEN einmal vorkommen."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/description"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6"
+            },
+            "value": null
+          },
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+                "language": "de",
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/title"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+            },
+            "value": null
+          }
+        ],
+        "normalizedReplay": [
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                "language": "",
+                "termType": "Literal",
+                "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://www.w3.org/2002/07/owl#versionInfo"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Warning",
+            "sourceShape": {
+              "maxCount": 0,
+              "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+              "path": "http://www.w3.org/2002/07/owl#versionInfo",
+              "termType": "ResolvedPropertyShape"
+            },
+            "value": null
+          },
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+                "language": "de",
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:description MUSS MINDESTEN einmal vorkommen."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/description"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6"
+            },
+            "value": null
+          },
+          {
+            "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "focusNode": {
+              "termType": "NamedNode",
+              "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+            },
+            "messages": [
+              {
+                "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+                "language": "de",
+                "termType": "Literal",
+                "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen."
+              }
+            ],
+            "path": {
+              "termType": "NamedNode",
+              "value": "http://purl.org/dc/terms/title"
+            },
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": {
+              "termType": "NamedNode",
+              "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+            },
+            "value": null
+          }
+        ]
+      },
+      "durationMs": 3120.0948000000026,
+      "finishedAt": "2026-12-15T21:07:21.174Z",
+      "commands": [
+        {
+          "label": "H3-assess",
+          "startedAt": "2026-12-15T21:07:18.055Z",
+          "finishedAt": "2026-12-15T21:07:19.622Z",
+          "durationMs": 1567.6221999999998,
+          "exitCode": 1,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "packages/core/dist/validateDcatProfile.js",
+            "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H3",
+            "data/eswc2027-supplementary-evaluation/attempt-01/frozen/profile",
+            "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/assessment"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H3-assess/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H3-assess/stderr.log"
+        },
+        {
+          "label": "H3-replay",
+          "startedAt": "2026-12-15T21:07:19.624Z",
+          "finishedAt": "2026-12-15T21:07:21.153Z",
+          "durationMs": 1528.3706999999995,
+          "exitCode": 1,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "packages/core/dist/validateDcatProfile.js",
+            "--replay",
+            "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/assessment"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H3-replay/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H3-replay/stderr.log"
+        }
+      ],
+      "design": {
+        "id": "H3",
+        "edit": "Remove the dataset title and description and add the same deprecated literal",
+        "constraints": [
+          "title",
+          "description",
+          "versionInfo"
+        ],
+        "expected": {
+          "conforms": false,
+          "counts": {
+            "violations": 2,
+            "warnings": 1,
+            "info": 0
+          }
+        },
+        "focusNode": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6",
+        "patch": [
+          {
+            "op": "remove",
+            "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:title \"Technical resource evaluation sample K4\" ."
+          },
+          {
+            "op": "remove",
+            "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:description \"Prespecified technical evaluation; automated asserted actor, no independent domain judgment.\" ."
+          },
+          {
+            "op": "add",
+            "line": "<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> <http://www.w3.org/2002/07/owl#versionInfo> \"controlled-test-marker\" ."
+          }
+        ],
+        "input": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H3/metadata/dcat-ap-de.ttl",
+          "bytes": 4093,
+          "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7"
+        },
+        "inputPackage": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H3"
+      },
+      "assessmentDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/assessment",
+      "dependencyLock": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/assessment/profile.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      "nativeReplayOutcome": "completed, flag and severity counts matched",
+      "findingComparisonScope": "All fields in the returned arrays. Original report hash verified. No second report graph compared."
+    },
+    {
+      "id": "M1",
+      "run": "data/eswc2027-supplementary-evaluation/attempt-01",
+      "status": "passed",
+      "expected": {
+        "rows": 20,
+        "entities": 61,
+        "records": 20,
+        "observations": 40,
+        "stations": 1,
+        "relations": 60,
+        "triples": 222,
+        "decimals": 40,
+        "generator": "sodpub-shared-instance-rdf-1",
+        "softwarePolicy": "recorded",
+        "matchingTurtle": true,
+        "positivePolicy": true,
+        "strictPreviewExportable": false
+      },
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/K4.csv",
+        "bytes": 1171,
+        "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+      },
+      "startedAt": "2026-12-15T21:07:21.175Z",
+      "evidence": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/semantic",
+        "data/eswc2027-supplementary-evaluation/attempt-01/http"
+      ],
+      "pin": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c",
+      "jobId": "c06e50dc-f29b-4938-9b38-c5585eeda5a7",
+      "jobDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output",
+      "review": {
+        "proposals": 85,
+        "changed": 60,
+        "input": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/original/dataset.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "reviewed": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/improved/dataset_improved.csv",
+          "bytes": 880,
+          "sha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10"
+        }
+      },
+      "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+      "control": {
+        "graphPolicy": {
+          "acyclic": true,
+          "maxIncomingSources": 20,
+          "connected": true,
+          "maxOutgoingTargets": 2,
+          "requireOutgoingReferences": true
+        },
+        "graphPolicyAssessment": {
+          "methodVersion": "sodpub-combined-graph-policy-5",
+          "policy": {
+            "acyclic": true,
+            "maxIncomingSources": 20,
+            "connected": true,
+            "maxOutgoingTargets": 2,
+            "requireOutgoingReferences": true
+          },
+          "passed": false,
+          "cyclicGroups": 0,
+          "cyclicReferences": 0,
+          "incomingSources": {
+            "maximum": 20,
+            "observedMaximum": 20,
+            "aboveMaximum": 0,
+            "findings": []
+          },
+          "connectivity": {
+            "groups": 1,
+            "entities": 61,
+            "isolatedEntities": 0
+          },
+          "outgoingTargets": {
+            "maximum": 2,
+            "observedMaximum": 3,
+            "aboveMaximum": 20,
+            "findings": [
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11939",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11974",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11980",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11985",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11999",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12012",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12043",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12045",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12048",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12052",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12053",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12058",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12071",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12085",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12141",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12183",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12209",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12212",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12262",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12292",
+                "targets": 3
+              }
+            ]
+          },
+          "primarySourceCoverage": {
+            "sourceEntities": 20,
+            "withOutgoingReferences": 20,
+            "withoutOutgoingReferences": 0,
+            "findings": []
+          }
+        },
+        "exportable": false,
+        "schemaVersion": "sodpub-instance-rdf-preview-1",
+        "revision": "e9e1a80f3740d30712e947b3ecf9f70fdd5985be71d6ab61d727c5b944a53b18",
+        "methodVersion": "sodpub-shared-instance-rdf-1",
+        "classIRIs": [
+          "https://example.org/k4/vocab/DailyWindRecord"
+        ],
+        "subjects": 20,
+        "triples": 222,
+        "emittedCells": 101,
+        "omittedEmptyValues": 0,
+        "identityScope": {
+          "schemaVersion": "sodpub-shared-instance-identity-scope-1",
+          "primaryIdentity": "unique-source-rows",
+          "childIdentity": "explicit-per-model-or-inherited-source-rows",
+          "literals": "consistent-distinct-child-entities",
+          "hierarchyLinks": "distinct-parent-child-pairs",
+          "relationshipCounts": "occurrence-references",
+          "targetCardinality": "distinct-source-entities",
+          "knownForeignEntities": 0,
+          "acrossModelMerging": false,
+          "acrossJobMerging": false,
+          "approvalGranted": false
+        },
+        "nestedResourceModels": [
+          {
+            "definition": {
+              "key": "gust",
+              "propertyIRI": "https://example.org/k4/vocab/maximumGust",
+              "classIRI": "http://www.w3.org/ns/sosa/Observation",
+              "iriPrefix": "https://example.org/k4/gust/",
+              "assignments": [
+                {
+                  "columnIndex": 4,
+                  "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+                }
+              ]
+            },
+            "subjects": 20,
+            "emittedValues": 20,
+            "omittedEmptyValues": 0,
+            "sourceOccurrences": 20,
+            "distinctHierarchyLinks": 20,
+            "literalColumns": [
+              {
+                "columnIndex": 4,
+                "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+                "datatype": "decimal"
+              }
+            ],
+            "examples": [
+              {
+                "row": 1,
+                "identifier": "K4-00011-11939",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11939",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+              },
+              {
+                "row": 2,
+                "identifier": "K4-00011-11974",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11974",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+              },
+              {
+                "row": 3,
+                "identifier": "K4-00011-11980",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11980",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+              },
+              {
+                "row": 4,
+                "identifier": "K4-00011-11985",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11985",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+              },
+              {
+                "row": 5,
+                "identifier": "K4-00011-11999",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11999",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+              }
+            ]
+          },
+          {
+            "definition": {
+              "key": "mean",
+              "propertyIRI": "https://example.org/k4/vocab/meanWindSpeed",
+              "classIRI": "http://www.w3.org/ns/sosa/Observation",
+              "iriPrefix": "https://example.org/k4/mean/",
+              "assignments": [
+                {
+                  "columnIndex": 5,
+                  "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+                }
+              ]
+            },
+            "subjects": 20,
+            "emittedValues": 20,
+            "omittedEmptyValues": 0,
+            "sourceOccurrences": 20,
+            "distinctHierarchyLinks": 20,
+            "literalColumns": [
+              {
+                "columnIndex": 5,
+                "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+                "datatype": "decimal"
+              }
+            ],
+            "examples": [
+              {
+                "row": 1,
+                "identifier": "K4-00011-11939",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11939",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+              },
+              {
+                "row": 2,
+                "identifier": "K4-00011-11974",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11974",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+              },
+              {
+                "row": 3,
+                "identifier": "K4-00011-11980",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11980",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+              },
+              {
+                "row": 4,
+                "identifier": "K4-00011-11985",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11985",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+              },
+              {
+                "row": 5,
+                "identifier": "K4-00011-11999",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11999",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+              }
+            ]
+          },
+          {
+            "definition": {
+              "key": "station",
+              "propertyIRI": "http://purl.org/dc/terms/references",
+              "classIRI": "https://example.org/k4/vocab/Station",
+              "iriPrefix": "https://example.org/k4/station/",
+              "assignments": [
+                {
+                  "columnIndex": 1,
+                  "propertyIRI": "http://purl.org/dc/terms/identifier"
+                }
+              ],
+              "identity": {
+                "schemaVersion": "sodpub-shared-child-identity-1",
+                "columnIndices": [
+                  1
+                ],
+                "literalConflict": "reject"
+              }
+            },
+            "subjects": 1,
+            "emittedValues": 1,
+            "omittedEmptyValues": 0,
+            "sourceOccurrences": 20,
+            "distinctHierarchyLinks": 20,
+            "sharedIdentity": {
+              "schemaVersion": "sodpub-shared-child-identity-plan-1",
+              "identity": {
+                "schemaVersion": "sodpub-shared-child-identity-1",
+                "columnIndices": [
+                  1
+                ],
+                "literalConflict": "reject"
+              },
+              "subjectDefinition": {
+                "columnIndex": 1,
+                "iriPrefix": "https://example.org/k4/station/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/Station"
+              },
+              "occurrences": 20,
+              "candidateEntities": 1,
+              "validEntities": 1,
+              "sharedEntities": 1,
+              "repeatedOccurrences": 19,
+              "invalidIdentityOccurrences": 0,
+              "occurrenceIdentifierCounts": {
+                "empty": 0,
+                "whitespace": 0,
+                "dot-segment": 0,
+                "too-long": 0
+              },
+              "entityIdentityCounts": {
+                "empty": 0,
+                "whitespace": 0,
+                "dot-segment": 0,
+                "too-long": 0,
+                "duplicate": 0
+              },
+              "identityIssues": [],
+              "examples": [
+                {
+                  "row": 1,
+                  "identifier": "11",
+                  "subjectIRI": "https://example.org/k4/station/11",
+                  "occurrences": 20
+                }
+              ],
+              "conflictingEntities": 0,
+              "conflictingOccurrences": 0,
+              "conflictingCells": 0,
+              "conflictFindings": [],
+              "identityValid": true,
+              "valuesConsistent": true,
+              "scope": {
+                "includedOccurrencesOnly": true,
+                "presenceAssessed": false,
+                "domainRangeAssessed": false,
+                "literalRulesAssessed": false,
+                "approvalGranted": false,
+                "rdfGenerated": false
+              }
+            },
+            "literalColumns": [
+              {
+                "columnIndex": 1,
+                "propertyIRI": "http://purl.org/dc/terms/identifier",
+                "datatype": "string"
+              }
+            ],
+            "examples": [
+              {
+                "row": 1,
+                "identifier": "11",
+                "subjectIRI": "https://example.org/k4/station/11",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+              }
+            ]
+          }
+        ],
+        "nestedSubjects": 41,
+        "allSubjects": 61,
+        "combinedRelations": {
+          "methodVersion": "sodpub-combined-relation-graph-5",
+          "connectivity": {
+            "entities": 61,
+            "groups": 1,
+            "isolatedEntities": 0,
+            "largestGroup": 61,
+            "findings": [
+              {
+                "representativeIRI": "https://example.org/k4/gust/K4-00011-11939",
+                "entities": 61,
+                "isolated": false
+              }
+            ]
+          },
+          "incomingSources": {
+            "targetedEntities": 41,
+            "maximum": 20,
+            "distribution": [
+              {
+                "sources": 1,
+                "targets": 40
+              },
+              {
+                "sources": 20,
+                "targets": 1
+              }
+            ],
+            "findings": [
+              {
+                "targetIRI": "https://example.org/k4/station/11",
+                "sources": 20
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11939",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11974",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11980",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11985",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11999",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12012",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12043",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12045",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12048",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12052",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12053",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12058",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12071",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12085",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12141",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12183",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12209",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12212",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12262",
+                "sources": 1
+              }
+            ]
+          },
+          "outgoingTargets": {
+            "referencingEntities": 20,
+            "maximum": 3,
+            "distribution": [
+              {
+                "targets": 3,
+                "sources": 20
+              }
+            ],
+            "findings": [
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11939",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11974",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11980",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11985",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11999",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12012",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12043",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12045",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12048",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12052",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12053",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12058",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12071",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12085",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12141",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12183",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12209",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12212",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12262",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12292",
+                "targets": 3
+              }
+            ]
+          },
+          "primarySourceCoverage": {
+            "sourceEntities": 20,
+            "withOutgoingReferences": 20,
+            "withoutOutgoingReferences": 0,
+            "findings": []
+          },
+          "participatingEntities": 61,
+          "resolvedReferences": 60,
+          "distinctRelations": 60,
+          "cyclicGroups": 0,
+          "cyclicEntities": 0,
+          "cyclicReferences": 0,
+          "cyclicRelations": 0,
+          "findings": []
+        },
+        "emittedRelations": 60,
+        "omittedEmptyReferences": 0,
+        "relationColumns": [],
+        "mappedColumns": [
+          {
+            "columnIndex": 0,
+            "propertyIRI": "https://example.org/k4/vocab/studyRowId",
+            "datatype": "string"
+          },
+          {
+            "columnIndex": 2,
+            "propertyIRI": "https://example.org/k4/vocab/referenceDateCode",
+            "datatype": "string"
+          },
+          {
+            "columnIndex": 3,
+            "propertyIRI": "https://example.org/k4/vocab/qualityCode",
+            "datatype": "string"
+          }
+        ],
+        "excludedColumns": [],
+        "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+        "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+        "applicationSha256": "d2d2eaff21f85a9e098d90bc8c2429cd53383769b1b8165181a77590d33fda6a",
+        "relationReviewsSha256": null,
+        "targetEvidence": [],
+        "nestedResourceReviewsSha256": "242e6414541c5b59f3f494ba2da7f58bd9be8c6f1b4d861715442a7e3d259260",
+        "nestedRelationReviewsSha256": null,
+        "nestedResourceEvidence": [
+          {
+            "key": "gust",
+            "actor": "eswc-supplement-automated",
+            "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+            "timestamp": "2026-12-15T21:08:06.339Z",
+            "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+            "source": {
+              "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+              "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+              "parentDefinition": {
+                "columnIndex": 0,
+                "iriPrefix": "https://example.org/k4/record/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+              },
+              "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+              "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+              "parentReviewIndex": 4
+            },
+            "assessmentSha256": "b502c3dcde646a5de6ed94c4df65018704c63c59c8b9754f07fcb2aa16a34680"
+          },
+          {
+            "key": "mean",
+            "actor": "eswc-supplement-automated",
+            "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+            "timestamp": "2026-12-15T21:08:06.424Z",
+            "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+            "source": {
+              "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+              "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+              "parentDefinition": {
+                "columnIndex": 0,
+                "iriPrefix": "https://example.org/k4/record/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+              },
+              "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+              "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+              "parentReviewIndex": 4
+            },
+            "assessmentSha256": "4c5be1d1f9065c60981449ab07aeab1af2c265aaae11f88e5bbafeaaffd65b6a"
+          },
+          {
+            "key": "station",
+            "actor": "eswc-supplement-automated",
+            "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+            "timestamp": "2026-12-15T21:08:06.514Z",
+            "identityBinding": {
+              "schemaVersion": "sodpub-shared-child-identity-binding-1",
+              "childDefinition": {
+                "columnIndex": 1,
+                "iriPrefix": "https://example.org/k4/station/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/Station"
+              },
+              "identity": {
+                "schemaVersion": "sodpub-shared-child-identity-1",
+                "columnIndices": [
+                  1
+                ],
+                "literalConflict": "reject"
+              },
+              "ancestors": [],
+              "scope": "included-source-occurrences",
+              "acrossModelMerging": false
+            },
+            "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+            "source": {
+              "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+              "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+              "parentDefinition": {
+                "columnIndex": 0,
+                "iriPrefix": "https://example.org/k4/record/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+              },
+              "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+              "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+              "parentReviewIndex": 4
+            },
+            "assessmentSha256": "4f03bd49544188d1f7d0a50bd514c7eb26b5b058c6da8474d60cc7e7a36b28c7"
+          }
+        ],
+        "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+        "classIRI": "https://example.org/k4/vocab/DailyWindRecord",
+        "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+        "bytes": 28577,
+        "sample": "<https://example.org/k4/record/K4-00011-11939> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/k4/vocab/DailyWindRecord> .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/studyRowId> \"K4-00011-11939\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/referenceDateCode> \"20240107\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/qualityCode> \"   10\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/maximumGust> <https://example.org/k4/gust/K4-00011-11939> .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/meanWindSpeed> <https://example.org/k4/mean/K4-00011-11939> .\n<https://example.org/k4/record/K4-00011-11939> <http://purl.org/dc/terms/references> <https://example.org/k4/station/11> .\n<https://example.org/k4/record/K4-00011-11974> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/k4/vocab/DailyWindRecord> .\n<https://example.org/k4/record/K4-00011-11974> <https://example.org/k4/vocab/studyRowId> \"K4-00011-11974\" .\n<https://example.org/k4/record/K4-00011-11974> <https://example.org/k4/vocab/referenceDateCode> \"20240211\" ."
+      },
+      "revision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+      "exportFolder": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/instance-rdf/8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+      "original": {
+        "turtle": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/instance-rdf/8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f/instances.ttl",
+          "bytes": 28577,
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+        },
+        "evidence": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/instance-rdf/8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f/evidence.json",
+          "bytes": 22743,
+          "sha256": "1a744be76a9da987705ae7a88a0ecdb562a229f6767fb2056915e90ac9ec7236"
+        },
+        "software": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/instance-rdf/8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f/software.json",
+          "bytes": 121866,
+          "sha256": "5cef89657001c586137ab3aac76ce4069b9df3aad4e161568da808762c271ec8"
+        },
+        "source": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/improved/dataset_improved.csv",
+          "bytes": 880,
+          "sha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10"
+        },
+        "csvw": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/csvw-metadata.json",
+          "bytes": 1719,
+          "sha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62"
+        },
+        "nestedReviews": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/nested-resource-reviews.json",
+          "bytes": 17257,
+          "sha256": "242e6414541c5b59f3f494ba2da7f58bd9be8c6f1b4d861715442a7e3d259260"
+        },
+        "generator": "sodpub-shared-instance-rdf-1",
+        "triples": 222,
+        "graphPolicy": {
+          "acyclic": true,
+          "maxIncomingSources": 20,
+          "connected": true,
+          "maxOutgoingTargets": 3,
+          "requireOutgoingReferences": true
+        },
+        "policyAssessment": {
+          "methodVersion": "sodpub-combined-graph-policy-5",
+          "policy": {
+            "acyclic": true,
+            "maxIncomingSources": 20,
+            "connected": true,
+            "maxOutgoingTargets": 3,
+            "requireOutgoingReferences": true
+          },
+          "passed": true,
+          "cyclicGroups": 0,
+          "cyclicReferences": 0,
+          "incomingSources": {
+            "maximum": 20,
+            "observedMaximum": 20,
+            "aboveMaximum": 0,
+            "findings": []
+          },
+          "connectivity": {
+            "groups": 1,
+            "entities": 61,
+            "isolatedEntities": 0
+          },
+          "outgoingTargets": {
+            "maximum": 3,
+            "observedMaximum": 3,
+            "aboveMaximum": 0,
+            "findings": []
+          },
+          "primarySourceCoverage": {
+            "sourceEntities": 20,
+            "withOutgoingReferences": 20,
+            "withoutOutgoingReferences": 0,
+            "findings": []
+          }
+        }
+      },
+      "snapshot": {
+        "manifest": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/snapshot/manifest.json",
+          "bytes": 475631,
+          "sha256": "a82813e66c5230065e44749280c8dfadbaceafc82a59635c708912c85107c6ab"
+        },
+        "files": 2454,
+        "bytes": 32880058,
+        "revision": "39a55c880118c22cf0dd4b2d93574b990c777a7ac86425d9cd3b90100130c1e7"
+      },
+      "nativeReplay": {
+        "schemaVersion": "sodpub-semantic-replay-result-1",
+        "attemptId": "41f63467-03ea-4a4d-8f6e-c45dd05bc93a",
+        "planRevision": "e3f90dfc8175fdb75dd37fc095298a586aa3d5711a2d465253decd21b26f3b5a",
+        "actor": "eswc-supplement-automated",
+        "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+        "startedAt": "2026-12-15T21:09:34.086Z",
+        "finishedAt": "2026-12-15T21:09:43.847Z",
+        "status": "matched",
+        "jobId": "c06e50dc-f29b-4938-9b38-c5585eeda5a7",
+        "referenceRevision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+        "policy": "recorded",
+        "originalSoftwareIdentitySha256": "3b6939da23f54e21883b54e01f881b58a0a4ec0f657dbeac0b7e5c4b34c3797a",
+        "replaySoftwareIdentitySha256": "3b6939da23f54e21883b54e01f881b58a0a4ec0f657dbeac0b7e5c4b34c3797a",
+        "originalSoftwareMatches": true,
+        "expected": {
+          "evidenceSha256": "1a744be76a9da987705ae7a88a0ecdb562a229f6767fb2056915e90ac9ec7236",
+          "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577,
+          "triples": 222,
+          "methodVersion": "sodpub-shared-instance-rdf-1",
+          "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+          "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+          "graphPolicy": {
+            "acyclic": true,
+            "maxIncomingSources": 20,
+            "connected": true,
+            "maxOutgoingTargets": 3,
+            "requireOutgoingReferences": true
+          }
+        },
+        "actual": {
+          "revision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+          "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577,
+          "triples": 222,
+          "methodVersion": "sodpub-shared-instance-rdf-1",
+          "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+          "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+          "graphPolicyPassed": true
+        },
+        "checks": {
+          "rdfBytes": true,
+          "revision": true,
+          "generator": true,
+          "triples": true,
+          "sourceBindings": true,
+          "restorationAfter": true,
+          "softwareAfter": true
+        },
+        "sourceOwnership": "released-after-settlement",
+        "error": null,
+        "artifacts": [
+          {
+            "path": "attempt.json",
+            "bytes": 3164,
+            "sha256": "3e7a4761660b8353c57925ed487f465c3f87f9b051da8103ff2a25e6bd893f0a"
+          },
+          {
+            "path": "current-software.json",
+            "bytes": 121866,
+            "sha256": "98bbb10b4872ca418d64e0c888d879a7a2738df8008c07382121bd865171f005"
+          },
+          {
+            "path": "reference-evidence.json",
+            "bytes": 22743,
+            "sha256": "1a744be76a9da987705ae7a88a0ecdb562a229f6767fb2056915e90ac9ec7236"
+          },
+          {
+            "path": "reference.ttl",
+            "bytes": 28577,
+            "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+          },
+          {
+            "path": "reference-software.json",
+            "bytes": 121866,
+            "sha256": "5cef89657001c586137ab3aac76ce4069b9df3aad4e161568da808762c271ec8"
+          },
+          {
+            "path": "replayed.ttl",
+            "bytes": 28577,
+            "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+          },
+          {
+            "path": "replayed-preview.json",
+            "bytes": 21128,
+            "sha256": "0018f9dd6fac491760845dca6583c089595392567bd596820f114a47979b38e4"
+          }
+        ]
+      },
+      "inspection": {
+        "schemaVersion": "sodpub-semantic-replay-result-inspection-1",
+        "status": "matched",
+        "attemptId": "41f63467-03ea-4a4d-8f6e-c45dd05bc93a",
+        "resultSha256": "a8924b6e5e16e92151eee9e6d0129400efa0e0d3dab44434a6997ef8849bfde3",
+        "files": 8,
+        "sourceOwnership": "released-after-settlement",
+        "bytesVerified": true,
+        "sourceDataAndExecutableEnvironment": "not-included-in-result-capsule",
+        "comparison": "retained-local-replay-result-only"
+      },
+      "replayed": {
+        "turtle": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/replayed.ttl",
+          "bytes": 28577,
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+        },
+        "generator": "sodpub-shared-instance-rdf-1",
+        "triples": 222,
+        "graphPolicy": {
+          "acyclic": true,
+          "maxIncomingSources": 20,
+          "connected": true,
+          "maxOutgoingTargets": 3,
+          "requireOutgoingReferences": true
+        },
+        "policyAssessment": {
+          "methodVersion": "sodpub-combined-graph-policy-5",
+          "policy": {
+            "acyclic": true,
+            "maxIncomingSources": 20,
+            "connected": true,
+            "maxOutgoingTargets": 3,
+            "requireOutgoingReferences": true
+          },
+          "passed": true,
+          "cyclicGroups": 0,
+          "cyclicReferences": 0,
+          "incomingSources": {
+            "maximum": 20,
+            "observedMaximum": 20,
+            "aboveMaximum": 0,
+            "findings": []
+          },
+          "connectivity": {
+            "groups": 1,
+            "entities": 61,
+            "isolatedEntities": 0
+          },
+          "outgoingTargets": {
+            "maximum": 3,
+            "observedMaximum": 3,
+            "aboveMaximum": 0,
+            "findings": []
+          },
+          "primarySourceCoverage": {
+            "sourceEntities": 20,
+            "withOutgoingReferences": 20,
+            "withoutOutgoingReferences": 0,
+            "findings": []
+          }
+        }
+      },
+      "checks": {
+        "nativeMatched": true,
+        "nativeChecks": true,
+        "snapshot": true,
+        "inspection": true,
+        "software": true,
+        "turtle": true,
+        "bytes": true,
+        "triples": true,
+        "source": true,
+        "csvw": true,
+        "method": true,
+        "revision": true,
+        "mappings": true,
+        "policy": true,
+        "policyDetails": true,
+        "stricterPreview": true,
+        "graphs": true,
+        "nativeCounts": true
+      },
+      "graph": {
+        "rows": 20,
+        "triples": 222,
+        "entities": 61,
+        "records": 20,
+        "observations": 40,
+        "stations": 1,
+        "relations": 60,
+        "decimals": 40
+      },
+      "durationMs": 144315.8668,
+      "finishedAt": "2026-12-15T21:09:45.491Z",
+      "commands": [
+        {
+          "label": "M1-preview",
+          "startedAt": "2026-12-15T21:08:14.166Z",
+          "finishedAt": "2026-12-15T21:08:20.255Z",
+          "durationMs": 6089.033200000005,
+          "exitCode": 0,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "services/api/dist/manageDataSnapshots.js",
+            "preview",
+            "--data-dir",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data",
+            "--all-processes-stopped",
+            "true",
+            "--capacity",
+            "standard"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-preview/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-preview/stderr.log"
+        },
+        {
+          "label": "M1-create",
+          "startedAt": "2026-12-15T21:08:20.258Z",
+          "finishedAt": "2026-12-15T21:08:44.725Z",
+          "durationMs": 24466.982900000003,
+          "exitCode": 0,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "services/api/dist/manageDataSnapshots.js",
+            "create",
+            "--data-dir",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data",
+            "--all-processes-stopped",
+            "true",
+            "--capacity",
+            "standard",
+            "--output",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/snapshot",
+            "--revision",
+            "39a55c880118c22cf0dd4b2d93574b990c777a7ac86425d9cd3b90100130c1e7",
+            "--actor",
+            "eswc-supplement-automated",
+            "--rationale",
+            "Technical review for supplementary K4 mapping. No independent domain judgment."
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-create/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-create/stderr.log"
+        },
+        {
+          "label": "M1-restore",
+          "startedAt": "2026-12-15T21:08:44.732Z",
+          "finishedAt": "2026-12-15T21:09:13.554Z",
+          "durationMs": 28821.866800000018,
+          "exitCode": 0,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "services/api/dist/manageDataSnapshots.js",
+            "restore",
+            "--snapshot",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/snapshot",
+            "--manifest-sha256",
+            "a82813e66c5230065e44749280c8dfadbaceafc82a59635c708912c85107c6ab",
+            "--all-processes-stopped",
+            "true",
+            "--output",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/restored",
+            "--actor",
+            "eswc-supplement-automated",
+            "--rationale",
+            "Technical review for supplementary K4 mapping. No independent domain judgment."
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-restore/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-restore/stderr.log"
+        },
+        {
+          "label": "M1-inspect",
+          "startedAt": "2026-12-15T21:09:13.556Z",
+          "finishedAt": "2026-12-15T21:09:23.594Z",
+          "durationMs": 10038.641299999988,
+          "exitCode": 0,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "services/api/dist/manageSemanticReplay.js",
+            "inspect",
+            "--snapshot",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/snapshot",
+            "--manifest-sha256",
+            "a82813e66c5230065e44749280c8dfadbaceafc82a59635c708912c85107c6ab",
+            "--all-processes-stopped",
+            "true",
+            "--data-dir",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/restored",
+            "--job-id",
+            "c06e50dc-f29b-4938-9b38-c5585eeda5a7",
+            "--rdf-revision",
+            "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+            "--software-policy",
+            "recorded"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-inspect/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-inspect/stderr.log"
+        },
+        {
+          "label": "M1-run",
+          "startedAt": "2026-12-15T21:09:23.603Z",
+          "finishedAt": "2026-12-15T21:09:43.888Z",
+          "durationMs": 20284.47880000001,
+          "exitCode": 0,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "services/api/dist/manageSemanticReplay.js",
+            "run",
+            "--snapshot",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/snapshot",
+            "--manifest-sha256",
+            "a82813e66c5230065e44749280c8dfadbaceafc82a59635c708912c85107c6ab",
+            "--all-processes-stopped",
+            "true",
+            "--data-dir",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/restored",
+            "--job-id",
+            "c06e50dc-f29b-4938-9b38-c5585eeda5a7",
+            "--rdf-revision",
+            "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+            "--software-policy",
+            "recorded",
+            "--plan-sha256",
+            "e3f90dfc8175fdb75dd37fc095298a586aa3d5711a2d465253decd21b26f3b5a",
+            "--output",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay",
+            "--actor",
+            "eswc-supplement-automated",
+            "--rationale",
+            "Technical review for supplementary K4 mapping. No independent domain judgment."
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-run/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-run/stderr.log"
+        },
+        {
+          "label": "M1-inspect-result",
+          "startedAt": "2026-12-15T21:09:43.890Z",
+          "finishedAt": "2026-12-15T21:09:45.458Z",
+          "durationMs": 1567.2850000000035,
+          "exitCode": 0,
+          "signal": null,
+          "executable": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "services/api/dist/manageSemanticReplay.js",
+            "inspect-result",
+            "--output",
+            "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay",
+            "--result-sha256",
+            "a8924b6e5e16e92151eee9e6d0129400efa0e0d3dab44434a6997ef8849bfde3"
+          ],
+          "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-inspect-result/stdout.log",
+          "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-inspect-result/stderr.log"
+        }
+      ],
+      "configuration": {
+        "primary": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/record/",
+          "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+        },
+        "columns": [
+          {
+            "columnIndex": 0,
+            "propertyIRI": "https://example.org/k4/vocab/studyRowId"
+          },
+          {
+            "columnIndex": 2,
+            "propertyIRI": "https://example.org/k4/vocab/referenceDateCode"
+          },
+          {
+            "columnIndex": 3,
+            "propertyIRI": "https://example.org/k4/vocab/qualityCode"
+          }
+        ],
+        "children": [
+          {
+            "key": "gust",
+            "propertyIRI": "https://example.org/k4/vocab/maximumGust",
+            "classIRI": "http://www.w3.org/ns/sosa/Observation",
+            "iriPrefix": "https://example.org/k4/gust/",
+            "assignments": [
+              {
+                "columnIndex": 4,
+                "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+              }
+            ]
+          },
+          {
+            "key": "mean",
+            "propertyIRI": "https://example.org/k4/vocab/meanWindSpeed",
+            "classIRI": "http://www.w3.org/ns/sosa/Observation",
+            "iriPrefix": "https://example.org/k4/mean/",
+            "assignments": [
+              {
+                "columnIndex": 5,
+                "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+              }
+            ]
+          },
+          {
+            "key": "station",
+            "propertyIRI": "http://purl.org/dc/terms/references",
+            "classIRI": "https://example.org/k4/vocab/Station",
+            "iriPrefix": "https://example.org/k4/station/",
+            "identity": {
+              "schemaVersion": "sodpub-shared-child-identity-1",
+              "columnIndices": [
+                1
+              ],
+              "literalConflict": "reject"
+            },
+            "assignments": [
+              {
+                "columnIndex": 1,
+                "propertyIRI": "http://purl.org/dc/terms/identifier"
+              }
+            ]
+          }
+        ],
+        "graphPolicy": {
+          "acyclic": true,
+          "maxIncomingSources": 20,
+          "connected": true,
+          "maxOutgoingTargets": 3,
+          "requireOutgoingReferences": true
+        },
+        "hierarchyMode": "direct",
+        "policyControl": {
+          "acyclic": true,
+          "maxIncomingSources": 20,
+          "connected": true,
+          "maxOutgoingTargets": 2,
+          "requireOutgoingReferences": true
+        },
+        "interpretation": "Local mapping declarations restrict terms for this job only. No imports, entailment, instrument identity, instant, unit triples or new observations."
+      },
+      "namespaces": {
+        "k4": "https://example.org/k4/vocab/",
+        "id": "https://example.org/k4/",
+        "sosa": "http://www.w3.org/ns/sosa/",
+        "dct": "http://purl.org/dc/terms/",
+        "owl": "http://www.w3.org/2002/07/owl#",
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "sh": "http://www.w3.org/ns/shacl#"
+      },
+      "model": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/model.ttl",
+        "bytes": 1323,
+        "sha256": "9b213991095ab0619713f6ef29f75f2037d69c70c722b62b7575a83f5ede1897"
+      },
+      "definition": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/mappings.json",
+        "bytes": 2280,
+        "sha256": "e29ce2e8b2222d4ac39ac6fb30e758b7c6697698ebd58bfe36c4879546d8db38"
+      },
+      "originalBinding": {
+        "graphPolicy": {
+          "acyclic": true,
+          "maxIncomingSources": 20,
+          "connected": true,
+          "maxOutgoingTargets": 3,
+          "requireOutgoingReferences": true
+        },
+        "graphPolicyAssessment": {
+          "methodVersion": "sodpub-combined-graph-policy-5",
+          "policy": {
+            "acyclic": true,
+            "maxIncomingSources": 20,
+            "connected": true,
+            "maxOutgoingTargets": 3,
+            "requireOutgoingReferences": true
+          },
+          "passed": true,
+          "cyclicGroups": 0,
+          "cyclicReferences": 0,
+          "incomingSources": {
+            "maximum": 20,
+            "observedMaximum": 20,
+            "aboveMaximum": 0,
+            "findings": []
+          },
+          "connectivity": {
+            "groups": 1,
+            "entities": 61,
+            "isolatedEntities": 0
+          },
+          "outgoingTargets": {
+            "maximum": 3,
+            "observedMaximum": 3,
+            "aboveMaximum": 0,
+            "findings": []
+          },
+          "primarySourceCoverage": {
+            "sourceEntities": 20,
+            "withOutgoingReferences": 20,
+            "withoutOutgoingReferences": 0,
+            "findings": []
+          }
+        },
+        "exportable": true,
+        "schemaVersion": "sodpub-instance-rdf-preview-1",
+        "revision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+        "methodVersion": "sodpub-shared-instance-rdf-1",
+        "classIRIs": [
+          "https://example.org/k4/vocab/DailyWindRecord"
+        ],
+        "subjects": 20,
+        "triples": 222,
+        "emittedCells": 101,
+        "omittedEmptyValues": 0,
+        "identityScope": {
+          "schemaVersion": "sodpub-shared-instance-identity-scope-1",
+          "primaryIdentity": "unique-source-rows",
+          "childIdentity": "explicit-per-model-or-inherited-source-rows",
+          "literals": "consistent-distinct-child-entities",
+          "hierarchyLinks": "distinct-parent-child-pairs",
+          "relationshipCounts": "occurrence-references",
+          "targetCardinality": "distinct-source-entities",
+          "knownForeignEntities": 0,
+          "acrossModelMerging": false,
+          "acrossJobMerging": false,
+          "approvalGranted": false
+        },
+        "nestedResourceModels": [
+          {
+            "definition": {
+              "key": "gust",
+              "propertyIRI": "https://example.org/k4/vocab/maximumGust",
+              "classIRI": "http://www.w3.org/ns/sosa/Observation",
+              "iriPrefix": "https://example.org/k4/gust/",
+              "assignments": [
+                {
+                  "columnIndex": 4,
+                  "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+                }
+              ]
+            },
+            "subjects": 20,
+            "emittedValues": 20,
+            "omittedEmptyValues": 0,
+            "sourceOccurrences": 20,
+            "distinctHierarchyLinks": 20,
+            "literalColumns": [
+              {
+                "columnIndex": 4,
+                "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+                "datatype": "decimal"
+              }
+            ],
+            "examples": [
+              {
+                "row": 1,
+                "identifier": "K4-00011-11939",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11939",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+              },
+              {
+                "row": 2,
+                "identifier": "K4-00011-11974",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11974",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+              },
+              {
+                "row": 3,
+                "identifier": "K4-00011-11980",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11980",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+              },
+              {
+                "row": 4,
+                "identifier": "K4-00011-11985",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11985",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+              },
+              {
+                "row": 5,
+                "identifier": "K4-00011-11999",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11999",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+              }
+            ]
+          },
+          {
+            "definition": {
+              "key": "mean",
+              "propertyIRI": "https://example.org/k4/vocab/meanWindSpeed",
+              "classIRI": "http://www.w3.org/ns/sosa/Observation",
+              "iriPrefix": "https://example.org/k4/mean/",
+              "assignments": [
+                {
+                  "columnIndex": 5,
+                  "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+                }
+              ]
+            },
+            "subjects": 20,
+            "emittedValues": 20,
+            "omittedEmptyValues": 0,
+            "sourceOccurrences": 20,
+            "distinctHierarchyLinks": 20,
+            "literalColumns": [
+              {
+                "columnIndex": 5,
+                "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+                "datatype": "decimal"
+              }
+            ],
+            "examples": [
+              {
+                "row": 1,
+                "identifier": "K4-00011-11939",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11939",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+              },
+              {
+                "row": 2,
+                "identifier": "K4-00011-11974",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11974",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+              },
+              {
+                "row": 3,
+                "identifier": "K4-00011-11980",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11980",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+              },
+              {
+                "row": 4,
+                "identifier": "K4-00011-11985",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11985",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+              },
+              {
+                "row": 5,
+                "identifier": "K4-00011-11999",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11999",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+              }
+            ]
+          },
+          {
+            "definition": {
+              "key": "station",
+              "propertyIRI": "http://purl.org/dc/terms/references",
+              "classIRI": "https://example.org/k4/vocab/Station",
+              "iriPrefix": "https://example.org/k4/station/",
+              "assignments": [
+                {
+                  "columnIndex": 1,
+                  "propertyIRI": "http://purl.org/dc/terms/identifier"
+                }
+              ],
+              "identity": {
+                "schemaVersion": "sodpub-shared-child-identity-1",
+                "columnIndices": [
+                  1
+                ],
+                "literalConflict": "reject"
+              }
+            },
+            "subjects": 1,
+            "emittedValues": 1,
+            "omittedEmptyValues": 0,
+            "sourceOccurrences": 20,
+            "distinctHierarchyLinks": 20,
+            "sharedIdentity": {
+              "schemaVersion": "sodpub-shared-child-identity-plan-1",
+              "identity": {
+                "schemaVersion": "sodpub-shared-child-identity-1",
+                "columnIndices": [
+                  1
+                ],
+                "literalConflict": "reject"
+              },
+              "subjectDefinition": {
+                "columnIndex": 1,
+                "iriPrefix": "https://example.org/k4/station/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/Station"
+              },
+              "occurrences": 20,
+              "candidateEntities": 1,
+              "validEntities": 1,
+              "sharedEntities": 1,
+              "repeatedOccurrences": 19,
+              "invalidIdentityOccurrences": 0,
+              "occurrenceIdentifierCounts": {
+                "empty": 0,
+                "whitespace": 0,
+                "dot-segment": 0,
+                "too-long": 0
+              },
+              "entityIdentityCounts": {
+                "empty": 0,
+                "whitespace": 0,
+                "dot-segment": 0,
+                "too-long": 0,
+                "duplicate": 0
+              },
+              "identityIssues": [],
+              "examples": [
+                {
+                  "row": 1,
+                  "identifier": "11",
+                  "subjectIRI": "https://example.org/k4/station/11",
+                  "occurrences": 20
+                }
+              ],
+              "conflictingEntities": 0,
+              "conflictingOccurrences": 0,
+              "conflictingCells": 0,
+              "conflictFindings": [],
+              "identityValid": true,
+              "valuesConsistent": true,
+              "scope": {
+                "includedOccurrencesOnly": true,
+                "presenceAssessed": false,
+                "domainRangeAssessed": false,
+                "literalRulesAssessed": false,
+                "approvalGranted": false,
+                "rdfGenerated": false
+              }
+            },
+            "literalColumns": [
+              {
+                "columnIndex": 1,
+                "propertyIRI": "http://purl.org/dc/terms/identifier",
+                "datatype": "string"
+              }
+            ],
+            "examples": [
+              {
+                "row": 1,
+                "identifier": "11",
+                "subjectIRI": "https://example.org/k4/station/11",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+              }
+            ]
+          }
+        ],
+        "nestedSubjects": 41,
+        "allSubjects": 61,
+        "combinedRelations": {
+          "methodVersion": "sodpub-combined-relation-graph-5",
+          "connectivity": {
+            "entities": 61,
+            "groups": 1,
+            "isolatedEntities": 0,
+            "largestGroup": 61,
+            "findings": [
+              {
+                "representativeIRI": "https://example.org/k4/gust/K4-00011-11939",
+                "entities": 61,
+                "isolated": false
+              }
+            ]
+          },
+          "incomingSources": {
+            "targetedEntities": 41,
+            "maximum": 20,
+            "distribution": [
+              {
+                "sources": 1,
+                "targets": 40
+              },
+              {
+                "sources": 20,
+                "targets": 1
+              }
+            ],
+            "findings": [
+              {
+                "targetIRI": "https://example.org/k4/station/11",
+                "sources": 20
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11939",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11974",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11980",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11985",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11999",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12012",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12043",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12045",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12048",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12052",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12053",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12058",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12071",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12085",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12141",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12183",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12209",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12212",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12262",
+                "sources": 1
+              }
+            ]
+          },
+          "outgoingTargets": {
+            "referencingEntities": 20,
+            "maximum": 3,
+            "distribution": [
+              {
+                "targets": 3,
+                "sources": 20
+              }
+            ],
+            "findings": [
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11939",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11974",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11980",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11985",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11999",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12012",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12043",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12045",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12048",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12052",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12053",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12058",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12071",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12085",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12141",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12183",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12209",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12212",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12262",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12292",
+                "targets": 3
+              }
+            ]
+          },
+          "primarySourceCoverage": {
+            "sourceEntities": 20,
+            "withOutgoingReferences": 20,
+            "withoutOutgoingReferences": 0,
+            "findings": []
+          },
+          "participatingEntities": 61,
+          "resolvedReferences": 60,
+          "distinctRelations": 60,
+          "cyclicGroups": 0,
+          "cyclicEntities": 0,
+          "cyclicReferences": 0,
+          "cyclicRelations": 0,
+          "findings": []
+        },
+        "emittedRelations": 60,
+        "omittedEmptyReferences": 0,
+        "relationColumns": [],
+        "mappedColumns": [
+          {
+            "columnIndex": 0,
+            "propertyIRI": "https://example.org/k4/vocab/studyRowId",
+            "datatype": "string"
+          },
+          {
+            "columnIndex": 2,
+            "propertyIRI": "https://example.org/k4/vocab/referenceDateCode",
+            "datatype": "string"
+          },
+          {
+            "columnIndex": 3,
+            "propertyIRI": "https://example.org/k4/vocab/qualityCode",
+            "datatype": "string"
+          }
+        ],
+        "excludedColumns": [],
+        "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+        "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+        "applicationSha256": "d2d2eaff21f85a9e098d90bc8c2429cd53383769b1b8165181a77590d33fda6a",
+        "relationReviewsSha256": null,
+        "targetEvidence": [],
+        "nestedResourceReviewsSha256": "242e6414541c5b59f3f494ba2da7f58bd9be8c6f1b4d861715442a7e3d259260",
+        "nestedRelationReviewsSha256": null,
+        "nestedResourceEvidence": [
+          {
+            "key": "gust",
+            "actor": "eswc-supplement-automated",
+            "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+            "timestamp": "2026-12-15T21:08:06.339Z",
+            "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+            "source": {
+              "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+              "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+              "parentDefinition": {
+                "columnIndex": 0,
+                "iriPrefix": "https://example.org/k4/record/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+              },
+              "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+              "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+              "parentReviewIndex": 4
+            },
+            "assessmentSha256": "b502c3dcde646a5de6ed94c4df65018704c63c59c8b9754f07fcb2aa16a34680"
+          },
+          {
+            "key": "mean",
+            "actor": "eswc-supplement-automated",
+            "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+            "timestamp": "2026-12-15T21:08:06.424Z",
+            "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+            "source": {
+              "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+              "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+              "parentDefinition": {
+                "columnIndex": 0,
+                "iriPrefix": "https://example.org/k4/record/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+              },
+              "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+              "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+              "parentReviewIndex": 4
+            },
+            "assessmentSha256": "4c5be1d1f9065c60981449ab07aeab1af2c265aaae11f88e5bbafeaaffd65b6a"
+          },
+          {
+            "key": "station",
+            "actor": "eswc-supplement-automated",
+            "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+            "timestamp": "2026-12-15T21:08:06.514Z",
+            "identityBinding": {
+              "schemaVersion": "sodpub-shared-child-identity-binding-1",
+              "childDefinition": {
+                "columnIndex": 1,
+                "iriPrefix": "https://example.org/k4/station/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/Station"
+              },
+              "identity": {
+                "schemaVersion": "sodpub-shared-child-identity-1",
+                "columnIndices": [
+                  1
+                ],
+                "literalConflict": "reject"
+              },
+              "ancestors": [],
+              "scope": "included-source-occurrences",
+              "acrossModelMerging": false
+            },
+            "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+            "source": {
+              "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+              "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+              "parentDefinition": {
+                "columnIndex": 0,
+                "iriPrefix": "https://example.org/k4/record/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+              },
+              "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+              "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+              "parentReviewIndex": 4
+            },
+            "assessmentSha256": "4f03bd49544188d1f7d0a50bd514c7eb26b5b058c6da8474d60cc7e7a36b28c7"
+          }
+        ],
+        "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+        "classIRI": "https://example.org/k4/vocab/DailyWindRecord",
+        "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+        "bytes": 28577,
+        "sample": "<https://example.org/k4/record/K4-00011-11939> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/k4/vocab/DailyWindRecord> .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/studyRowId> \"K4-00011-11939\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/referenceDateCode> \"20240107\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/qualityCode> \"   10\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/maximumGust> <https://example.org/k4/gust/K4-00011-11939> .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/meanWindSpeed> <https://example.org/k4/mean/K4-00011-11939> .\n<https://example.org/k4/record/K4-00011-11939> <http://purl.org/dc/terms/references> <https://example.org/k4/station/11> .\n<https://example.org/k4/record/K4-00011-11974> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/k4/vocab/DailyWindRecord> .\n<https://example.org/k4/record/K4-00011-11974> <https://example.org/k4/vocab/studyRowId> \"K4-00011-11974\" .\n<https://example.org/k4/record/K4-00011-11974> <https://example.org/k4/vocab/referenceDateCode> \"20240211\" ."
+      },
+      "replayedBinding": {
+        "graphPolicy": {
+          "acyclic": true,
+          "maxIncomingSources": 20,
+          "connected": true,
+          "maxOutgoingTargets": 3,
+          "requireOutgoingReferences": true
+        },
+        "graphPolicyAssessment": {
+          "methodVersion": "sodpub-combined-graph-policy-5",
+          "policy": {
+            "acyclic": true,
+            "maxIncomingSources": 20,
+            "connected": true,
+            "maxOutgoingTargets": 3,
+            "requireOutgoingReferences": true
+          },
+          "passed": true,
+          "cyclicGroups": 0,
+          "cyclicReferences": 0,
+          "incomingSources": {
+            "maximum": 20,
+            "observedMaximum": 20,
+            "aboveMaximum": 0,
+            "findings": []
+          },
+          "connectivity": {
+            "groups": 1,
+            "entities": 61,
+            "isolatedEntities": 0
+          },
+          "outgoingTargets": {
+            "maximum": 3,
+            "observedMaximum": 3,
+            "aboveMaximum": 0,
+            "findings": []
+          },
+          "primarySourceCoverage": {
+            "sourceEntities": 20,
+            "withOutgoingReferences": 20,
+            "withoutOutgoingReferences": 0,
+            "findings": []
+          }
+        },
+        "exportable": true,
+        "schemaVersion": "sodpub-instance-rdf-preview-1",
+        "revision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+        "methodVersion": "sodpub-shared-instance-rdf-1",
+        "classIRIs": [
+          "https://example.org/k4/vocab/DailyWindRecord"
+        ],
+        "subjects": 20,
+        "triples": 222,
+        "emittedCells": 101,
+        "omittedEmptyValues": 0,
+        "identityScope": {
+          "schemaVersion": "sodpub-shared-instance-identity-scope-1",
+          "primaryIdentity": "unique-source-rows",
+          "childIdentity": "explicit-per-model-or-inherited-source-rows",
+          "literals": "consistent-distinct-child-entities",
+          "hierarchyLinks": "distinct-parent-child-pairs",
+          "relationshipCounts": "occurrence-references",
+          "targetCardinality": "distinct-source-entities",
+          "knownForeignEntities": 0,
+          "acrossModelMerging": false,
+          "acrossJobMerging": false,
+          "approvalGranted": false
+        },
+        "nestedResourceModels": [
+          {
+            "definition": {
+              "key": "gust",
+              "propertyIRI": "https://example.org/k4/vocab/maximumGust",
+              "classIRI": "http://www.w3.org/ns/sosa/Observation",
+              "iriPrefix": "https://example.org/k4/gust/",
+              "assignments": [
+                {
+                  "columnIndex": 4,
+                  "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+                }
+              ]
+            },
+            "subjects": 20,
+            "emittedValues": 20,
+            "omittedEmptyValues": 0,
+            "sourceOccurrences": 20,
+            "distinctHierarchyLinks": 20,
+            "literalColumns": [
+              {
+                "columnIndex": 4,
+                "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+                "datatype": "decimal"
+              }
+            ],
+            "examples": [
+              {
+                "row": 1,
+                "identifier": "K4-00011-11939",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11939",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+              },
+              {
+                "row": 2,
+                "identifier": "K4-00011-11974",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11974",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+              },
+              {
+                "row": 3,
+                "identifier": "K4-00011-11980",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11980",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+              },
+              {
+                "row": 4,
+                "identifier": "K4-00011-11985",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11985",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+              },
+              {
+                "row": 5,
+                "identifier": "K4-00011-11999",
+                "subjectIRI": "https://example.org/k4/gust/K4-00011-11999",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+              }
+            ]
+          },
+          {
+            "definition": {
+              "key": "mean",
+              "propertyIRI": "https://example.org/k4/vocab/meanWindSpeed",
+              "classIRI": "http://www.w3.org/ns/sosa/Observation",
+              "iriPrefix": "https://example.org/k4/mean/",
+              "assignments": [
+                {
+                  "columnIndex": 5,
+                  "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+                }
+              ]
+            },
+            "subjects": 20,
+            "emittedValues": 20,
+            "omittedEmptyValues": 0,
+            "sourceOccurrences": 20,
+            "distinctHierarchyLinks": 20,
+            "literalColumns": [
+              {
+                "columnIndex": 5,
+                "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+                "datatype": "decimal"
+              }
+            ],
+            "examples": [
+              {
+                "row": 1,
+                "identifier": "K4-00011-11939",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11939",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+              },
+              {
+                "row": 2,
+                "identifier": "K4-00011-11974",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11974",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+              },
+              {
+                "row": 3,
+                "identifier": "K4-00011-11980",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11980",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+              },
+              {
+                "row": 4,
+                "identifier": "K4-00011-11985",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11985",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+              },
+              {
+                "row": 5,
+                "identifier": "K4-00011-11999",
+                "subjectIRI": "https://example.org/k4/mean/K4-00011-11999",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+              }
+            ]
+          },
+          {
+            "definition": {
+              "key": "station",
+              "propertyIRI": "http://purl.org/dc/terms/references",
+              "classIRI": "https://example.org/k4/vocab/Station",
+              "iriPrefix": "https://example.org/k4/station/",
+              "assignments": [
+                {
+                  "columnIndex": 1,
+                  "propertyIRI": "http://purl.org/dc/terms/identifier"
+                }
+              ],
+              "identity": {
+                "schemaVersion": "sodpub-shared-child-identity-1",
+                "columnIndices": [
+                  1
+                ],
+                "literalConflict": "reject"
+              }
+            },
+            "subjects": 1,
+            "emittedValues": 1,
+            "omittedEmptyValues": 0,
+            "sourceOccurrences": 20,
+            "distinctHierarchyLinks": 20,
+            "sharedIdentity": {
+              "schemaVersion": "sodpub-shared-child-identity-plan-1",
+              "identity": {
+                "schemaVersion": "sodpub-shared-child-identity-1",
+                "columnIndices": [
+                  1
+                ],
+                "literalConflict": "reject"
+              },
+              "subjectDefinition": {
+                "columnIndex": 1,
+                "iriPrefix": "https://example.org/k4/station/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/Station"
+              },
+              "occurrences": 20,
+              "candidateEntities": 1,
+              "validEntities": 1,
+              "sharedEntities": 1,
+              "repeatedOccurrences": 19,
+              "invalidIdentityOccurrences": 0,
+              "occurrenceIdentifierCounts": {
+                "empty": 0,
+                "whitespace": 0,
+                "dot-segment": 0,
+                "too-long": 0
+              },
+              "entityIdentityCounts": {
+                "empty": 0,
+                "whitespace": 0,
+                "dot-segment": 0,
+                "too-long": 0,
+                "duplicate": 0
+              },
+              "identityIssues": [],
+              "examples": [
+                {
+                  "row": 1,
+                  "identifier": "11",
+                  "subjectIRI": "https://example.org/k4/station/11",
+                  "occurrences": 20
+                }
+              ],
+              "conflictingEntities": 0,
+              "conflictingOccurrences": 0,
+              "conflictingCells": 0,
+              "conflictFindings": [],
+              "identityValid": true,
+              "valuesConsistent": true,
+              "scope": {
+                "includedOccurrencesOnly": true,
+                "presenceAssessed": false,
+                "domainRangeAssessed": false,
+                "literalRulesAssessed": false,
+                "approvalGranted": false,
+                "rdfGenerated": false
+              }
+            },
+            "literalColumns": [
+              {
+                "columnIndex": 1,
+                "propertyIRI": "http://purl.org/dc/terms/identifier",
+                "datatype": "string"
+              }
+            ],
+            "examples": [
+              {
+                "row": 1,
+                "identifier": "11",
+                "subjectIRI": "https://example.org/k4/station/11",
+                "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+              }
+            ]
+          }
+        ],
+        "nestedSubjects": 41,
+        "allSubjects": 61,
+        "combinedRelations": {
+          "methodVersion": "sodpub-combined-relation-graph-5",
+          "connectivity": {
+            "entities": 61,
+            "groups": 1,
+            "isolatedEntities": 0,
+            "largestGroup": 61,
+            "findings": [
+              {
+                "representativeIRI": "https://example.org/k4/gust/K4-00011-11939",
+                "entities": 61,
+                "isolated": false
+              }
+            ]
+          },
+          "incomingSources": {
+            "targetedEntities": 41,
+            "maximum": 20,
+            "distribution": [
+              {
+                "sources": 1,
+                "targets": 40
+              },
+              {
+                "sources": 20,
+                "targets": 1
+              }
+            ],
+            "findings": [
+              {
+                "targetIRI": "https://example.org/k4/station/11",
+                "sources": 20
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11939",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11974",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11980",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11985",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-11999",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12012",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12043",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12045",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12048",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12052",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12053",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12058",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12071",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12085",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12141",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12183",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12209",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12212",
+                "sources": 1
+              },
+              {
+                "targetIRI": "https://example.org/k4/gust/K4-00011-12262",
+                "sources": 1
+              }
+            ]
+          },
+          "outgoingTargets": {
+            "referencingEntities": 20,
+            "maximum": 3,
+            "distribution": [
+              {
+                "targets": 3,
+                "sources": 20
+              }
+            ],
+            "findings": [
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11939",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11974",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11980",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11985",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-11999",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12012",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12043",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12045",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12048",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12052",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12053",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12058",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12071",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12085",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12141",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12183",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12209",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12212",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12262",
+                "targets": 3
+              },
+              {
+                "sourceIRI": "https://example.org/k4/record/K4-00011-12292",
+                "targets": 3
+              }
+            ]
+          },
+          "primarySourceCoverage": {
+            "sourceEntities": 20,
+            "withOutgoingReferences": 20,
+            "withoutOutgoingReferences": 0,
+            "findings": []
+          },
+          "participatingEntities": 61,
+          "resolvedReferences": 60,
+          "distinctRelations": 60,
+          "cyclicGroups": 0,
+          "cyclicEntities": 0,
+          "cyclicReferences": 0,
+          "cyclicRelations": 0,
+          "findings": []
+        },
+        "emittedRelations": 60,
+        "omittedEmptyReferences": 0,
+        "relationColumns": [],
+        "mappedColumns": [
+          {
+            "columnIndex": 0,
+            "propertyIRI": "https://example.org/k4/vocab/studyRowId",
+            "datatype": "string"
+          },
+          {
+            "columnIndex": 2,
+            "propertyIRI": "https://example.org/k4/vocab/referenceDateCode",
+            "datatype": "string"
+          },
+          {
+            "columnIndex": 3,
+            "propertyIRI": "https://example.org/k4/vocab/qualityCode",
+            "datatype": "string"
+          }
+        ],
+        "excludedColumns": [],
+        "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+        "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+        "applicationSha256": "d2d2eaff21f85a9e098d90bc8c2429cd53383769b1b8165181a77590d33fda6a",
+        "relationReviewsSha256": null,
+        "targetEvidence": [],
+        "nestedResourceReviewsSha256": "242e6414541c5b59f3f494ba2da7f58bd9be8c6f1b4d861715442a7e3d259260",
+        "nestedRelationReviewsSha256": null,
+        "nestedResourceEvidence": [
+          {
+            "key": "gust",
+            "actor": "eswc-supplement-automated",
+            "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+            "timestamp": "2026-12-15T21:08:06.339Z",
+            "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+            "source": {
+              "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+              "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+              "parentDefinition": {
+                "columnIndex": 0,
+                "iriPrefix": "https://example.org/k4/record/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+              },
+              "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+              "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+              "parentReviewIndex": 4
+            },
+            "assessmentSha256": "b502c3dcde646a5de6ed94c4df65018704c63c59c8b9754f07fcb2aa16a34680"
+          },
+          {
+            "key": "mean",
+            "actor": "eswc-supplement-automated",
+            "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+            "timestamp": "2026-12-15T21:08:06.424Z",
+            "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+            "source": {
+              "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+              "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+              "parentDefinition": {
+                "columnIndex": 0,
+                "iriPrefix": "https://example.org/k4/record/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+              },
+              "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+              "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+              "parentReviewIndex": 4
+            },
+            "assessmentSha256": "4c5be1d1f9065c60981449ab07aeab1af2c265aaae11f88e5bbafeaaffd65b6a"
+          },
+          {
+            "key": "station",
+            "actor": "eswc-supplement-automated",
+            "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+            "timestamp": "2026-12-15T21:08:06.514Z",
+            "identityBinding": {
+              "schemaVersion": "sodpub-shared-child-identity-binding-1",
+              "childDefinition": {
+                "columnIndex": 1,
+                "iriPrefix": "https://example.org/k4/station/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/Station"
+              },
+              "identity": {
+                "schemaVersion": "sodpub-shared-child-identity-1",
+                "columnIndices": [
+                  1
+                ],
+                "literalConflict": "reject"
+              },
+              "ancestors": [],
+              "scope": "included-source-occurrences",
+              "acrossModelMerging": false
+            },
+            "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+            "source": {
+              "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+              "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+              "parentDefinition": {
+                "columnIndex": 0,
+                "iriPrefix": "https://example.org/k4/record/",
+                "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+                "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+              },
+              "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+              "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+              "parentReviewIndex": 4
+            },
+            "assessmentSha256": "4f03bd49544188d1f7d0a50bd514c7eb26b5b058c6da8474d60cc7e7a36b28c7"
+          }
+        ],
+        "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+        "classIRI": "https://example.org/k4/vocab/DailyWindRecord",
+        "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+        "bytes": 28577,
+        "sample": "<https://example.org/k4/record/K4-00011-11939> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/k4/vocab/DailyWindRecord> .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/studyRowId> \"K4-00011-11939\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/referenceDateCode> \"20240107\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/qualityCode> \"   10\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/maximumGust> <https://example.org/k4/gust/K4-00011-11939> .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/meanWindSpeed> <https://example.org/k4/mean/K4-00011-11939> .\n<https://example.org/k4/record/K4-00011-11939> <http://purl.org/dc/terms/references> <https://example.org/k4/station/11> .\n<https://example.org/k4/record/K4-00011-11974> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/k4/vocab/DailyWindRecord> .\n<https://example.org/k4/record/K4-00011-11974> <https://example.org/k4/vocab/studyRowId> \"K4-00011-11974\" .\n<https://example.org/k4/record/K4-00011-11974> <https://example.org/k4/vocab/referenceDateCode> \"20240211\" ."
+      },
+      "excerpt": [
+        {
+          "line": 5,
+          "text": "<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/maximumGust> <https://example.org/k4/gust/K4-00011-11939> ."
+        },
+        {
+          "line": 141,
+          "text": "<https://example.org/k4/gust/K4-00011-11939> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/Observation> ."
+        },
+        {
+          "line": 142,
+          "text": "<https://example.org/k4/gust/K4-00011-11939> <http://www.w3.org/ns/sosa/hasSimpleResult> \"11.8\"^^<http://www.w3.org/2001/XMLSchema#decimal> ."
+        }
+      ],
+      "graphVerification": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/source-graph-comparison.json",
+        "bytes": 9690,
+        "sha256": "38f38ea5b8f8a5629211727889def96aa0eea1597e2e7f70257f80b01137986c"
+      },
+      "rejectedHeaderProposals": 5,
+      "rejectedQualityTrimProposals": 20,
+      "reviewActor": "eswc-supplement-automated",
+      "strictControlScope": "preview only",
+      "httpDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/http"
+    }
+  ],
+  "limits": [
+    "One installation and one sample",
+    "Automated review",
+    "Controlled edits to technical metadata",
+    "No independent reproduction, domain reference, FAIR assessment, scalability study or tool comparison",
+    "No round-trip report graph comparison, sensor identifiers, result instants, units in RDF, cross-job composition or scalability inference"
+  ]
+}

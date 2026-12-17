@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "sodpub-target-relation-template-1",
+  "definition": {
+    "columnIndex": 1,
+    "propertyIRI": "https://example.org/sodpub/nested#hasAddress",
+    "referencePolicy": { "requireAllTargets": true, "targetCardinality": { "min": 1, "max": 1 } },
+    "targetResourceKey": "address"
+  },
+  "referenceColumns": [{ "columnIndex": 1, "name": "targetid" }],
+  "target": {
+    "identifierColumns": [{ "columnIndex": 0, "name": "id" }],
+    "classIRIs": ["https://example.org/sodpub/nested#Address"],
+    "iriPrefix": "https://example.org/sodpub/child-target/addresses/",
+    "resourceKey": "address"
+  }
+}

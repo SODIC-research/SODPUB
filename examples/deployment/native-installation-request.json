@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "sodpub-native-installation-request-1",
+  "preservation": {
+    "directory": "/replace-with-private-preserved-installation",
+    "manifestSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "nodeRuntime": {
+    "directory": "/replace-with-private-observed-node-capsule",
+    "manifestSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "actor": "Replace with operator identity",
+  "rationale": "Prepare the selected preserved candidate without installing packages or starting services",
+  "configurationTargets": [
+    { "id": "compose-base", "path": "configuration/compose-base.yml" }
+  ],
+  "profileTargets": []
+}

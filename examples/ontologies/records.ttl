@@ -1,0 +1,20 @@
+@prefix ex: <https://example.org/sodpub/records#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Synthetic SODPUB example; no external imports or actual personal data.
+ex:Record a owl:Class; rdfs:label "Datensatz"@de, "Record"@en .
+ex:Place a owl:Class; rdfs:label "Ort"@de, "Place"@en .
+ex:identifier a owl:DatatypeProperty;
+    rdfs:label "Kennung"@de, "Identifier"@en;
+    rdfs:domain ex:Record; rdfs:range xsd:string .
+ex:postalCode a owl:DatatypeProperty;
+    rdfs:label "Postleitzahl"@de, "Postal code"@en;
+    rdfs:domain ex:Place; rdfs:range xsd:string .
+ex:locatedAt a owl:ObjectProperty;
+    rdfs:label "verortet in"@de, "located at"@en;
+    rdfs:domain ex:Record; rdfs:range ex:Place .
+ex:relatedRecord a owl:ObjectProperty;
+    rdfs:label "verknüpfter Datensatz"@de, "related record"@en;
+    rdfs:domain ex:Record; rdfs:range ex:Record .

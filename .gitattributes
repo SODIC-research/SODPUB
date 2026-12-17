@@ -1,0 +1,6 @@
+# Reference hashes bind to the exact fixture bytes on Windows and Unix.
+examples/research/*.csv -text
+examples/datasets/evaluation-candidates/*.csv -text
+docs/research/corpus/*.json -text
+# Exact external profile bytes must survive Windows/Unix checkout unchanged.
+infra/shacl/eu-vocabularies-2026-09-17/*.rdf -text

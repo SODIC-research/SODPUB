@@ -1,0 +1,33 @@
+import {PORTAL_RECORD_LIMITS as limits} from './portalRecordTargets.js';
+const sha={type:'string',pattern:'^[a-f0-9]{64}$'},uuid={type:'string',format:'uuid'},kind={enum:['ckan','piveau']};
+const ref=(name:string)=>({$ref:'#/components/schemas/'+name});
+const object=(properties:Record<string,unknown>,required=Object.keys(properties))=>({type:'object',additionalProperties:false,properties,required});
+const nullable=(schema:unknown)=>({anyOf:[schema,{type:'null'}]});
+export const portalRecordSchemas={
+  PortalRecordProof:object({bytes:{type:'integer',minimum:0,maximum:64*1024*1024},sha256:sha}),
+  PortalRecordTarget:object({kind,url:{type:'string',format:'uri',maxLength:2000},scope:{type:'string',minLength:1,maxLength:200},recordId:{type:'string',pattern:'^sodpub-[a-f0-9-]{36}$'},remoteId:nullable({type:'string',maxLength:200}),configurationSha256:sha}),
+  PortalRecordBaseline:object({mediaType:{enum:['application/json','text/turtle']},body:{type:'string',maxLength:limits.remoteBytes},bytes:{type:'integer',minimum:1,maximum:limits.remoteBytes},sha256:sha,ownerJobId:uuid}),
+  PortalRecordPlan:{...object({schemaVersion:{const:'sodpub-portal-record-plan-1'},jobId:uuid,parentJobId:uuid,attemptId:uuid,observedAt:{type:'string',format:'date-time'},revision:sha,selectionRevision:sha,versionRevision:sha,sourceRevision:sha,parentSourceRevision:sha,
+    originals:object({source:ref('PortalRecordProof'),parent:ref('PortalRecordProof')}),receipt:object({request:ref('PortalRecordProof'),result:ref('PortalRecordProof'),metadata:nullable(ref('PortalRecordProof'))}),target:ref('PortalRecordTarget'),baseline:ref('PortalRecordBaseline'),scope:{const:'explicit-predecessor-record-update-no-approval-or-remote-mutation'}}),
+    description:'Read-only source/declared-predecessor/receipt/configuration/remote-baseline plan. No publication. Complete remote body <=2 MiB; plan <=4 MiB. Scoped JSON comparison for CKAN; exact bounded RDF graph comparison for piveau. Original account/configuration/approval and concurrent external writes remain separate.'},
+  PortalRecordChange:object({schemaVersion:{const:'sodpub-portal-record-change-1'},changeId:uuid,kind,expectedRevision:sha,plan:nullable(ref('PortalRecordPlan')),actor:{type:'string',minLength:1,maxLength:200},rationale:{type:'string',minLength:1,maxLength:2000},confirmed:{const:true}}),
+  PortalRecordEntry:object({request:ref('PortalRecordChange'),requestSha256:sha,at:{type:'string',format:'date-time'},admittedRemote:nullable(ref('PortalRecordProof')),verifiedActor:{type:'object',additionalProperties:true},revision:sha},['request','requestSha256','at','admittedRemote','revision']),
+  PortalRecordState:{...object({schemaVersion:{const:'sodpub-portal-record-targets-1'},jobId:uuid,entries:{type:'array',maxItems:limits.changes,items:ref('PortalRecordEntry')}}),description:'Complete private selection history, <=16 MiB. Includes original selected baseline bodies and personal assertions. Preserve original source receipts/jobs and complete runtime separately.'},
+  PortalRecordBinding:object({schemaVersion:{const:'sodpub-portal-record-binding-1'},kind,jobId:uuid,selectionRevision:sha,changeId:uuid,predecessorJobId:uuid,attemptId:uuid,recordId:{type:'string'},remoteId:nullable({type:'string'}),versionRevision:sha,configurationSha256:sha,baselineSha256:sha}),
+  PortalRecordSummary:object({changeId:uuid,kind,at:{type:'string',format:'date-time'},actor:{type:'string',maxLength:200},rationale:{type:'string',maxLength:2000},predecessorJobId:nullable(uuid),recordId:nullable({type:'string'}),requestSha256:sha,revision:sha}),
+  PortalRecordObservation:object({schemaVersion:{const:'sodpub-portal-record-targets-observation-1'},jobId:uuid,observedAt:{type:'string',format:'date-time'},revision:sha,changes:{type:'integer',minimum:0,maximum:limits.changes},choices:object({ckan:nullable(ref('PortalRecordSummary')),piveau:nullable(ref('PortalRecordSummary'))}),recent:{type:'array',maxItems:5,items:ref('PortalRecordSummary')},result:nullable(object({changeId:uuid,requestSha256:sha,reused:{type:'boolean'},auditRecorded:{type:['boolean','null']}}))}),
+  PortalRecordRequestObservation:object({schemaVersion:{const:'sodpub-portal-record-request-observation-1'},jobId:uuid,observedAt:{type:'string',format:'date-time'},revision:sha,changeId:uuid,requestSha256:sha,committed:{type:'boolean'},entryRevision:nullable(sha)})
+};
+export function portalRecordOperation(method:string,path:string){
+  const base='/api/jobs/:jobId/portal-records';if(![base,base+'/preview',base+'/:changeId',base+'/requests/:changeId',base+'/history'].includes(path))return null;
+  const write=method==='PUT',preview=path.endsWith('/preview'),receipt=path.includes('/requests/'),history=path.endsWith('/history');
+  const schema=preview?'PortalRecordPlan':receipt?'PortalRecordRequestObservation':history?'PortalRecordState':'PortalRecordObservation';
+  return {parameters:[{name:'jobId',in:'path',required:true,schema:uuid},...(write||receipt?[{name:'changeId',in:'path',required:true,schema:uuid}]:[]),
+    ...(preview?[{name:'kind',in:'query',required:true,schema:kind},{name:'attemptId',in:'query',required:false,schema:uuid}]:[]),
+    ...(receipt||history?[{name:receipt?'requestSha256':'revision',in:'query',required:true,schema:sha}]:[])],
+    ...(write?{requestBody:{required:true,content:{'application/json':{schema:ref('PortalRecordChange')}}}}:{}),responses:{
+      '200':{description:preview?'Bound read-only portal/predecessor plan. No mutation.':history?'Complete private original bytes at the exact selected head.':receipt?'Historical exact-intent observation; absence is not cancellation.':'Current local selection; reused intent never reinstates an older target.',content:{'application/json':{schema:ref(schema)}},
+        ...(history?{headers:Object.fromEntries(['Content-Length','X-SODPUB-Record-Revision','X-SODPUB-SHA256'].map(name=>[name,{schema:{type:'string'}}]))}:{})},
+      '400':{description:'Invalid strict job/query/request.'},'401':{description:'Configured access required.'},'403':{description:'Current steward/admin or personal actor assertion required.'},'404':{description:'Required source/receipt missing.'},
+      '409':{description:'Changed source/head/target/baseline, wrong predecessor/owner, missing completed receipt, pending or uninspected operation.'},'413':{description:'Plan/complete-history quota exceeded.'},'429':{description:'Two admitted feature computations/responses already active.'},'503':{description:'Unsafe/unavailable metadata, bounded RDF comparison failure or unconfirmed response. Inspect the original fixed intent.'}}};
+}

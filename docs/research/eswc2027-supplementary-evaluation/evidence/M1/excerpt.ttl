@@ -1,0 +1,3 @@
+<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/maximumGust> <https://example.org/k4/gust/K4-00011-11939> .
+<https://example.org/k4/gust/K4-00011-11939> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/Observation> .
+<https://example.org/k4/gust/K4-00011-11939> <http://www.w3.org/ns/sosa/hasSimpleResult> "11.8"^^<http://www.w3.org/2001/XMLSchema#decimal> .

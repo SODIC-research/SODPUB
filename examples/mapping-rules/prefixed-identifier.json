@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "sodpub-literal-rule-template-1",
+  "valuePolicy": {
+    "required": true,
+    "uniqueValues": true,
+    "lexicalRules": {
+      "prefix": "DE-",
+      "suffix": "-X",
+      "noOuterWhitespace": true
+    }
+  }
+}

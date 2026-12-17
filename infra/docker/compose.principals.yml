@@ -1,0 +1,8 @@
+# Explicit opt-in. Bootstrap the store with the offline CLI before starting this mode.
+# The server hashes keys and assigns roles; frontend builds receive no personal credentials.
+services:
+  api:
+    environment:
+      SODPUB_AUTH_MODE: principals
+      SODPUB_PRINCIPALS_FILE: /app/data/.auth/principals.json
+      SODPUB_REQUIRE_DISTINCT_REVIEWERS: ${SODPUB_REQUIRE_DISTINCT_REVIEWERS:-false}

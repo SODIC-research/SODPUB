@@ -1,0 +1,18 @@
+@prefix ex: <https://example.org/sodpub/administrative-hierarchy#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Agent a owl:Class; rdfs:label "Agent"@en .
+ex:Authority a owl:Class; rdfs:subClassOf ex:Agent; rdfs:label "Authority"@en .
+ex:MunicipalOffice a owl:Class; rdfs:subClassOf ex:Authority; rdfs:label "Kommunale Dienststelle"@de .
+ex:Person a owl:Class; rdfs:label "Person"@en .
+ex:ContactPerson a owl:Class; rdfs:subClassOf ex:Person; rdfs:label "Contact person"@en .
+
+ex:displayName a owl:DatatypeProperty; rdfs:domain ex:Agent; rdfs:range xsd:string .
+ex:officeName a owl:DatatypeProperty; rdfs:subPropertyOf ex:displayName; rdfs:label "Dienststellenname"@de .
+ex:relatedAuthority a owl:ObjectProperty; rdfs:domain ex:Agent; rdfs:range ex:Authority .
+ex:reportsTo a owl:ObjectProperty; rdfs:subPropertyOf ex:relatedAuthority; rdfs:label "Reports to"@en .
+ex:hasContact a owl:ObjectProperty; rdfs:domain ex:Authority; rdfs:range ex:Person .
+ex:hasContactPerson a owl:ObjectProperty; rdfs:subPropertyOf ex:hasContact .
+ex:email a owl:DatatypeProperty; rdfs:domain ex:Person; rdfs:range xsd:string .

@@ -1,0 +1,1 @@
+runId,datasetId,sourceSha256,referenceSha256,participantId,columnIndex,decision,acceptedPropertyIri,rationale,startedAt,endedAt,pauseSeconds,activeMappingReviewSeconds,assistance,evidenceFile,evidenceSha256,observerNotes

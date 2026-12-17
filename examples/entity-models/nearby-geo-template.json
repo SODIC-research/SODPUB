@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "sodpub-nested-relation-template-1",
+  "definition": {
+    "key": "nearby-geo",
+    "sourceKey": "geolocation",
+    "targetKey": "geolocation",
+    "propertyIRI": "https://example.org/sodpub/nested#nearbyGeo",
+    "reference": { "mode": "columns", "columnIndices": [7] },
+    "referencePolicy": { "forbidSelfReferences": true, "acyclic": true }
+  },
+  "identifierColumns": [{ "columnIndex": 0, "name": "id" }],
+  "referenceColumns": [{ "columnIndex": 7, "name": "nearby_geo_id" }]
+}

@@ -1,0 +1,13 @@
+# Opt-in PostgreSQL audit database; combine with the root Compose file and --profile audit.
+services:
+  api:
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_DB: sodpub
+      POSTGRES_USER: sodpub
+      POSTGRES_PASSWORD: sodpub
+    depends_on:
+      postgres:
+        # The API retains audit writes locally while PostgreSQL starts or recovers.
+        condition: service_started

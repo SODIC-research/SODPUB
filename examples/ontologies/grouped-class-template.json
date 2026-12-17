@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "sodpub-conditional-class-template-1",
+  "rules": [
+    {
+      "classIRI": "https://example.org/sodpub/conditional#Special",
+      "expression": {
+        "operator": "all",
+        "operands": [
+          {
+            "operator": "any",
+            "operands": [
+              { "operator": "condition", "condition": { "columnIndex": 1, "equals": "active" } },
+              { "operator": "condition", "condition": { "columnIndex": 1, "equals": "pending" } }
+            ]
+          },
+          { "operator": "condition", "condition": { "columnIndex": 2, "numericRange": { "min": "18" } } },
+          { "operator": "not", "operand": { "operator": "condition", "condition": { "columnIndex": 3, "equals": "yes" } } }
+        ]
+      }
+    }
+  ],
+  "columns": [
+    { "columnIndex": 1, "name": "status" },
+    { "columnIndex": 2, "name": "age" },
+    { "columnIndex": 3, "name": "blocked" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "sodpub-mapping-reference-1",
+  "datasetId": "synthetic-mapping",
+  "sourceSha256": "83d096df6abf77237af1f545a6daceb2668b6c720dd3fd1f97ff68774ce8af7b",
+  "scope": "direct-column-property",
+  "evidenceKind": "synthetic",
+  "assessors": ["fixture-R1", "fixture-R2"],
+  "adjudication": "Authored software fixture. These assessor IDs and judgments are synthetic; no human assessment occurred.",
+  "targets": [
+    { "columnIndex": 0, "sourceName": "id", "classification": "assignable", "acceptedPropertyIris": ["http://purl.org/dc/terms/identifier"], "entityContext": "Record identifier", "evidence": "Synthetic task defines this as record identity." },
+    { "columnIndex": 1, "sourceName": "Bezeichnung", "classification": "assignable", "acceptedPropertyIris": ["http://purl.org/dc/terms/title"], "entityContext": "Record title", "evidence": "Synthetic rubric permits title only." },
+    { "columnIndex": 2, "sourceName": "latitude", "classification": "no-assignment", "acceptedPropertyIris": [], "entityContext": "Record about an accident, not the place itself", "evidence": "Synthetic rubric requires a nested place; no direct coordinate property allowed." },
+    { "columnIndex": 3, "sourceName": "unknown", "classification": "no-assignment", "acceptedPropertyIris": [], "entityContext": "Auxiliary export flag", "evidence": "Synthetic rubric excludes direct resource properties for the helper flag." },
+    { "columnIndex": 4, "sourceName": "name", "classification": "ambiguous", "acceptedPropertyIris": [], "entityContext": "Referent not specified", "evidence": "Synthetic task intentionally leaves this meaning unresolved." },
+    { "columnIndex": 5, "sourceName": "amount", "classification": "assignable", "acceptedPropertyIris": ["https://example.org/amount"], "entityContext": "Synthetic measured amount", "evidence": "Invented fixture vocabulary, outside the curated catalog; not a real vocabulary recommendation." }
+  ]
+}

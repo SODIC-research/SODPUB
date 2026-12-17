@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" id="Definitions_SODPUB" targetNamespace="https://example.org/sodpub/bpmn">
+  <bpmn:process id="sodpub_csv_improvement" name="SODPUB CSV Improvement Workflow" isExecutable="true">
+    <bpmn:startEvent id="StartEvent_Uploaded" name="CSV uploaded">
+      <bpmn:outgoing>Flow_Start_PreCheck</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="Task_PreCheck" name="Technical pre-check">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.precheck" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_Start_PreCheck</bpmn:incoming>
+      <bpmn:outgoing>Flow_PreCheck_Profile</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Task_Profile" name="Dataset profiling">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.profile" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_PreCheck_Profile</bpmn:incoming>
+      <bpmn:outgoing>Flow_Profile_Validate</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Task_Validate" name="Validation">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.validate" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_Profile_Validate</bpmn:incoming>
+      <bpmn:outgoing>Flow_Validate_Suggest</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Task_Suggest" name="Best-practice suggestions">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.suggest" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_Validate_Suggest</bpmn:incoming>
+      <bpmn:outgoing>Flow_Suggest_Review</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:userTask id="Task_Review" name="Human review gateway">
+      <bpmn:incoming>Flow_Suggest_Review</bpmn:incoming>
+      <bpmn:outgoing>Flow_Review_Improve</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:serviceTask id="Task_Improve" name="Apply CSV improvements">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.improve" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_Review_Improve</bpmn:incoming>
+      <bpmn:outgoing>Flow_Improve_Metadata</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Task_Metadata" name="Generate metadata">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.metadata" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_Improve_Metadata</bpmn:incoming>
+      <bpmn:outgoing>Flow_Metadata_Provenance</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Task_Provenance" name="Generate provenance">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.provenance" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_Metadata_Provenance</bpmn:incoming>
+      <bpmn:outgoing>Flow_Provenance_Report</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Task_Report" name="Generate reports and package">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.report" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_Provenance_Report</bpmn:incoming>
+      <bpmn:outgoing>Flow_Report_End</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="EndEvent_Package" name="Evidence package ready">
+      <bpmn:incoming>Flow_Report_End</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_Start_PreCheck" sourceRef="StartEvent_Uploaded" targetRef="Task_PreCheck" />
+    <bpmn:sequenceFlow id="Flow_PreCheck_Profile" sourceRef="Task_PreCheck" targetRef="Task_Profile" />
+    <bpmn:sequenceFlow id="Flow_Profile_Validate" sourceRef="Task_Profile" targetRef="Task_Validate" />
+    <bpmn:sequenceFlow id="Flow_Validate_Suggest" sourceRef="Task_Validate" targetRef="Task_Suggest" />
+    <bpmn:sequenceFlow id="Flow_Suggest_Review" sourceRef="Task_Suggest" targetRef="Task_Review" />
+    <bpmn:sequenceFlow id="Flow_Review_Improve" sourceRef="Task_Review" targetRef="Task_Improve" />
+    <bpmn:sequenceFlow id="Flow_Improve_Metadata" sourceRef="Task_Improve" targetRef="Task_Metadata" />
+    <bpmn:sequenceFlow id="Flow_Metadata_Provenance" sourceRef="Task_Metadata" targetRef="Task_Provenance" />
+    <bpmn:sequenceFlow id="Flow_Provenance_Report" sourceRef="Task_Provenance" targetRef="Task_Report" />
+    <bpmn:sequenceFlow id="Flow_Report_End" sourceRef="Task_Report" targetRef="EndEvent_Package" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_SODPUB">
+    <bpmndi:BPMNPlane id="BPMNPlane_SODPUB" bpmnElement="sodpub_csv_improvement">
+      <bpmndi:BPMNShape id="StartEvent_Uploaded_di" bpmnElement="StartEvent_Uploaded"><dc:Bounds x="120" y="180" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_PreCheck_di" bpmnElement="Task_PreCheck"><dc:Bounds x="210" y="158" width="130" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Profile_di" bpmnElement="Task_Profile"><dc:Bounds x="390" y="158" width="130" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Validate_di" bpmnElement="Task_Validate"><dc:Bounds x="570" y="158" width="130" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Suggest_di" bpmnElement="Task_Suggest"><dc:Bounds x="750" y="158" width="150" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Review_di" bpmnElement="Task_Review"><dc:Bounds x="950" y="158" width="150" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Improve_di" bpmnElement="Task_Improve"><dc:Bounds x="1150" y="158" width="150" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Metadata_di" bpmnElement="Task_Metadata"><dc:Bounds x="1350" y="158" width="150" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Provenance_di" bpmnElement="Task_Provenance"><dc:Bounds x="1550" y="158" width="150" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Report_di" bpmnElement="Task_Report"><dc:Bounds x="1750" y="158" width="150" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_Package_di" bpmnElement="EndEvent_Package"><dc:Bounds x="1960" y="180" width="36" height="36" /></bpmndi:BPMNShape>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

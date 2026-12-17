@@ -1,0 +1,32 @@
+# Additional child relationships — implementation note
+
+Date: 2026-10-15. Scope: local source after version 1.144.2, extending [reviewed child hierarchies](nested-hierarchy-implementation-2026-10-15.md). **No functional/regression tests were executed, following the maintainer's continuing request to prioritize programming without tests.** Earlier behavioral verification does not validate this addition.
+
+Implemented source:
+
+- Strict canonical relationship definitions with separate keys/source child/optional child target/object property, same-row or ordered one-to-four-column references and existing reference policies. Primary targets use an omitted target key. Per-selection acyclic requires the same child source/target model. Duplicate selections under different keys are refused independently of policy.
+- Reused bounded row-reference inspection over in-memory scoped instances. Child ontology/identity/value/presence and ancestors are independently rechecked; a batch caches prepared model instances. Source/target/duplicate-first-row/cycle/unused/cardinality findings are translated back to original data rows. Same-row reference fields remain internal and source CSV/CSVW are unchanged.
+- Required/forbidden-self/unique-target/coverage/cardinality criteria apply only to emitted sources/targets. Optional entirely empty tuples remain omitted; partial, unknown and absent target references block acceptance. Nonempty reference columns beneath absent source children have separate refusal counts/original-row findings. Same-row absent targets are unresolved, not silent omissions.
+- Separate `metadata/nested-relation-reviews.json` schema version 1, fifty decisions/4 MiB/eight active selections, source/CSVW/primary-model/import/complete-child-history bindings, canonical assessment and actor/rationale/time. Preview/review evidence is limited to 512 KiB. Context-bound recomputation gates current reviews. Every child-model decision conservatively stales relationship bindings; relationship decisions do not invalidate child-model reviews.
+- Source-owned removal retains original snapshots and works without current source/target child models. History replay checks decision/removal integrity and duplicate selections. Same-directory exclusive temporary writes/rename under the source metadata lock, ZIP-stale marking and existing one-process lock scope. Missing history is not created on reads; damaged/oversized history is refused.
+- Authenticated no-store options/preview/review routes, local `nested_relation.reviewed` audit events, endpoint catalog/OpenAPI strict contracts and union schemas. German/English guided editing, review/history/stale removal and combined workbench pending-input/request guards. Unavailable retained choices remain visible and cannot be previewed until corrected.
+- Distinguish malformed removal input (400) from a changed retained history revision (409). Explain renewed relationship confirmation after child-model decisions in the saved-model message, and show explicit guidance when no additional relationships are active.
+- RDF generator 29 independently materializes only passing resolved links, includes them in combined graph checks and conservatively counts one potential additional statement per original source row/selection. Preview/receipts retain reports and compact confirmation evidence; relationship history hashes bind revisions/current downloads. Used explicit reference columns are retained in mapping scope; optional empty-reference counts include emitted source rows only. Existing RDF/evidence/output bounds and immutable old receipts remain.
+- Synthetic CSV/ontology/raw definition examples, README/changelog/current architecture/status updates. Two existing generator-version assertions now expect 29; no new test scenarios were added or run.
+
+Compilation and documentation performed separately from tests:
+
+| Command | Result |
+| --- | --- |
+| `npm.cmd run api:openapi` | Final core/API TypeScript builds passed; OpenAPI regenerated with relationship routes, strict definition/reference/policy contracts and source-owned removal. |
+| `npm.cmd run build -w @sodpub/frontend` | Frontend TypeScript/Vite production build passed with guided editing, history/removal, RDF relationship/confirmation summaries and graph finding keys (137 transformed modules). |
+
+An earlier standalone frontend typecheck caught a finding-translation namespace mismatch. The renderer now uses the existing `relation.finding.*` keys; the subsequent production build includes successful TypeScript compilation. No behavioral test was substituted for compilation.
+
+Pending behavioral verification includes all definition/key/column/arity/unknown-field/bounds checks, same-row and composite identifier preservation, in-memory name collisions, row filtering/inherited presence, target absence, partial/empty/malformed references, populated absent-source refusal, direct object-property/domain/range checks with conditional primary types, independent model/ontology rechecks and reused-model batch behavior.
+
+Required/self/unique/cycle/coverage/cardinality criteria, original-row/duplicate/target-row remapping, late findings beyond twenty, duplicate-selection rules, state/assessment token changes, historical and malformed/repeated/concurrent decisions, source-owned removal without current models, child decision/rejection stale propagation, source-only relationship changes preserving model approvals, and atomic writes remain to be exercised. Browser dirty/request/abort/context handling, unavailable choices, exports/download invalidation, independent core refusal, output/count/combined-policy semantics and immutable old receipts also require execution.
+
+ZIP/checksum/container/portal workflows were not repeated. The example's nine entities and twenty-six/twenty-eight triples describe intended output, not executed results. Source version remains 1.144.2; no release or empirical validation is claimed. New relationship assessment/history/options schemas are version 1; existing child assessment schemas and decisions remain separate. Current RDF generator: `sodpub-instance-rdf-29`.
+
+See [workflow, API, examples and limits](../architecture/nested-relations.md). Cross-dataset child targets, primary-to-child cross-row references, multiple references per cell, arbitrary external IRI targets, shared-child identity, automatic inverse relations and portal instance publication remain open.

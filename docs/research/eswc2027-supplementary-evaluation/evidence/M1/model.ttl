@@ -1,0 +1,19 @@
+@prefix k4: <https://example.org/k4/vocab/> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+# Job-local applicability declarations. Do not merge these restrictions into external ontologies.
+k4:DailyWindRecord a owl:Class .
+k4:Station a owl:Class .
+sosa:Observation a owl:Class .
+k4:studyRowId a owl:DatatypeProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range xsd:string .
+k4:referenceDateCode a owl:DatatypeProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range xsd:string .
+k4:qualityCode a owl:DatatypeProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range xsd:string .
+k4:maximumGust a owl:ObjectProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range sosa:Observation .
+k4:meanWindSpeed a owl:ObjectProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range sosa:Observation .
+dct:references a owl:ObjectProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range k4:Station .
+dct:identifier a owl:DatatypeProperty ; rdfs:domain k4:Station ; rdfs:range xsd:string .
+sosa:hasSimpleResult a owl:DatatypeProperty ; rdfs:domain sosa:Observation ; rdfs:range xsd:decimal .

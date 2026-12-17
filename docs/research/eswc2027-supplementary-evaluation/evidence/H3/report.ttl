@@ -1,0 +1,43 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix sodpub: <https://example.org/sodpub/ontology#> .
+
+_:report rdf:type sh:ValidationReport .
+_:report sh:result _:b78 .
+_:report sh:result _:b79 .
+_:report sh:result _:b80 .
+_:report sh:conforms false .
+_:b78 rdf:type sh:ValidationResult .
+_:b78 sh:resultSeverity sh:Violation .
+_:b78 sh:sourceConstraintComponent sh:MinCountConstraintComponent .
+_:b78 sh:sourceShape <https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6> .
+_:b78 sh:focusNode <https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+_:b78 sh:resultPath dcterms:description .
+_:b78 sh:resultMessage "dcat:Dataset: dcterms:description MUSS MINDESTEN einmal vorkommen."@de .
+_:b79 rdf:type sh:ValidationResult .
+_:b79 sh:resultSeverity sh:Violation .
+_:b79 sh:sourceConstraintComponent sh:MinCountConstraintComponent .
+_:b79 sh:sourceShape <https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9> .
+_:b79 sh:focusNode <https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+_:b79 sh:resultPath dcterms:title .
+_:b79 sh:resultMessage "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen."@de .
+_:b80 rdf:type sh:ValidationResult .
+_:b80 sh:resultSeverity sh:Warning .
+_:b80 sh:sourceConstraintComponent sh:MaxCountConstraintComponent .
+_:b80 sh:sourceShape _:n3-2 .
+_:b80 sh:focusNode <https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> .
+_:b80 sh:resultPath <http://www.w3.org/2002/07/owl#versionInfo> .
+_:b80 sh:resultMessage "Deprecated: owl:versionInfo soll nicht mehr verwendet werden." .
+_:n3-2 sh:path <http://www.w3.org/2002/07/owl#versionInfo> .
+_:n3-2 sh:severity sh:Warning .
+_:n3-2 sh:message "Deprecated: owl:versionInfo soll nicht mehr verwendet werden." .
+_:n3-2 sh:maxCount 0 .

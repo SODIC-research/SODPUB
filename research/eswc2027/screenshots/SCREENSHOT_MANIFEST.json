@@ -1,0 +1,4011 @@
+{
+  "title": "SODPUB: Evidence-Centric Workflows for Reproducible Semantic Open Data Publishing",
+  "collection": "ESWC 2027 Resources Track | Workflows, Services, and APIs",
+  "assembledAt": "2026-12-16T20:40:33.555Z",
+  "screenshotCount": 41,
+  "retainedEvidenceImages": 8,
+  "illustrativeWorkflowImages": 29,
+  "localDocumentationImages": 4,
+  "skipped": [
+    {
+      "filename": "05-knowledge-graph.png",
+      "reason": "The Graph tab is a fixed schematic. It does not visualize the M1 instance graph.",
+      "checked": [
+        "apps/frontend/src/panels/InsightPanels.tsx",
+        "apps/frontend/src/panels/CombinedRelationGraph.tsx"
+      ],
+      "alternatives": [
+        "04-semantic-modeling.png",
+        "04d-semantic-turtle.png",
+        "14-graph-policy.png"
+      ]
+    }
+  ],
+  "capture": {
+    "startedAt": "2026-12-16T19:41:14.921Z",
+    "version": "1.145.0",
+    "gitCommit": null,
+    "sourceSha256": "e4afcd4c96841df9dbc1aa09546a635d1d08a3b47a177193d292a5e2ad6768b4",
+    "compiledApiCoreSha256": "e17a46df434102b4c925439323fd7f9ac12050e92fd7b17687b7021fca74d19c",
+    "frontendSha256": "0a66819e7fbd9295ddd97448bb524a076829e2537e7f11ea7ec640cf5bf799e2",
+    "node": "v24.14.0",
+    "platform": "win32",
+    "playwright": "1.63.0",
+    "gitCommitUnavailableReason": "git rev-parse --verify HEAD did not resolve a commit in the local working copy. Build digests are recorded separately.",
+    "chromium": "153.0.8010.12",
+    "locale": "en-US",
+    "timezone": "UTC",
+    "mode": "light",
+    "nativeSwaggerTheme": "dark",
+    "format": "PNG",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "deviceScaleFactor": 2,
+    "note": "Crop coordinates use CSS pixels. See dimensions for the unmodified Playwright PNG. Capture times are UTC and separate from event timestamps."
+  },
+  "provenance": {
+    "dataset": {
+      "id": "K4",
+      "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+      "filename": "K4-dwd-wind-2024.csv",
+      "source": {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+        "bytes": 1171,
+        "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+      },
+      "selectedRows": 20,
+      "eligibleRows": 366,
+      "columns": 6,
+      "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+      "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+    },
+    "primary": "data/eswc2027-resource-evaluation/2026-12-15-run-03",
+    "supplementary": "data/eswc2027-supplementary-evaluation/attempt-01",
+    "retainedK4JobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+    "retainedM1JobId": "c06e50dc-f29b-4938-9b38-c5585eeda5a7",
+    "retainedSHACL": [
+      {
+        "caseId": "H0",
+        "source": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H0.json",
+          "sha256": "48048a8994b29b0720182aaad6036de8d0e1e54d4bced0a0e66b161ae890e54e",
+          "bytes": 6638
+        },
+        "assessment": {
+          "conforms": true,
+          "counts": {
+            "violations": 0,
+            "warnings": 0,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:09.753Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c",
+            "quadCount": 27
+          }
+        },
+        "replay": {
+          "conforms": true,
+          "counts": {
+            "violations": 0,
+            "warnings": 0,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:11.470Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c",
+            "quadCount": 27
+          }
+        },
+        "status": "passed",
+        "countsEqual": true,
+        "conformanceEqual": true
+      },
+      {
+        "caseId": "H1",
+        "source": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H1.json",
+          "sha256": "1ee058441c8d500fd08d77b4f402165d2e7d21cc9f651361f728b6dcdbc22c82",
+          "bytes": 10566
+        },
+        "assessment": {
+          "conforms": false,
+          "counts": {
+            "violations": 1,
+            "warnings": 0,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:13.148Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9",
+            "quadCount": 26
+          }
+        },
+        "replay": {
+          "conforms": false,
+          "counts": {
+            "violations": 1,
+            "warnings": 0,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:14.773Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9",
+            "quadCount": 26
+          }
+        },
+        "status": "passed",
+        "countsEqual": true,
+        "conformanceEqual": true
+      },
+      {
+        "caseId": "H2",
+        "source": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H2.json",
+          "sha256": "8a43737caeb36c1e0a0c69785d7be97017c2e9ba39ec0398175f32b7de33dfb3",
+          "bytes": 10376
+        },
+        "assessment": {
+          "conforms": false,
+          "counts": {
+            "violations": 0,
+            "warnings": 1,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:16.295Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339",
+            "quadCount": 28
+          }
+        },
+        "replay": {
+          "conforms": false,
+          "counts": {
+            "violations": 0,
+            "warnings": 1,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:17.937Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339",
+            "quadCount": 28
+          }
+        },
+        "status": "passed",
+        "countsEqual": true,
+        "conformanceEqual": true
+      },
+      {
+        "caseId": "H3",
+        "source": {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H3.json",
+          "sha256": "2198ea4ff6bb962d2759d0eefdd9b7efcd3bf31d872faba0843387f56e6a9d6f",
+          "bytes": 18257
+        },
+        "assessment": {
+          "conforms": false,
+          "counts": {
+            "violations": 2,
+            "warnings": 1,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:19.483Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7",
+            "quadCount": 26
+          }
+        },
+        "replay": {
+          "conforms": false,
+          "counts": {
+            "violations": 2,
+            "warnings": 1,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:21.062Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7",
+            "quadCount": 26
+          }
+        },
+        "status": "passed",
+        "countsEqual": true,
+        "conformanceEqual": true
+      }
+    ],
+    "illustrativeJobs": {
+      "W1": {
+        "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+        "original": {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/original/dataset.csv",
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+          "bytes": 1171
+        },
+        "reviewed": {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        },
+        "review": {
+          "proposals": 85,
+          "applied": 29,
+          "rejected": 28,
+          "acceptedWithoutChange": 28
+        }
+      },
+      "M1": {
+        "jobId": "cb302d41-3e7a-4f42-b36e-9d9818d42c89",
+        "original": {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/original/dataset.csv",
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+          "bytes": 1171
+        },
+        "reviewed": {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+          "bytes": 880
+        },
+        "review": {
+          "proposals": 85,
+          "applied": 60,
+          "rejected": 25,
+          "acceptedWithoutChange": 0
+        }
+      },
+      "F": {
+        "jobId": "5f07bc30-97d6-4b6f-acca-a9ba49242c34",
+        "original": {
+          "path": "data/eswc-shots-01/api/5f07bc30-97d6-4b6f-acca-a9ba49242c34/sodpub-output/original/dataset.csv",
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+          "bytes": 1171
+        },
+        "reviewed": {
+          "path": "data/eswc-shots-01/api/5f07bc30-97d6-4b6f-acca-a9ba49242c34/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        },
+        "review": {
+          "proposals": 85,
+          "applied": 29,
+          "rejected": 28,
+          "acceptedWithoutChange": 28
+        }
+      }
+    },
+    "semanticGraph": {
+      "file": {
+        "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/metadata/instance-rdf/6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4/instances.ttl",
+        "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+        "bytes": 28577
+      },
+      "entities": 61,
+      "triples": 222,
+      "observations": 40,
+      "records": 20,
+      "stations": 1,
+      "decimalResults": 40,
+      "objectLinks": 60,
+      "policy": {
+        "acyclic": true,
+        "maxIncomingSources": 20,
+        "connected": true,
+        "maxOutgoingTargets": 3,
+        "requireOutgoingReferences": true
+      },
+      "control": {
+        "acyclic": true,
+        "maxIncomingSources": 20,
+        "connected": true,
+        "maxOutgoingTargets": 2,
+        "requireOutgoingReferences": true
+      },
+      "generator": "sodpub-shared-instance-rdf-1",
+      "reviewedCsvSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+      "csvwSha256": "75fc769a4d9da91c12bf4058bd1b8243c390ad564f8a91d793ae79e334be67ba",
+      "originalCsvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62"
+    },
+    "referenceCheck": {
+      "command": "node docs/research/eswc2027-supplementary-evaluation/protocol/verify.mjs --local",
+      "manifestSha256": "c03a7e18bb85a7face9e7a4426c38aeec00373d78297f6eca8b7e55475af5890",
+      "scope": "bundle+local",
+      "bundleFiles": 100,
+      "nativeAssessmentMembers": 124,
+      "primaryFilesVerified": 68,
+      "rawFilesVerified": 7680,
+      "commandRecords": 14,
+      "extraction": "W1",
+      "supplementaryCases": [
+        "H0",
+        "H1",
+        "H2",
+        "H3",
+        "M1"
+      ],
+      "tex": "structural only",
+      "preCapturePinsRechecked": 78
+    },
+    "paths": "Image and script names are relative to the ZIP root. Source and command paths are relative to the SODPUB repository. The archive does not redistribute the evidence stores.",
+    "metrics": "Metrics may include associated job, case or contract records beyond the visible portion. Workflow names W1 and M1 identify the recipes used for new jobs. F is a separate control.",
+    "claimLimit": "Local technical illustration only. No additional evaluation cases or independent replications."
+  },
+  "scripts": [
+    {
+      "filename": "capture.mjs",
+      "sha256": "f955122cb0d85d0b50ab0218e9cd86b31f9c01e7da43a53a2e3661ef910ae5fd"
+    },
+    {
+      "filename": "evidence.mjs",
+      "sha256": "5e83d69f59ef60ce2bc2ea67518d6fcd5f8237cf3e4060ac111aa26bb9085258"
+    },
+    {
+      "filename": "assemble.mjs",
+      "sha256": "074e154a539cf5238fade2227f643f018745cb51fa37f64fc19a1ecb230170e3"
+    }
+  ],
+  "screenshots": [
+    {
+      "filename": "01-data-profiling.png",
+      "capturedAt": "2026-12-16T20:07:40.539Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2168,
+        "height": 2214
+      },
+      "cropCssPx": {
+        "x": 418,
+        "y": 1302,
+        "width": 1084,
+        "height": 1107
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "1562ea9209511f793a1decae543210b15aea9127412d092c653a1ecf31db4855",
+      "bytes": 762373,
+      "jobId": null,
+      "job": null,
+      "route": "Upload / local CSV inspection before submission / file settings expanded",
+      "description": "The browser checks the frozen K4 CSV and previews ten of its twenty records across six columns.",
+      "caption": "The browser checks the frozen K4 CSV and previews ten of its twenty records across six columns.",
+      "section": "Intake and profiling",
+      "contribution": "The displayed digest identifies the full input behind the bounded preview.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "K4 input",
+      "observedMetrics": {
+        "rows": 20,
+        "columns": 6,
+        "previewLimit": 10,
+        "inputBytes": 1171,
+        "delimiter": ";",
+        "encoding": "UTF-8"
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "Local inspection precedes submission. The selected file is the same input used in the three new jobs. The table scrolls internally.",
+      "sources": [
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+          "bytes": 1171
+        }
+      ]
+    },
+    {
+      "filename": "01b-column-profiles.png",
+      "capturedAt": "2026-12-16T20:01:00.551Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 542,
+        "height": 1516
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 271,
+        "height": 758
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "3fc88407703040829982c5fddb819fac63bd7bc80eefcc6647d9994ebc55f4c3",
+      "bytes": 97169,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 profile",
+      "stdoutSha256": "fae05c81c59f7282c8652659d1986673ddc5447a94ccf9a9e755b78e10d5688e",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/W1-job.json",
+          "bytes": 581,
+          "sha256": "9394c98f03743f50f0692b1bde737e490d958745b040933de9fd96890b83a650"
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/preparation-stages/profile.json",
+          "bytes": 2449,
+          "sha256": "987803f7614b635b8a3803325f13b83b4d566e9544597138e51a47162e83bbcb"
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/preview/column-issue-index.json",
+          "bytes": 957,
+          "sha256": "8a9c7c12e0b0b64fc1073d8020ea6975c772487671764c66c42962504d8dde78"
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/validation/quality-before.json",
+          "bytes": 1621,
+          "sha256": "966cee735740b601e2691d5e85ace565ee18b84ea6229c500619d66217c6f6f6"
+        }
+      ],
+      "description": "Server profiling assigns a string, three integer and two decimal types to the six K4 fields.",
+      "caption": "Server profiling assigns a string, three integer and two decimal types to the six K4 fields.",
+      "section": "Intake and profiling",
+      "contribution": "Preparation statistics and the issue index provide machine-readable context for the preview.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "metrics": {
+          "rowCount": 20,
+          "columnCount": 6,
+          "malformedRowCount": 0,
+          "duplicateRowCount": 0,
+          "missingCellCount": 0,
+          "typedColumnCount": 5
+        },
+        "columns": [
+          {
+            "sourceName": "study_row_id",
+            "datatype": "string",
+            "missingCount": 0,
+            "distinctCount": 20
+          },
+          {
+            "sourceName": "STATIONS_ID",
+            "datatype": "integer",
+            "missingCount": 0,
+            "distinctCount": 1
+          },
+          {
+            "sourceName": "MESS_DATUM",
+            "datatype": "integer",
+            "missingCount": 0,
+            "distinctCount": 20
+          },
+          {
+            "sourceName": "QN_3",
+            "datatype": "integer",
+            "missingCount": 0,
+            "distinctCount": 1
+          },
+          {
+            "sourceName": "  FX",
+            "datatype": "decimal",
+            "missingCount": 0,
+            "distinctCount": 18
+          },
+          {
+            "sourceName": "  FM",
+            "datatype": "decimal",
+            "missingCount": 0,
+            "distinctCount": 18
+          }
+        ],
+        "totalIssues": 0
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Read-only CLI selection",
+      "limitations": "The CLI selects original source names and types, initial quality metrics and the separate issue-index total. An inferred integer is not a domain interpretation of a date or identifier."
+    },
+    {
+      "filename": "01c-column-value-profile.png",
+      "capturedAt": "2026-12-16T20:03:15.434Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2832,
+        "height": 2192
+      },
+      "cropCssPx": {
+        "x": 444,
+        "y": 8662,
+        "width": 1416,
+        "height": 1096
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "8fd6515a4078998a6ce9be1b5fca75f26e6fb3fc2994a10d3032c4c0bbb73a6c",
+      "bytes": 950047,
+      "jobId": "cb302d41-3e7a-4f42-b36e-9d9818d42c89",
+      "job": "M1",
+      "route": "Expert / Semantics & RDF / column to check / QN_3 / load column profile / frequencies",
+      "description": "The M1 value profile finds surrounding whitespace in all 20 QN_3 cells and a single distinct spelling.",
+      "caption": "The M1 value profile finds surrounding whitespace in all 20 QN_3 cells and a single distinct spelling.",
+      "section": "Intake and profiling",
+      "contribution": "The mapping editor can expose lexical patterns even when a general issue index is empty.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "methodVersion": "sodpub-literal-column-profile-1",
+        "columnIndex": 3,
+        "columnName": "QN_3",
+        "rows": 20,
+        "empty": 0,
+        "nonempty": 20,
+        "distinctNonempty": 1,
+        "repeatedRows": 19,
+        "minimumLength": 5,
+        "maximumLength": 5,
+        "asciiDigits": 0,
+        "asciiLetters": 0,
+        "asciiAlphanumeric": 0,
+        "outerWhitespace": 20,
+        "leadingZeroDigits": 0,
+        "characterSetDraft": null,
+        "frequentValues": [
+          {
+            "value": "   10",
+            "truncated": false,
+            "count": 20,
+            "firstRow": 1
+          }
+        ],
+        "allowedValuesDraft": [
+          "   10"
+        ],
+        "allowedValuesUnavailable": null
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "M1 keeps the original QN_3 spelling. W1 uses a different review. No new constraint was saved.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/M1-graph.json",
+          "sha256": "e174bd4694396a29fe61c74047caf7c07378a8071a7b446f77fc9f962ad58260",
+          "bytes": 448
+        },
+        {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/metadata/instance-rdf/6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4/instances.ttl",
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577
+        },
+        {
+          "path": "data/eswc-shots-01/record-1797451366293-focus-profile.json",
+          "sha256": "6e7188abc07e1fd4ff5d94bb19678444ed5f4496dbe8cc688e66a15625360734",
+          "bytes": 1013
+        }
+      ]
+    },
+    {
+      "filename": "02-transformation-review.png",
+      "capturedAt": "2026-12-16T19:44:23.149Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2860,
+        "height": 2216
+      },
+      "cropCssPx": {
+        "x": 437,
+        "y": 6848,
+        "width": 1430,
+        "height": 1108
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "1da9d7e0dd03d55650c36f133eead122bfb4de20d104d648e4c0520ea98d13b2",
+      "bytes": 252856,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Review / classic editor before submission",
+      "description": "The first K4 record illustrates three responses to whitespace removal across QN_3, FX and FM.",
+      "caption": "The first K4 record illustrates three responses to whitespace removal across QN_3, FX and FM.",
+      "section": "Review method",
+      "contribution": "The reviewer can accept, reject or override a proposed value and record a reason.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "enteredDecisions": 85,
+        "shown": [
+          "chg_000007",
+          "chg_000008",
+          "chg_000009"
+        ],
+        "submittedVia": "POST /api/jobs/{jobId}/review"
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "Playwright entered the retained decision recipe. FM already contains the override. Leading spaces are difficult to see. The help launcher is at the right edge.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/decisions.json",
+          "sha256": "7462374dc8f73d06220e9eb69ba6cac077bb806393562ba7da4d39e1df5b400a",
+          "bytes": 15831
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decision-ledger.json",
+          "sha256": "67ac3674f8fd22fe2b571a1b3a91e5e5c4d78ffa30539126061bacb9a32e4e15",
+          "bytes": 46565
+        }
+      ]
+    },
+    {
+      "filename": "03-transformation-results.png",
+      "capturedAt": "2026-12-16T19:58:05.003Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2860,
+        "height": 2610
+      },
+      "cropCssPx": {
+        "x": 437,
+        "y": 8646,
+        "width": 1430,
+        "height": 1305
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "a47e64780950ec922a26e224b5a9f0507d0d230aae268345e4b5fbaaae195857",
+      "bytes": 246834,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Review / classic editor after completion",
+      "description": "The completed review distinguishes acceptance of QN_3, rejection of FX and acceptance of an unchanged FM value.",
+      "caption": "The completed review distinguishes acceptance of QN_3, rejection of FX and acceptance of an unchanged FM value.",
+      "section": "Review outcomes",
+      "contribution": "Decision labels distinguish an accepted override with no value change from a rejection.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "totalSuggestions": 85,
+        "accepted": 57,
+        "rejected": 28,
+        "editedDuringReview": 28,
+        "applied": 29,
+        "acceptedWithoutChange": 28,
+        "examples": [
+          {
+            "suggestionId": "chg_000007",
+            "column": "QN_3",
+            "oldValue": "   10",
+            "proposedNewValue": "10",
+            "accepted": true,
+            "applied": true,
+            "outputCsvValue": "10"
+          },
+          {
+            "suggestionId": "chg_000008",
+            "column": "  FX",
+            "oldValue": "  11.8",
+            "proposedNewValue": "11.8",
+            "accepted": false,
+            "applied": false,
+            "outputCsvValue": "  11.8"
+          },
+          {
+            "suggestionId": "chg_000009",
+            "column": "  FM",
+            "oldValue": "   4.9",
+            "proposedNewValue": "4.9",
+            "accepted": true,
+            "applied": false,
+            "outputCsvValue": "   4.9"
+          }
+        ]
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The target field can show a rejected proposal. Use 03c to identify the resulting CSV values.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/decisions.json",
+          "sha256": "7462374dc8f73d06220e9eb69ba6cac077bb806393562ba7da4d39e1df5b400a",
+          "bytes": 15831
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decision-ledger.json",
+          "sha256": "67ac3674f8fd22fe2b571a1b3a91e5e5c4d78ffa30539126061bacb9a32e4e15",
+          "bytes": 46565
+        }
+      ]
+    },
+    {
+      "filename": "03b-quality-indicators.png",
+      "capturedAt": "2026-12-16T19:50:39.176Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2936,
+        "height": 1190
+      },
+      "cropCssPx": {
+        "x": 418,
+        "y": 5561,
+        "width": 1468,
+        "height": 595
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "b53e642d4dc81c26822a21b8807c2340d45dc16acc99025f171ba4e2caadf900",
+      "bytes": 371399,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Quality / before and after indicators",
+      "description": "The workbench separates technical, completeness, consistency and metadata indicators before and after processing.",
+      "caption": "The workbench separates technical, completeness, consistency and metadata indicators before and after processing.",
+      "section": "Indicator interpretation",
+      "contribution": "The interface exposes the contribution of metadata to an aggregate score.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "method": "sodpub-quality-2",
+        "overall": [
+          0.708,
+          0.906
+        ],
+        "dataOnly": [
+          0.861,
+          0.917
+        ]
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "Rounded descriptive indicators have no external correctness reference. These are not empirical quality gains.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/validation/quality-before.json",
+          "sha256": "966cee735740b601e2691d5e85ace565ee18b84ea6229c500619d66217c6f6f6",
+          "bytes": 1621
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/validation/quality-after.json",
+          "sha256": "97ee77e70b862565d402afc11e9843b1f92c77979b911a7abab58c5abc846440",
+          "bytes": 1616
+        }
+      ]
+    },
+    {
+      "filename": "03c-decision-evidence.png",
+      "capturedAt": "2026-12-16T20:01:02.016Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 542,
+        "height": 1156
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 271,
+        "height": 578
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "767dc924a2543d214df085081ea8762d06802d5ba09d50594294f1bade0373fa",
+      "bytes": 81656,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 decisions",
+      "stdoutSha256": "1a0df3df72d7b154c238292e0d7c168c8b35f6048db0c570bd9423200df11467",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/W1-job.json",
+          "bytes": 581,
+          "sha256": "9394c98f03743f50f0692b1bde737e490d958745b040933de9fd96890b83a650"
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-summary.json",
+          "bytes": 417,
+          "sha256": "96fb5e095828912bdcdf300e9a991079b15972f7e4309c626d6e14901e70df40"
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "bytes": 19870,
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616"
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decision-ledger.json",
+          "bytes": 46565,
+          "sha256": "67ac3674f8fd22fe2b571a1b3a91e5e5c4d78ffa30539126061bacb9a32e4e15"
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/changeset.json",
+          "bytes": 12339,
+          "sha256": "d5a4c3af3165b1e0033da8e82633d94519a7040a54a75bae66ab6938cb3dd7f5"
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/original/dataset.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "bytes": 1048,
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+        }
+      ],
+      "description": "Of 85 proposals, 29 produced edits, 28 were rejected and 28 were accepted without a change.",
+      "caption": "Of 85 proposals, 29 produced edits, 28 were rejected and 28 were accepted without a change.",
+      "section": "Review outcomes",
+      "contribution": "The extraction joins three decision records to the ledger, ChangeSet and exact first-row output values.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "totalSuggestions": 85,
+        "accepted": 57,
+        "rejected": 28,
+        "editedDuringReview": 28,
+        "applied": 29,
+        "acceptedWithoutChange": 28,
+        "entries": [
+          {
+            "suggestionId": "chg_000007",
+            "column": "QN_3",
+            "oldValue": "   10",
+            "proposedNewValue": "10",
+            "accepted": true,
+            "applied": true,
+            "outputCsvValue": "10"
+          },
+          {
+            "suggestionId": "chg_000008",
+            "column": "  FX",
+            "oldValue": "  11.8",
+            "proposedNewValue": "11.8",
+            "accepted": false,
+            "applied": false,
+            "outputCsvValue": "  11.8"
+          },
+          {
+            "suggestionId": "chg_000009",
+            "column": "  FM",
+            "oldValue": "   4.9",
+            "proposedNewValue": "4.9",
+            "accepted": true,
+            "applied": false,
+            "outputCsvValue": "   4.9"
+          }
+        ]
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Read-only CLI selection",
+      "limitations": "Read-only CLI aggregation with derived counts and CSV values. The counts cover header and cell proposals. Whitespace inside quotes is significant."
+    },
+    {
+      "filename": "03d-retained-report.png",
+      "capturedAt": "2026-12-16T20:31:34.826Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 3704,
+        "height": 1978
+      },
+      "cropCssPx": {
+        "x": 34,
+        "y": 34,
+        "width": 1852,
+        "height": 989
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "b54db21700dcb8c6bb6920a9f5fc714c9b537a213c27e5df99fdb1b85ed4a5bd",
+      "bytes": 321619,
+      "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "job": "retained-K4",
+      "route": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/report/report.html",
+      "sources": [
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/report/report.html",
+          "sha256": "28b1151b9ee7963e6c3f2b75ce905aeda018051a4694f1d65ba0d3786025ac11",
+          "bytes": 8883
+        }
+      ],
+      "pad": 6,
+      "description": "The retained K4 HTML report records 57 accepted and 28 rejected suggestions and separates internal validation from the review ledger.",
+      "caption": "The retained K4 HTML report records 57 accepted and 28 rejected suggestions and separates internal validation from the review ledger.",
+      "section": "Evaluation evidence",
+      "contribution": "The original report documents the denominator behind the applied-change count.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "E1–E3 / W1",
+      "observedMetrics": {
+        "method": "sodpub-quality-2",
+        "overall": [
+          0.708,
+          0.906
+        ],
+        "dataOnly": [
+          0.861,
+          0.917
+        ],
+        "suggestionsTotal": 85,
+        "acceptedChanges": 57,
+        "rejectedChanges": 28,
+        "profile": "sodpub-dcat-core-1"
+      },
+      "origin": "retained evaluation evidence",
+      "retainedEvaluationEvidence": true,
+      "medium": "Native HTML report",
+      "limitations": "The table is an excerpt. Its acceptance count includes no-ops. The internal sodpub-dcat-core-1 check differs from the official assessment."
+    },
+    {
+      "filename": "04-semantic-modeling.png",
+      "capturedAt": "2026-12-16T20:03:11.842Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2840,
+        "height": 2292
+      },
+      "cropCssPx": {
+        "x": 442,
+        "y": 8923,
+        "width": 1420,
+        "height": 1146
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "6dc22632ce52f5e9a34682e0999233ffb70f5aab1995118421ec8485655f8f5a",
+      "bytes": 994283,
+      "jobId": "cb302d41-3e7a-4f42-b36e-9d9818d42c89",
+      "job": "M1",
+      "route": "Expert / Semantics & RDF / combined overview / gust model",
+      "description": "The gust model connects a daily record to a SOSA observation and maps FX to sosa:hasSimpleResult as a decimal.",
+      "caption": "The gust model connects a daily record to a SOSA observation and maps FX to sosa:hasSimpleResult as a decimal.",
+      "section": "Semantic modelling",
+      "contribution": "The model view links a source column, class, object relation and datatype.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "models": 4,
+        "childRelations": 3,
+        "literalAssignments": 6,
+        "selected": {
+          "key": "gust",
+          "propertyIRI": "https://example.org/k4/vocab/maximumGust",
+          "classIRI": "http://www.w3.org/ns/sosa/Observation",
+          "iriPrefix": "https://example.org/k4/gust/",
+          "assignments": [
+            {
+              "columnIndex": 4,
+              "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+            }
+          ]
+        },
+        "datatype": "decimal"
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The selection shows one of six assignments. The local K4 vocabulary supplies the domain-specific relation. A model node denotes a definition.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/M1-graph.json",
+          "sha256": "e174bd4694396a29fe61c74047caf7c07378a8071a7b446f77fc9f962ad58260",
+          "bytes": 448
+        },
+        {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/metadata/instance-rdf/6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4/instances.ttl",
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577
+        },
+        {
+          "path": "data/eswc-shots-01/record-1797450538816-semantic-allowed.json",
+          "sha256": "85dce87c77b9e2a85593230891aab37623547526fbde793601aab9d0b5fdee0f",
+          "bytes": 21128
+        }
+      ]
+    },
+    {
+      "filename": "04b-semantic-entities.png",
+      "capturedAt": "2026-12-16T19:49:19.322Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2832,
+        "height": 2788
+      },
+      "cropCssPx": {
+        "x": 444,
+        "y": 10846,
+        "width": 1416,
+        "height": 1394
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "965d10603c0819629c05bfcebccd08faf2c5bfcd2d54f0cea5e71b127aee85ec",
+      "bytes": 897855,
+      "jobId": "cb302d41-3e7a-4f42-b36e-9d9818d42c89",
+      "job": "M1",
+      "route": "Expert / Semantics & RDF / preview instance RDF / nested subjects",
+      "description": "The RDF preview lists gust and mean observations per record and groups station references by identifier.",
+      "caption": "The RDF preview lists gust and mean observations per record and groups station references by identifier.",
+      "section": "Semantic modelling",
+      "contribution": "Nested identity rules explain how 20 records yield 41 child entities.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "entities": 61,
+        "triples": 222,
+        "objectLinks": 60,
+        "decimalResults": 40,
+        "records": 20,
+        "observations": 40,
+        "stations": 1,
+        "children": [
+          {
+            "model": "gust",
+            "subjects": 20
+          },
+          {
+            "model": "mean",
+            "subjects": 20
+          },
+          {
+            "model": "station",
+            "subjects": 1
+          }
+        ]
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The child summary is a text view. The station key groups source occurrences without identifying a physical sensor.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/M1-graph.json",
+          "sha256": "e174bd4694396a29fe61c74047caf7c07378a8071a7b446f77fc9f962ad58260",
+          "bytes": 448
+        },
+        {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/metadata/instance-rdf/6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4/instances.ttl",
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577
+        },
+        {
+          "path": "data/eswc-shots-01/record-1797450538816-semantic-allowed.json",
+          "sha256": "85dce87c77b9e2a85593230891aab37623547526fbde793601aab9d0b5fdee0f",
+          "bytes": 21128
+        }
+      ]
+    },
+    {
+      "filename": "04c-rdf-export-history.png",
+      "capturedAt": "2026-12-16T19:49:14.678Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2840,
+        "height": 1186
+      },
+      "cropCssPx": {
+        "x": 442,
+        "y": 12441,
+        "width": 1420,
+        "height": 593
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "ee7594076ffdca4f3af98b17b3bad62e6ce5eff0b9599f18efc6ab024fa211d0",
+      "bytes": 385529,
+      "jobId": "cb302d41-3e7a-4f42-b36e-9d9818d42c89",
+      "job": "M1",
+      "route": "Expert / Semantics & RDF / instance RDF / load export history",
+      "description": "The retained-export view gives the generation method, policy bounds, digest and byte length of the newly generated M1 Turtle.",
+      "caption": "The retained-export view gives the generation method, policy bounds, digest and byte length of the newly generated M1 Turtle.",
+      "section": "Semantic export",
+      "contribution": "The workbench ties a downloadable revision to its policy.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "revision": "6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4",
+        "generator": "sodpub-shared-instance-rdf-1",
+        "entities": 61,
+        "triples": 222,
+        "objectLinks": 60,
+        "decimalResults": 40,
+        "records": 20,
+        "observations": 40,
+        "stations": 1,
+        "bytes": 28577,
+        "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The interface calls this export retained within the new job. It is distinct from the evaluation archive.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/M1-graph.json",
+          "sha256": "e174bd4694396a29fe61c74047caf7c07378a8071a7b446f77fc9f962ad58260",
+          "bytes": 448
+        },
+        {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/metadata/instance-rdf/6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4/instances.ttl",
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577
+        },
+        {
+          "path": "data/eswc-shots-01/record-1797450538816-semantic-allowed.json",
+          "sha256": "85dce87c77b9e2a85593230891aab37623547526fbde793601aab9d0b5fdee0f",
+          "bytes": 21128
+        }
+      ]
+    },
+    {
+      "filename": "04d-semantic-turtle.png",
+      "capturedAt": "2026-12-16T20:01:03.399Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2114,
+        "height": 436
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 1057,
+        "height": 218
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "661701853e1003771239ed0875a4ec0d095ab6d131f03ebdb8de6d517a51afcb",
+      "bytes": 147264,
+      "jobId": "cb302d41-3e7a-4f42-b36e-9d9818d42c89",
+      "job": "M1",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 rdf",
+      "stdoutSha256": "6f549c195d7f0d8e74c8aada26685923f1da6be32b3c6853a83a6eb883b5ee49",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/M1-graph.json",
+          "bytes": 448,
+          "sha256": "e174bd4694396a29fe61c74047caf7c07378a8071a7b446f77fc9f962ad58260"
+        },
+        {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/metadata/instance-rdf/6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4/instances.ttl",
+          "bytes": 28577,
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+        }
+      ],
+      "description": "A Turtle excerpt connects the first K4 record to two SOSA observations with decimal results and a shared station.",
+      "caption": "A Turtle excerpt connects the first K4 record to two SOSA observations with decimal results and a shared station.",
+      "section": "Semantic export",
+      "contribution": "The serialized triples expose object links and typed values directly.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "excerptLines": 13,
+        "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+        "wholeGraph": {
+          "entities": 61,
+          "triples": 222,
+          "objectLinks": 60,
+          "decimalResults": 40,
+          "records": 20,
+          "observations": 40,
+          "stations": 1
+        }
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Read-only CLI selection",
+      "limitations": "A CLI selects lines matching the first record or the station subject from the new export. The excerpt is incomplete and carries no inferred unit."
+    },
+    {
+      "filename": "04e-model-relationships.png",
+      "capturedAt": "2026-12-16T20:03:08.178Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2840,
+        "height": 3088
+      },
+      "cropCssPx": {
+        "x": 442,
+        "y": 8907,
+        "width": 1420,
+        "height": 1544
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "e2b06adc0a09fa1a702656ff318bc39c5d4f1c681f8cf387c928b9bdc8b38ec1",
+      "bytes": 1373216,
+      "jobId": "cb302d41-3e7a-4f42-b36e-9d9818d42c89",
+      "job": "M1",
+      "route": "Expert / Semantics & RDF / combined overview / primary model",
+      "description": "The primary daily-record model lists three object relationships and its own literal assignments.",
+      "caption": "The primary daily-record model lists three object relationships and its own literal assignments.",
+      "section": "Semantic modelling",
+      "contribution": "The overview separates model definitions from the number of generated RDF resources.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "models": 4,
+        "childRelations": 3,
+        "literalAssignments": 6,
+        "class": "https://example.org/k4/vocab/DailyWindRecord",
+        "relationships": [
+          "https://example.org/k4/vocab/maximumGust",
+          "https://example.org/k4/vocab/meanWindSpeed",
+          "http://purl.org/dc/terms/references"
+        ]
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The local class and properties complement SOSA. These rows describe the schema and its retained reviews.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/M1-graph.json",
+          "sha256": "e174bd4694396a29fe61c74047caf7c07378a8071a7b446f77fc9f962ad58260",
+          "bytes": 448
+        },
+        {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/metadata/instance-rdf/6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4/instances.ttl",
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577
+        },
+        {
+          "path": "data/eswc-shots-01/record-1797450538816-semantic-allowed.json",
+          "sha256": "85dce87c77b9e2a85593230891aab37623547526fbde793601aab9d0b5fdee0f",
+          "bytes": 21128
+        }
+      ]
+    },
+    {
+      "filename": "06-dcat-metadata-editor.png",
+      "capturedAt": "2026-12-16T19:50:43.536Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2840,
+        "height": 1742
+      },
+      "cropCssPx": {
+        "x": 442,
+        "y": 5933,
+        "width": 1420,
+        "height": 871
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "234f411c221237354a0aac76c19a745c19510029bf46fb9e3720d38133f67124",
+      "bytes": 638999,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Metadata / editable DCAT fields and controlled terms",
+      "description": "The K4 metadata editor shows the dataset description, publishing organisation, licence URI and controlled theme.",
+      "caption": "The K4 metadata editor shows the dataset description, publishing organisation, licence URI and controlled theme.",
+      "section": "DCAT editing",
+      "contribution": "A saved metadata revision links vocabulary choices to validation status.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "K4 metadata",
+      "observedMetrics": {
+        "licence": "http://dcat-ap.de/def/licenses/cc-by/4.0",
+        "publisher": "Deutscher Wetterdienst",
+        "theme": "TECH",
+        "reviewed": true,
+        "conforms": true
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The contact uses the evaluation placeholder. A relative download path is local to the package. No public deposit took place.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/W1-validation.json",
+          "sha256": "0eaa2a525d1b91837e57d85df124bb8033ac2a612ab90a6deee3d55e7b6d6b3c",
+          "bytes": 2446
+        }
+      ]
+    },
+    {
+      "filename": "06b-distribution-review.png",
+      "capturedAt": "2026-12-16T19:50:48.300Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2832,
+        "height": 1650
+      },
+      "cropCssPx": {
+        "x": 444,
+        "y": 5562,
+        "width": 1416,
+        "height": 825
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "3671cde3cdc16f6a0b441e0df744819405b7ae01ebf535c68d8fb483ddaf1180",
+      "bytes": 779942,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Metadata / add an additional distribution / unsaved form",
+      "description": "The editor provides separate title, download URL, format and description fields for an additional distribution.",
+      "caption": "The editor provides separate title, download URL, format and description fields for an additional distribution.",
+      "section": "DCAT editing",
+      "contribution": "The form exposes the review action associated with a representation change.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "K4 metadata",
+      "observedMetrics": {
+        "newRowsOpened": 1,
+        "additionalDistributionsSaved": 0
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "This blank addition was opened and discarded. No extra distribution, remote URL or published description was invented.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/W1-validation.json",
+          "sha256": "0eaa2a525d1b91837e57d85df124bb8033ac2a612ab90a6deee3d55e7b6d6b3c",
+          "bytes": 2446
+        }
+      ]
+    },
+    {
+      "filename": "07-shacl-validation-conforming.png",
+      "capturedAt": "2026-12-16T19:50:46.008Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2840,
+        "height": 844
+      },
+      "cropCssPx": {
+        "x": 442,
+        "y": 7129,
+        "width": 1420,
+        "height": 422
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "2e2ae195ffa16b6d505fb5ee39bc28aba6482462ffc7c5a0584d4bbe6d12cfe8",
+      "bytes": 352241,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Metadata / validation of the saved metadata",
+      "description": "The saved K4 metadata produces zero violations, warnings and informational findings under the GovData profile.",
+      "caption": "The saved K4 metadata produces zero violations, warnings and informational findings under the GovData profile.",
+      "section": "Official validation",
+      "contribution": "The editor exposes the assessed profile, assessment time and counts.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "H0 comparison only",
+      "observedMetrics": {
+        "conforms": true,
+        "counts": {
+          "violations": 0,
+          "warnings": 0,
+          "info": 0
+        },
+        "profile": "govdata-dcat-ap-de-3.0",
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "generatedAt": "2026-12-16T19:45:27.844Z",
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/d9b4a117-ecbf-40d8-b789-37e7374636ea/metadata/dcat-ap-de.ttl",
+          "sha256": "eb7344f753a05f1d0479b230a6682f13b6bc6bb4cd8994445ba3f170a06550af",
+          "quadCount": 27
+        }
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "A fresh illustrative job has a different metadata hash from H0. See 07b for the explicit conformance flag.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/W1-validation.json",
+          "sha256": "0eaa2a525d1b91837e57d85df124bb8033ac2a612ab90a6deee3d55e7b6d6b3c",
+          "bytes": 2446
+        }
+      ]
+    },
+    {
+      "filename": "07b-shacl-validation-details.png",
+      "capturedAt": "2026-12-16T19:57:57.252Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2840,
+        "height": 976
+      },
+      "cropCssPx": {
+        "x": 442,
+        "y": 7515,
+        "width": 1420,
+        "height": 488
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "8ac35786c6e6de7ce25c61d158ddf7d58d35a20233e4be3e755c58a8679098ff",
+      "bytes": 274065,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Metadata / last executed validation / evidence details",
+      "description": "The expanded validation record exposes the positive conformance flag and the hashes of the assessed revision.",
+      "caption": "The expanded validation record exposes the positive conformance flag and the hashes of the assessed revision.",
+      "section": "Official validation",
+      "contribution": "The workbench links a validation outcome to committed metadata and its assessment.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "H0 comparison only",
+      "observedMetrics": {
+        "conforms": true,
+        "counts": {
+          "violations": 0,
+          "warnings": 0,
+          "info": 0
+        },
+        "profile": "govdata-dcat-ap-de-3.0",
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "generatedAt": "2026-12-16T19:45:27.844Z",
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/d9b4a117-ecbf-40d8-b789-37e7374636ea/metadata/dcat-ap-de.ttl",
+          "sha256": "eb7344f753a05f1d0479b230a6682f13b6bc6bb4cd8994445ba3f170a06550af",
+          "quadCount": 27
+        }
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The JSON panel shows only its visible portion. This is a new local assessment with the locked profile.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/W1-validation.json",
+          "sha256": "0eaa2a525d1b91837e57d85df124bb8033ac2a612ab90a6deee3d55e7b6d6b3c",
+          "bytes": 2446
+        }
+      ]
+    },
+    {
+      "filename": "08-shacl-validation-findings.png",
+      "capturedAt": "2026-12-16T19:55:32.489Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2840,
+        "height": 928
+      },
+      "cropCssPx": {
+        "x": 442,
+        "y": 7817,
+        "width": 1420,
+        "height": 464
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "a9fc765235349c6b06169f17c3925917d121de66ef6fb3fd4936a41d6f62cd46",
+      "bytes": 395882,
+      "jobId": "5f07bc30-97d6-4b6f-acca-a9ba49242c34",
+      "job": "F",
+      "route": "Expert / Metadata / last executed validation / distinct literal-licence job",
+      "description": "A literal licence label produces one distribution licence violation and one vocabulary warning.",
+      "caption": "A literal licence label produces one distribution licence violation and one vocabulary warning.",
+      "section": "Official validation",
+      "contribution": "The workbench identifies the focus node and affected property for each result.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "F / separate illustration",
+      "observedMetrics": {
+        "conforms": false,
+        "counts": {
+          "violations": 1,
+          "warnings": 1,
+          "info": 0
+        },
+        "profile": "govdata-dcat-ap-de-3.0",
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "generatedAt": "2026-12-16T19:55:22.439Z",
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/5f07bc30-97d6-4b6f-acca-a9ba49242c34/metadata/dcat-ap-de.ttl",
+          "sha256": "d5ac740fa1059e7de80570d1c7bbb00c6bddc29153aacd236b4c146ba1b749bc",
+          "quadCount": 27
+        }
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "Separate illustrative job F. This is not H3. The locked profile supplies German messages inside the English UI.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/F-validation.json",
+          "sha256": "95752b20ab3817172233106b43b1825c1261ee5dac0576197a21fedfffab639d",
+          "bytes": 4568
+        }
+      ]
+    },
+    {
+      "filename": "08b-h3-assessment.png",
+      "capturedAt": "2026-12-16T20:01:04.798Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 1142,
+        "height": 1516
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 571,
+        "height": 758
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "0c3c4d9b006a301735eeae9fded2df9768cd76ffb6ec39b9508d6669960438b2",
+      "bytes": 129809,
+      "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "job": "retained-K4",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 H3",
+      "stdoutSha256": "3022d7954eb681cbff8cb2be55ba58ccd28d8ce76956c308ab74ec4dd96c9727",
+      "sources": [
+        {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H3-assess/stdout.log",
+          "bytes": 4511,
+          "sha256": "7e0e0767f3a7c8d83e276a5e953318b371ccfa6927675fe85f3d1a7cb2785365"
+        }
+      ],
+      "description": "The retained H3 assessment reports missing description and title values and warns about deprecated owl:versionInfo.",
+      "caption": "The retained H3 assessment reports missing description and title values and warns about deprecated owl:versionInfo.",
+      "section": "Official validation",
+      "contribution": "A controlled non-conforming input isolates two cardinality failures and a deprecation warning.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "H3",
+      "observedMetrics": {
+        "conforms": false,
+        "counts": {
+          "violations": 2,
+          "warnings": 1,
+          "info": 0
+        },
+        "profile": "govdata-dcat-ap-de-3.0",
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "generatedAt": "2026-12-15T21:07:19.483Z",
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+          "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7",
+          "quadCount": 26
+        },
+        "paths": [
+          "http://purl.org/dc/terms/description",
+          "http://purl.org/dc/terms/title",
+          "http://www.w3.org/2002/07/owl#versionInfo"
+        ]
+      },
+      "origin": "retained evaluation evidence",
+      "retainedEvaluationEvidence": true,
+      "medium": "Read-only CLI selection",
+      "limitations": "A CLI selects the recorded SHACL terms and messages. The editor has no field for entering the H3 RDF perturbation directly."
+    },
+    {
+      "filename": "08c-findings-status.png",
+      "capturedAt": "2026-12-16T19:58:12.214Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2840,
+        "height": 1740
+      },
+      "cropCssPx": {
+        "x": 442,
+        "y": 6368,
+        "width": 1420,
+        "height": 870
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "9547dd676cc2a5d49436f4f40ab8f02da8141c96367895d8ec0f89bb05c7ee8b",
+      "bytes": 611475,
+      "jobId": "5f07bc30-97d6-4b6f-acca-a9ba49242c34",
+      "job": "F",
+      "route": "Expert / Metadata / saved validation status and literal-licence metadata",
+      "description": "The editor marks the saved metadata as unapproved when the licence field contains a label instead of its URI.",
+      "caption": "The editor marks the saved metadata as unapproved when the licence field contains a label instead of its URI.",
+      "section": "Official validation",
+      "contribution": "The input view connects the controlled licence representation to the failed status.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "F / separate illustration",
+      "observedMetrics": {
+        "literalLicence": "CC BY 4.0",
+        "conforms": false,
+        "counts": {
+          "violations": 1,
+          "warnings": 1,
+          "info": 0
+        },
+        "profile": "govdata-dcat-ap-de-3.0",
+        "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+        "engine": {
+          "name": "rdf-validate-shacl",
+          "version": "0.6.5"
+        },
+        "generatedAt": "2026-12-16T19:55:22.439Z",
+        "input": {
+          "artifact": "metadata/dcat-ap-de.ttl",
+          "baseIRI": "https://example.org/sodpub/package/5f07bc30-97d6-4b6f-acca-a9ba49242c34/metadata/dcat-ap-de.ttl",
+          "sha256": "d5ac740fa1059e7de80570d1c7bbb00c6bddc29153aacd236b4c146ba1b749bc",
+          "quadCount": 27
+        }
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "Job F was prepared through the local API. Its title and identifier also differ from the positive job. No claim of a matched single-variable experiment is made.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/F-validation.json",
+          "sha256": "95752b20ab3817172233106b43b1825c1261ee5dac0576197a21fedfffab639d",
+          "bytes": 4568
+        }
+      ]
+    },
+    {
+      "filename": "09-provenance.png",
+      "capturedAt": "2026-12-16T19:50:03.812Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2936,
+        "height": 796
+      },
+      "cropCssPx": {
+        "x": 418,
+        "y": 5489,
+        "width": 1468,
+        "height": 398
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "102fdcf2cce539f7061d8c9c9eff06ebab4ec88923f67ed2de869e1d5f1ddd3f",
+      "bytes": 274005,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Overview / workflow timeline",
+      "description": "The workflow timeline links seven processing stages to example evidence paths.",
+      "caption": "The workflow timeline links seven processing stages to example evidence paths.",
+      "section": "Provenance",
+      "contribution": "The navigation points from review to the ChangeSet and from packaging to the manifest.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "displayedStages": 7
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The timeline is a workbench view. It is neither an execution trace nor a rendering of PROV-O.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        }
+      ]
+    },
+    {
+      "filename": "09b-provo-lineage.png",
+      "capturedAt": "2026-12-16T20:01:06.266Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2858,
+        "height": 1516
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 1429,
+        "height": 758
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "eb8d3775f4c83a513e4ecbc3e5b70ce5797eebbae3f5b3996673e8393c0c5ac1",
+      "bytes": 503119,
+      "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "job": "retained-K4",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 prov",
+      "stdoutSha256": "8dde8d934d90a8c0360901c2fd71a3521ed794f8189ab1610590ada3a994aaad",
+      "sources": [
+        {
+          "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/prov-o.ttl",
+          "bytes": 82334,
+          "sha256": "cfb0f4a5169d33f9cb9c9be1f1a29c6afee664aa30f6457d84306196344e7801"
+        }
+      ],
+      "description": "The retained W1 Turtle associates SODPUB with a workflow activity and traces chg_000007 to the original QN_3 value.",
+      "caption": "The retained W1 Turtle associates SODPUB with a workflow activity and traces chg_000007 to the original QN_3 value.",
+      "section": "Provenance",
+      "contribution": "PROV-O expresses generation and derivation while local predicates identify the rule and cell.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "suggestion": "chg_000007",
+        "lineRanges": [
+          [
+            1,
+            26
+          ],
+          [
+            71,
+            93
+          ]
+        ],
+        "oldValue": "   10",
+        "output": "10"
+      },
+      "origin": "retained evaluation evidence",
+      "retainedEvaluationEvidence": true,
+      "medium": "Read-only CLI selection",
+      "limitations": "The CLI concatenates lines 1–26 and 71–93. This is a non-contiguous excerpt of the retained graph."
+    },
+    {
+      "filename": "10-evidence-package.png",
+      "capturedAt": "2026-12-16T20:03:01.322Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2936,
+        "height": 1270
+      },
+      "cropCssPx": {
+        "x": 418,
+        "y": 6179,
+        "width": 1468,
+        "height": 635
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "3357bf88444cef75b75d0752bb1382e92897e7a35f7f0f028492bbf252723f4c",
+      "bytes": 400184,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Evidence / Artifact Explorer, access policy and export",
+      "visibleArtifactLinks": 0,
+      "description": "The Evidence tab provides access to an artifact index, HTML report, package download and artifact policy.",
+      "caption": "The Evidence tab provides access to an artifact index, HTML report, package download and artifact policy.",
+      "section": "Evidence access",
+      "contribution": "The job connects processing results to export controls.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "displayedBadge": 2,
+        "groupedLinks": 0,
+        "apiIndexEntries": 1181
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The explorer displays “2 Artefakte” without grouped links. The API index instead reports 1,181 entries. Do not cite the badge as a file count.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        },
+        {
+          "path": "data/eswc-shots-01/record-1797451057609-extras-artifact-view.json",
+          "sha256": "4b897aacf0a41674408c1531883a3c5d7fe58f8cfb1b7b9dc13e71eb246d1b2d",
+          "bytes": 350508
+        }
+      ]
+    },
+    {
+      "filename": "10b-evidence-downloads.png",
+      "capturedAt": "2026-12-16T20:02:59.727Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 1406,
+        "height": 294
+      },
+      "cropCssPx": {
+        "x": 437,
+        "y": 6379,
+        "width": 703,
+        "height": 147
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "f9382c4a4e43bfc5787c7eada83f8b5c4a41418b78a61221ee57b3c42ce8d7b1",
+      "bytes": 80976,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Expert / Evidence / Reports & Bundle",
+      "description": "The completed local job offers an artifact index, a report and a ZIP download.",
+      "caption": "The completed local job offers an artifact index, a report and a ZIP download.",
+      "section": "Evidence access",
+      "contribution": "The export actions distinguish machine-readable and human-readable evidence.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "controls": 3,
+        "downloadTested": false
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The German package button is part of the English interface. Availability of a control does not establish package currency.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        },
+        {
+          "path": "data/eswc-shots-01/record-1797451057609-extras-artifact-view.json",
+          "sha256": "4b897aacf0a41674408c1531883a3c5d7fe58f8cfb1b7b9dc13e71eb246d1b2d",
+          "bytes": 350508
+        }
+      ]
+    },
+    {
+      "filename": "10c-artifact-index.png",
+      "capturedAt": "2026-12-16T20:01:08.014Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 984,
+        "height": 1906
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 492,
+        "height": 953
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "12e81d88fd69cec385ceb19dd79046c8eb7027dd18dce043212ba3009b4ed0b7",
+      "bytes": 136172,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 index",
+      "api": "/api/jobs/d9b4a117-ecbf-40d8-b789-37e7374636ea/artifacts",
+      "stdoutSha256": "c4d7fc720905c8a167753d7a34557cde190b296b300c983bb8ee5fc15e24d5d3",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/record-1797451057609-extras-artifact-view.json",
+          "bytes": 350508,
+          "sha256": "4b897aacf0a41674408c1531883a3c5d7fe58f8cfb1b7b9dc13e71eb246d1b2d"
+        }
+      ],
+      "description": "An excerpt of the job API index lists the CSV pair, ledger, ChangeSet, provenance, metadata and validation files.",
+      "caption": "An excerpt of the job API index lists the CSV pair, ledger, ChangeSet, provenance, metadata and validation files.",
+      "section": "Evidence access",
+      "contribution": "Machine-readable paths expose evidence dependencies absent from the visible explorer.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "indexedEntries": 1181,
+        "displayedEntries": 14
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Read-only CLI selection",
+      "limitations": "The projection shows 14 selected entries. The index includes semantic suggestions. M1 instance RDF belongs to a separate job."
+    },
+    {
+      "filename": "10d-package-checksums.png",
+      "capturedAt": "2026-12-16T20:01:09.499Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 1584,
+        "height": 466
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 792,
+        "height": 233
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "2e92b8e18c2db0f9d8665ee8923dafac555ca332a60a2b29edc6ff90b645e684",
+      "bytes": 132883,
+      "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "job": "retained-K4",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 checksums",
+      "stdoutSha256": "fe52f9afc21cb4d9d6e6d9138e8c1f3326467c55c613ca66f3482775d3c937c7",
+      "sources": [
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/checksums-sha256.txt",
+          "bytes": 144136,
+          "sha256": "e4b284efc94e602c73a6209ab777d296cf56374aeb40efe0a3f5eb5c171f59a7"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/improved/dataset_improved.csv",
+          "bytes": 1048,
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/manifest.json",
+          "bytes": 123476,
+          "sha256": "ee5ae6c72228bd68af6b5c5f47da1601ceade1ac238c98125975ea9d84689910"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/metadata/csvw-metadata.json",
+          "bytes": 1511,
+          "sha256": "a581624242ec02e2a520047eda9bd63956a31984fc540aeba8938a3d25007ed7"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/metadata/dcat-ap-de.ttl",
+          "bytes": 2986,
+          "sha256": "9e92f24750969b9b7ed9f0b52101b8725ec0837b7f71edd5ef0edd6779e2817f"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/metadata/semantic-mapping-suggestions.json",
+          "bytes": 8017,
+          "sha256": "9919d11b222d7835a9d735d5002f9e765d0fafe08a7fc40658af6bacdff4fd23"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/original/dataset.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/changeset.json",
+          "bytes": 12339,
+          "sha256": "d5a4c3af3165b1e0033da8e82633d94519a7040a54a75bae66ab6938cb3dd7f5"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/prov-o.ttl",
+          "bytes": 82334,
+          "sha256": "cfb0f4a5169d33f9cb9c9be1f1a29c6afee664aa30f6457d84306196344e7801"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decision-ledger.json",
+          "bytes": 46565,
+          "sha256": "c8836806b3112311e91b0939877a645d7d3fc452e2116b7e98ce7ab4ae949fe1"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decisions.json",
+          "bytes": 19870,
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-summary.json",
+          "bytes": 417,
+          "sha256": "ee63821dfae7f8e3df909d60706414210783143922bbfb2caf3a881975220786"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/suggestions.json",
+          "bytes": 31559,
+          "sha256": "821aefdff024be651975b893adb432b9f8039d48d09d923bf5d53ddc6f8e6a8d"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/validation/quality-after.json",
+          "bytes": 1616,
+          "sha256": "97ee77e70b862565d402afc11e9843b1f92c77979b911a7abab58c5abc846440"
+        },
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/validation/quality-before.json",
+          "bytes": 1621,
+          "sha256": "966cee735740b601e2691d5e85ace565ee18b84ea6229c500619d66217c6f6f6"
+        }
+      ],
+      "description": "Selected SHA-256 entries bind the original K4 input, derived CSV, manifest, decisions, metadata and validation artifacts.",
+      "caption": "Selected SHA-256 entries bind the original K4 input, derived CSV, manifest, decisions, metadata and validation artifacts.",
+      "section": "Evidence integrity",
+      "contribution": "The retained package supports checking individual artifact bytes.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "K4 initial package / W1",
+      "observedMetrics": {
+        "rehashedEntries": 14,
+        "allSelectedMatched": true
+      },
+      "origin": "retained evaluation evidence",
+      "retainedEvaluationEvidence": true,
+      "medium": "Read-only CLI selection",
+      "limitations": "The CLI rehashed only the 14 displayed entries of the initial evaluation package. The screenshot ZIP has its own manifest."
+    },
+    {
+      "filename": "10e-package-version.png",
+      "capturedAt": "2026-12-16T20:02:56.064Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2864,
+        "height": 1028
+      },
+      "cropCssPx": {
+        "x": 436,
+        "y": 4654,
+        "width": 1432,
+        "height": 514
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "89bb617da50c5a6a466445fddfcd33176c84b4b2d835fde38277271585ba4a6a",
+      "bytes": 167418,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Steward / package currency and rebuild controls",
+      "description": "The package panel records metadata materialization and exposes an explicit rebuild action.",
+      "caption": "The package panel records metadata materialization and exposes an explicit rebuild action.",
+      "section": "Evidence lifecycle",
+      "contribution": "The interface distinguishes subsequent working changes from the initial ZIP.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "workingMetadataMaterialized": true,
+        "rebuildRequested": false
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "No rebuild was requested. The initial local ZIP must not be used as evidence for the later official assessment.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        }
+      ]
+    },
+    {
+      "filename": "11-replay-results.png",
+      "capturedAt": "2026-12-16T20:01:10.880Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 1556,
+        "height": 1546
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 778,
+        "height": 773
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "59dd141fc4ebc713fc559c954fc718feee86a95058c5fb69feba600009c67f9e",
+      "bytes": 207418,
+      "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "job": "retained-K4",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 csv-replay",
+      "stdoutSha256": "9354d1ba0ed44ca71043039951f319c4f217c2359e862d070e84c4c89d00b4ce",
+      "sources": [
+        {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/commands/0004-K4-csv-replay/stdout.log",
+          "bytes": 1905,
+          "sha256": "9354d1ba0ed44ca71043039951f319c4f217c2359e862d070e84c4c89d00b4ce"
+        }
+      ],
+      "description": "The retained native replay reports matching reviewed CSV bytes and reviewed-suggestion hashes.",
+      "caption": "The retained native replay reports matching reviewed CSV bytes and reviewed-suggestion hashes.",
+      "section": "Reviewed CSV replay",
+      "contribution": "Two independent artifact comparisons constrain the scope of the replay claim.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "K4 E3 / W1",
+      "observedMetrics": {
+        "status": "matched",
+        "replayJobId": "3a145fb2-5234-4a9a-817a-7168f8e2e9c3",
+        "runtimeMatches": true,
+        "csvMatches": true,
+        "reviewedSuggestionsMatch": true,
+        "expectedCsv": {
+          "bytes": 1048,
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+        },
+        "actualCsv": {
+          "bytes": 1048,
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+        },
+        "originalReviewedSuggestionsSha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c",
+        "replayReviewedSuggestionsSha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c",
+        "finishedAt": "2026-12-15T14:26:28.099Z"
+      },
+      "origin": "retained evaluation evidence",
+      "retainedEvaluationEvidence": true,
+      "medium": "Verbatim saved stdout",
+      "limitations": "Verbatim recorded command output for K4 E3. The result excludes later processing, approval, publication and whole-package identity."
+    },
+    {
+      "filename": "11b-semantic-replay.png",
+      "capturedAt": "2026-12-16T20:01:12.330Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 1314,
+        "height": 1276
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 657,
+        "height": 638
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "75d273e5591a5f3442099c6510cd922ad483bddd047c2b3a8677be509e539d81",
+      "bytes": 159830,
+      "jobId": "c06e50dc-f29b-4938-9b38-c5585eeda5a7",
+      "job": "retained-M1",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 rdf-replay",
+      "stdoutSha256": "1a40369ed53367ae8690428417346e0803b62907baab8e082d8243d16d9b2c1e",
+      "sources": [
+        {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/result.json",
+          "bytes": 3341,
+          "sha256": "a8924b6e5e16e92151eee9e6d0129400efa0e0d3dab44434a6997ef8849bfde3"
+        }
+      ],
+      "description": "The original and replayed M1 Turtle have identical hashes, 28,577 bytes and 222 triples.",
+      "caption": "The original and replayed M1 Turtle have identical hashes, 28,577 bytes and 222 triples.",
+      "section": "Semantic replay",
+      "contribution": "The native result checks the generator, source bindings and graph policy alongside byte identity.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "status": "matched",
+        "originalSoftwareMatches": true,
+        "expected": {
+          "evidenceSha256": "1a744be76a9da987705ae7a88a0ecdb562a229f6767fb2056915e90ac9ec7236",
+          "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577,
+          "triples": 222,
+          "methodVersion": "sodpub-shared-instance-rdf-1",
+          "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+          "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+          "graphPolicy": {
+            "acyclic": true,
+            "maxIncomingSources": 20,
+            "connected": true,
+            "maxOutgoingTargets": 3,
+            "requireOutgoingReferences": true
+          }
+        },
+        "actual": {
+          "revision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+          "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577,
+          "triples": 222,
+          "methodVersion": "sodpub-shared-instance-rdf-1",
+          "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+          "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+          "graphPolicyPassed": true
+        },
+        "checks": {
+          "rdfBytes": true,
+          "revision": true,
+          "generator": true,
+          "triples": true,
+          "sourceBindings": true,
+          "restorationAfter": true,
+          "softwareAfter": true
+        }
+      },
+      "origin": "retained evaluation evidence",
+      "retainedEvaluationEvidence": true,
+      "medium": "Read-only CLI selection",
+      "limitations": "CLI selection from the retained M1 result. These bindings belong to the evaluation job, not the new export."
+    },
+    {
+      "filename": "11c-shacl-replay.png",
+      "capturedAt": "2026-12-16T20:01:13.714Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 1356,
+        "height": 1156
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 678,
+        "height": 578
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "08e0bc870931b9a6ad680eb571f00a8533c8eeeec5ab2e433df826b6a1e16e12",
+      "bytes": 101516,
+      "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+      "job": "retained-K4",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 shacl-replay",
+      "stdoutSha256": "1a4c67f02f62efcf0e515814e54f7ba1dade7074ea568b37101ec9a4282b78d0",
+      "sources": [
+        {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H3-assess/stdout.log",
+          "bytes": 4511,
+          "sha256": "7e0e0767f3a7c8d83e276a5e953318b371ccfa6927675fe85f3d1a7cb2785365"
+        },
+        {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H3-replay/stdout.log",
+          "bytes": 4346,
+          "sha256": "33e04a57a0df1140360c82d24a156865f805a4cd339521751b687a99ad13480c"
+        }
+      ],
+      "description": "The H3 assessment and its replay both report non-conformance with two violations and one warning.",
+      "caption": "The H3 assessment and its replay both report non-conformance with two violations and one warning.",
+      "section": "SHACL replay",
+      "contribution": "The original and replay records identify the same profile lock and engine.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "H3",
+      "observedMetrics": {
+        "assessed": {
+          "conforms": false,
+          "counts": {
+            "violations": 2,
+            "warnings": 1,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:19.483Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7",
+            "quadCount": 26
+          }
+        },
+        "replayed": {
+          "conforms": false,
+          "counts": {
+            "violations": 2,
+            "warnings": 1,
+            "info": 0
+          },
+          "profile": "govdata-dcat-ap-de-3.0",
+          "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+          "engine": {
+            "name": "rdf-validate-shacl",
+            "version": "0.6.5"
+          },
+          "generatedAt": "2026-12-15T21:07:21.062Z",
+          "input": {
+            "artifact": "metadata/dcat-ap-de.ttl",
+            "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+            "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7",
+            "quadCount": 26
+          }
+        },
+        "inputHashesVerified": true
+      },
+      "origin": "retained evaluation evidence",
+      "retainedEvaluationEvidence": true,
+      "medium": "Read-only CLI selection",
+      "limitations": "The first object is the assessment and the second is the replay. Count agreement alone cannot establish finding-level equality."
+    },
+    {
+      "filename": "11d-integrity-verification.png",
+      "capturedAt": "2026-12-16T20:01:15.081Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 1256,
+        "height": 376
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 628,
+        "height": 188
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "139ab2e5338dd0aaa040f250c3081b808c3862283aefe1b1995447a54f54006c",
+      "bytes": 44701,
+      "jobId": "c06e50dc-f29b-4938-9b38-c5585eeda5a7",
+      "job": "retained-M1",
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 integrity",
+      "stdoutSha256": "32dac7aad0299895c9ea19359c7bdab627f6b52500c55ade34b2dbabb0b9cdb1",
+      "sources": [
+        {
+          "path": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-inspect-result/stdout.log",
+          "bytes": 448,
+          "sha256": "32dac7aad0299895c9ea19359c7bdab627f6b52500c55ade34b2dbabb0b9cdb1"
+        }
+      ],
+      "description": "The native M1 inspection reports verified bytes in an eight-file result capsule.",
+      "caption": "The native M1 inspection reports verified bytes in an eight-file result capsule.",
+      "section": "Integrity verification",
+      "contribution": "The saved inspection explicitly bounds the integrity check.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "schemaVersion": "sodpub-semantic-replay-result-inspection-1",
+        "status": "matched",
+        "attemptId": "41f63467-03ea-4a4d-8f6e-c45dd05bc93a",
+        "resultSha256": "a8924b6e5e16e92151eee9e6d0129400efa0e0d3dab44434a6997ef8849bfde3",
+        "files": 8,
+        "sourceOwnership": "released-after-settlement",
+        "bytesVerified": true,
+        "sourceDataAndExecutableEnvironment": "not-included-in-result-capsule",
+        "comparison": "retained-local-replay-result-only"
+      },
+      "origin": "retained evaluation evidence",
+      "retainedEvaluationEvidence": true,
+      "medium": "Verbatim saved stdout",
+      "limitations": "Verbatim original inspection output. The capsule excludes the source data and executable environment."
+    },
+    {
+      "filename": "12-openapi.png",
+      "capturedAt": "2026-12-16T20:06:29.030Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2540,
+        "height": 2076
+      },
+      "cropCssPx": {
+        "x": 325,
+        "y": 25,
+        "width": 1270,
+        "height": 1038
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "e3ac3d78d91464b69ba2881a13e407718758bb3eef7f7a0f1579ae9dd07b48cf",
+      "bytes": 1541276,
+      "jobId": null,
+      "job": null,
+      "swagger": true,
+      "route": "/api/docs/swagger",
+      "apiSchema": "/api/docs/openapi.json",
+      "openapiSha256": "50bcc6217232b10a7b87660e3ddcc721f7f9f926573abf8e5bb1337715bb7730",
+      "pathCount": 209,
+      "operations": 220,
+      "tagNames": [
+        "portal-records",
+        "dataset-versions",
+        "csv-intake",
+        "csv-review",
+        "job-inventory",
+        "job-uploads",
+        "ops",
+        "auth",
+        "jobs",
+        "composed-rdf",
+        "rdf-collections",
+        "operations",
+        "system",
+        "sodpub",
+        "execution",
+        "ontology-sources",
+        "archival-cases",
+        "orchestration",
+        "evaluation",
+        "docs",
+        "user-statistics"
+      ],
+      "pad": 7,
+      "description": "SODPUB exposes an OpenAPI 3.1 contract through Swagger UI, including portal records and dataset versions.",
+      "caption": "SODPUB exposes an OpenAPI 3.1 contract through Swagger UI, including portal records and dataset versions.",
+      "section": "Resource access",
+      "contribution": "Machine-readable documentation is accessible alongside the local workflow.",
+      "placement": "Supplementary material",
+      "dataset": null,
+      "sourceDatasetSha256": null,
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/api/docs/swagger",
+      "evaluationCase": null,
+      "observedMetrics": {
+        "openapi": "3.1.0",
+        "version": "1.145.0",
+        "paths": 209,
+        "operations": 220,
+        "tags": 21
+      },
+      "origin": "new local API documentation capture",
+      "retainedEvaluationEvidence": false,
+      "medium": "Swagger UI",
+      "limitations": "This is a local documentation view with native dark styling and externally loaded Swagger assets. The documented server address is a default.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/record-1797451579325-swagger-openapi.json",
+          "sha256": "50bcc6217232b10a7b87660e3ddcc721f7f9f926573abf8e5bb1337715bb7730",
+          "bytes": 867676
+        }
+      ]
+    },
+    {
+      "filename": "12b-workflow-endpoints.png",
+      "capturedAt": "2026-12-16T20:06:34.769Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2404,
+        "height": 1278
+      },
+      "cropCssPx": {
+        "x": 359,
+        "y": 5936,
+        "width": 1202,
+        "height": 639
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "057527f311a646f6defe2384abce4985973c798977778126556f55ee6e6ef009",
+      "bytes": 695828,
+      "jobId": null,
+      "job": null,
+      "swagger": true,
+      "route": "/api/docs/swagger",
+      "apiSchema": "/api/docs/openapi.json",
+      "openapiSha256": "50bcc6217232b10a7b87660e3ddcc721f7f9f926573abf8e5bb1337715bb7730",
+      "pathCount": 209,
+      "operations": 220,
+      "tagNames": [
+        "portal-records",
+        "dataset-versions",
+        "csv-intake",
+        "csv-review",
+        "job-inventory",
+        "job-uploads",
+        "ops",
+        "auth",
+        "jobs",
+        "composed-rdf",
+        "rdf-collections",
+        "operations",
+        "system",
+        "sodpub",
+        "execution",
+        "ontology-sources",
+        "archival-cases",
+        "orchestration",
+        "evaluation",
+        "docs",
+        "user-statistics"
+      ],
+      "group": "jobs",
+      "first": "workflow/publication",
+      "last": "review",
+      "pad": 6,
+      "description": "Documented job operations cover upload, workflow state, suggestions and review submission.",
+      "caption": "Documented job operations cover upload, workflow state, suggestions and review submission.",
+      "section": "Resource access",
+      "contribution": "The contract connects interactive review with API clients.",
+      "placement": "Supplementary material",
+      "dataset": null,
+      "sourceDatasetSha256": null,
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/api/docs/swagger",
+      "evaluationCase": null,
+      "observedMetrics": {
+        "openapi": "3.1.0",
+        "version": "1.145.0",
+        "paths": 209,
+        "operations": 220,
+        "tags": 21,
+        "group": "jobs",
+        "shownFrom": "workflow/publication",
+        "shownThrough": "review"
+      },
+      "origin": "new local API documentation capture",
+      "retainedEvaluationEvidence": false,
+      "medium": "Swagger UI",
+      "limitations": "The displayed descriptions are documentation. No operation was invoked through Swagger.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/record-1797451579325-swagger-openapi.json",
+          "sha256": "50bcc6217232b10a7b87660e3ddcc721f7f9f926573abf8e5bb1337715bb7730",
+          "bytes": 867676
+        }
+      ]
+    },
+    {
+      "filename": "12c-evidence-endpoints.png",
+      "capturedAt": "2026-12-16T20:06:37.084Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2404,
+        "height": 594
+      },
+      "cropCssPx": {
+        "x": 359,
+        "y": 7399,
+        "width": 1202,
+        "height": 297
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "43f1968e0bae64466028df0bd145eeb8b43b616663349273692f61e19bfb4256",
+      "bytes": 288704,
+      "jobId": null,
+      "job": null,
+      "swagger": true,
+      "route": "/api/docs/swagger",
+      "apiSchema": "/api/docs/openapi.json",
+      "openapiSha256": "50bcc6217232b10a7b87660e3ddcc721f7f9f926573abf8e5bb1337715bb7730",
+      "pathCount": 209,
+      "operations": 220,
+      "tagNames": [
+        "portal-records",
+        "dataset-versions",
+        "csv-intake",
+        "csv-review",
+        "job-inventory",
+        "job-uploads",
+        "ops",
+        "auth",
+        "jobs",
+        "composed-rdf",
+        "rdf-collections",
+        "operations",
+        "system",
+        "sodpub",
+        "execution",
+        "ontology-sources",
+        "archival-cases",
+        "orchestration",
+        "evaluation",
+        "docs",
+        "user-statistics"
+      ],
+      "group": "jobs",
+      "first": "validation",
+      "last": "report",
+      "pad": 6,
+      "description": "Swagger lists validation, validator execution, artifact index and report operations.",
+      "caption": "Swagger lists validation, validator execution, artifact index and report operations.",
+      "section": "Resource access",
+      "contribution": "Evidence retrieval and validation are explicit parts of the job API.",
+      "placement": "Supplementary material",
+      "dataset": null,
+      "sourceDatasetSha256": null,
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/api/docs/swagger",
+      "evaluationCase": null,
+      "observedMetrics": {
+        "openapi": "3.1.0",
+        "version": "1.145.0",
+        "paths": 209,
+        "operations": 220,
+        "tags": 21,
+        "group": "jobs",
+        "shownFrom": "validation",
+        "shownThrough": "report"
+      },
+      "origin": "new local API documentation capture",
+      "retainedEvaluationEvidence": false,
+      "medium": "Swagger UI",
+      "limitations": "The endpoint list is not proof that each validator ran.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/record-1797451579325-swagger-openapi.json",
+          "sha256": "50bcc6217232b10a7b87660e3ddcc721f7f9f926573abf8e5bb1337715bb7730",
+          "bytes": 867676
+        }
+      ]
+    },
+    {
+      "filename": "12d-openapi-paths.png",
+      "capturedAt": "2026-12-16T20:01:16.464Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 1084,
+        "height": 2206
+      },
+      "cropCssPx": {
+        "x": 0,
+        "y": 0,
+        "width": 542,
+        "height": 1103
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "622049fed9d716e7f0ffce0fc669eaad4d61bedc0599d6c6a04c18978f7e6d9d",
+      "bytes": 140186,
+      "jobId": null,
+      "job": null,
+      "command": "node research/eswc2027/screenshots/evidence.mjs eswc-shots-01 paths",
+      "api": "/api/docs/openapi.json",
+      "stdoutSha256": "3669a5edcb24013d965d98ce1f7a5df25b05a19ba1c2422334edb1754424c111",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/record-1797451021327-swagger-openapi.json",
+          "bytes": 867676,
+          "sha256": "50bcc6217232b10a7b87660e3ddcc721f7f9f926573abf8e5bb1337715bb7730"
+        }
+      ],
+      "description": "A projection of the served OpenAPI document exposes workflow, metadata and evidence operation identifiers.",
+      "caption": "A projection of the served OpenAPI document exposes workflow, metadata and evidence operation identifiers.",
+      "section": "Resource access",
+      "contribution": "The interface can be inspected without relying on the Swagger renderer.",
+      "placement": "Supplementary material",
+      "dataset": null,
+      "sourceDatasetSha256": null,
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": null,
+      "evaluationCase": null,
+      "observedMetrics": {
+        "openapi": "3.1.0",
+        "version": "1.145.0",
+        "paths": 209,
+        "operations": 220,
+        "tags": 21,
+        "selectedPaths": 12,
+        "selectedOperations": 13
+      },
+      "origin": "new local API documentation capture",
+      "retainedEvaluationEvidence": false,
+      "medium": "Read-only CLI selection",
+      "limitations": "The CLI selects 13 operations across 12 paths and omits schemas, access conditions and most endpoints."
+    },
+    {
+      "filename": "13-workbench-overview.png",
+      "capturedAt": "2026-12-16T19:49:55.342Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 3840,
+        "height": 2160
+      },
+      "cropCssPx": null,
+      "browser": "153.0.8010.12",
+      "sha256": "6a2f89617e59b3e2e99ef8c4354fde8348efe7560bf93be90ff153fe7960e3b6",
+      "bytes": 2159506,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Workbench / current job and workflow stages",
+      "description": "The workbench identifies the active K4 dataset and marks upload, analysis, review and initial packaging as complete.",
+      "caption": "The workbench identifies the active K4 dataset and marks upload, analysis, review and initial packaging as complete.",
+      "section": "Resource overview",
+      "contribution": "The overview situates the CSV evidence package within a longer publication process.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "status": "completed",
+        "stages": 4,
+        "published": false
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "Completion applies to the initial CSV job. Later approvals and publication remain separate. Some native controls retain German labels.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        }
+      ]
+    },
+    {
+      "filename": "13b-steward-navigation.png",
+      "capturedAt": "2026-12-16T19:49:59.778Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2936,
+        "height": 1452
+      },
+      "cropCssPx": {
+        "x": 418,
+        "y": 5561,
+        "width": 1468,
+        "height": 726
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "07d66553e0ca1107ba0826d6ec672e27332ac826fd133511e93d5b65cb05a266",
+      "bytes": 931518,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Steward / next task, stages and review status",
+      "description": "The steward view identifies approval as the next task and distinguishes completed checks from open publication.",
+      "caption": "The steward view identifies approval as the next task and distinguishes completed checks from open publication.",
+      "section": "Resource overview",
+      "contribution": "The guided path exposes the transition from review to release preparation.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "openSuggestions": 0,
+        "next": "Approvals",
+        "published": false
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The dashboard reflects local prerequisites and descriptive indicators. No approval was issued.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        }
+      ]
+    },
+    {
+      "filename": "13c-publishing-workflow.png",
+      "capturedAt": "2026-12-16T19:57:46.827Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2864,
+        "height": 1968
+      },
+      "cropCssPx": {
+        "x": 436,
+        "y": 3511,
+        "width": 1432,
+        "height": 984
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "a64ed9276247c4b89668775eabd16b71a19679d0f5325cdc66d0f73781241f2a",
+      "bytes": 1018742,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Steward / publication workflow and steps",
+      "description": "The publication workflow separates semantic preparation, role approvals, evidence packaging and portal readiness.",
+      "caption": "The publication workflow separates semantic preparation, role approvals, evidence packaging and portal readiness.",
+      "section": "Workflow orchestration",
+      "contribution": "The seven-stage view distinguishes completed processing from unmet publication prerequisites.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "stages": 7,
+        "packageCurrent": false,
+        "signoffPending": true,
+        "published": false
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The changes to saved metadata made the initial package outdated. Portal preparation and approval are still open.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        }
+      ]
+    },
+    {
+      "filename": "13d-workbench-areas.png",
+      "capturedAt": "2026-12-16T19:57:49.777Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2936,
+        "height": 830
+      },
+      "cropCssPx": {
+        "x": 418,
+        "y": 2385,
+        "width": 1468,
+        "height": 415
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "7f4276ca63be5b0423588cadec599775b1c81acbf4e8b17b73470c42730fe093",
+      "bytes": 307451,
+      "jobId": "d9b4a117-ecbf-40d8-b789-37e7374636ea",
+      "job": "W1",
+      "route": "Steward / workbench areas",
+      "description": "The steward workbench offers entry points for metadata, semantic modelling and publication targets.",
+      "caption": "The steward workbench offers entry points for metadata, semantic modelling and publication targets.",
+      "section": "Resource overview",
+      "contribution": "The navigation shows how a completed job can be extended.",
+      "placement": "Supplementary material",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "W1",
+      "observedMetrics": {
+        "workAreas": 3,
+        "status": "completed"
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "The available links make no claim about portal configuration or reachability.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/provenance/review-decisions.json",
+          "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616",
+          "bytes": 19870
+        },
+        {
+          "path": "data/eswc-shots-01/api/d9b4a117-ecbf-40d8-b789-37e7374636ea/sodpub-output/improved/dataset_improved.csv",
+          "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b",
+          "bytes": 1048
+        }
+      ]
+    },
+    {
+      "filename": "14-graph-policy.png",
+      "capturedAt": "2026-12-16T19:49:22.200Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2832,
+        "height": 1446
+      },
+      "cropCssPx": {
+        "x": 444,
+        "y": 12530,
+        "width": 1416,
+        "height": 723
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "dd9a94c70dacf36b8b59ffc6184a3ab8e9ef2a788b37005f69f1b253de0290f3",
+      "bytes": 744196,
+      "jobId": "cb302d41-3e7a-4f42-b36e-9d9818d42c89",
+      "job": "M1",
+      "route": "Expert / Semantics & RDF / instance RDF / graph preview with recorded limits",
+      "description": "The M1 preview reports one connected component, 61 entities and 60 distinct object statements under the selected policy.",
+      "caption": "The M1 preview reports one connected component, 61 entities and 60 distinct object statements under the selected policy.",
+      "section": "Graph policy",
+      "contribution": "All 20 primary resources have outgoing references and meet the three-target bound.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "exportable": true,
+        "methodVersion": "sodpub-combined-graph-policy-5",
+        "policy": {
+          "acyclic": true,
+          "maxIncomingSources": 20,
+          "connected": true,
+          "maxOutgoingTargets": 3,
+          "requireOutgoingReferences": true
+        },
+        "passed": true,
+        "cyclicGroups": 0,
+        "cyclicReferences": 0,
+        "incomingSources": {
+          "maximum": 20,
+          "observedMaximum": 20,
+          "aboveMaximum": 0,
+          "findings": []
+        },
+        "connectivity": {
+          "groups": 1,
+          "entities": 61,
+          "isolatedEntities": 0
+        },
+        "outgoingTargets": {
+          "maximum": 3,
+          "observedMaximum": 3,
+          "aboveMaximum": 0,
+          "findings": []
+        },
+        "primarySourceCoverage": {
+          "sourceEntities": 20,
+          "withOutgoingReferences": 20,
+          "withoutOutgoingReferences": 0,
+          "findings": []
+        }
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "Connectivity ignores direction. Passing the chosen structural constraints does not establish domain completeness.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/M1-graph.json",
+          "sha256": "e174bd4694396a29fe61c74047caf7c07378a8071a7b446f77fc9f962ad58260",
+          "bytes": 448
+        },
+        {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/metadata/instance-rdf/6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4/instances.ttl",
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577
+        },
+        {
+          "path": "data/eswc-shots-01/record-1797450538816-semantic-allowed.json",
+          "sha256": "85dce87c77b9e2a85593230891aab37623547526fbde793601aab9d0b5fdee0f",
+          "bytes": 21128
+        }
+      ]
+    },
+    {
+      "filename": "14b-graph-policy-strict.png",
+      "capturedAt": "2026-12-16T19:49:26.483Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deviceScaleFactor": 2,
+      "dimensions": {
+        "width": 2832,
+        "height": 1380
+      },
+      "cropCssPx": {
+        "x": 444,
+        "y": 13090,
+        "width": 1416,
+        "height": 690
+      },
+      "browser": "153.0.8010.12",
+      "sha256": "e8824fe6a66829d5aca00ccb2c29a3a6c58463d39f992fcd37662723a22a8093",
+      "bytes": 630963,
+      "jobId": "cb302d41-3e7a-4f42-b36e-9d9818d42c89",
+      "job": "M1",
+      "route": "Expert / Semantics & RDF / graph preview with the tighter outgoing bound",
+      "description": "Reducing the outgoing-target limit from three to two blocks the preview for all 20 primary records.",
+      "caption": "Reducing the outgoing-target limit from three to two blocks the preview for all 20 primary records.",
+      "section": "Graph policy",
+      "contribution": "A stricter constraint changes export eligibility without changing the model.",
+      "placement": "Main paper",
+      "dataset": {
+        "id": "K4",
+        "name": "DWD daily wind observations, station 00011 Donaueschingen (Landeplatz), 2024",
+        "filename": "K4-dwd-wind-2024.csv",
+        "source": {
+          "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+          "bytes": 1171,
+          "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+        },
+        "selectedRows": 20,
+        "eligibleRows": 366,
+        "columns": 6,
+        "providerSourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+        "credit": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      },
+      "sourceDatasetSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+      "sodpubVersion": "1.145.0",
+      "gitCommit": null,
+      "frontendRoute": "/",
+      "evaluationCase": "M1",
+      "observedMetrics": {
+        "exportable": false,
+        "methodVersion": "sodpub-combined-graph-policy-5",
+        "policy": {
+          "acyclic": true,
+          "maxIncomingSources": 20,
+          "connected": true,
+          "maxOutgoingTargets": 2,
+          "requireOutgoingReferences": true
+        },
+        "passed": false,
+        "cyclicGroups": 0,
+        "cyclicReferences": 0,
+        "incomingSources": {
+          "maximum": 20,
+          "observedMaximum": 20,
+          "aboveMaximum": 0,
+          "findings": []
+        },
+        "connectivity": {
+          "groups": 1,
+          "entities": 61,
+          "isolatedEntities": 0
+        },
+        "outgoingTargets": {
+          "maximum": 2,
+          "observedMaximum": 3,
+          "aboveMaximum": 20,
+          "findings": [
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-11939",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-11974",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-11980",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-11985",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-11999",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12012",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12043",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12045",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12048",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12052",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12053",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12058",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12071",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12085",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12141",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12183",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12209",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12212",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12262",
+              "targets": 3
+            },
+            {
+              "sourceIRI": "https://example.org/k4/record/K4-00011-12292",
+              "targets": 3
+            }
+          ]
+        },
+        "primarySourceCoverage": {
+          "sourceEntities": 20,
+          "withOutgoingReferences": 20,
+          "withoutOutgoingReferences": 0,
+          "findings": []
+        }
+      },
+      "origin": "new illustrative workflow",
+      "retainedEvaluationEvidence": false,
+      "medium": "Workbench",
+      "limitations": "This is a blocked preview. No second export was requested. The list is limited to 20 examples.",
+      "sources": [
+        {
+          "path": "data/eswc-shots-01/M1-graph.json",
+          "sha256": "e174bd4694396a29fe61c74047caf7c07378a8071a7b446f77fc9f962ad58260",
+          "bytes": 448
+        },
+        {
+          "path": "data/eswc-shots-01/api/cb302d41-3e7a-4f42-b36e-9d9818d42c89/sodpub-output/metadata/instance-rdf/6161f2c169dd91105422fd96712638a63b8a35d669c32985cb4e551abf4936c4/instances.ttl",
+          "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+          "bytes": 28577
+        },
+        {
+          "path": "data/eswc-shots-01/record-1797450538816-semantic-strict.json",
+          "sha256": "9e6d04f411838103d98255691a72f813d76d70164b543f83d8bc8d74b81fd4b2",
+          "bytes": 23437
+        }
+      ]
+    }
+  ]
+}

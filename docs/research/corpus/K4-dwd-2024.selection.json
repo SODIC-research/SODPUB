@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "sodpub-dwd-sample-1",
+  "status": "candidate-awaiting-independent-assessment",
+  "datasetId": "K4-dwd-00011-wind-2024",
+  "sourceSha256": "b18e7af8480345b5e228822875cdfee518e33925419f4f216bb6914445d263f1",
+  "outputSha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992",
+  "seed": "sodpub-corpus-pilot-v1",
+  "algorithm": "SHA256(UTF8(JSON.stringify([seed, sourceSha256, originalDataRowNumber]))); lowest 20 hashes; restore source order",
+  "sourceEncoding": "ASCII verified; output UTF-8",
+  "sourceDelimiter": ";",
+  "sourceRows": 12663,
+  "stationId": "00011",
+  "period": [
+    "20240101",
+    "20241231"
+  ],
+  "eligibleRows": 366,
+  "selectedRows": 20,
+  "columns": [
+    {
+      "field": "STATIONS_ID",
+      "sourceIndex": 0,
+      "preservedHeader": "STATIONS_ID"
+    },
+    {
+      "field": "MESS_DATUM",
+      "sourceIndex": 1,
+      "preservedHeader": "MESS_DATUM"
+    },
+    {
+      "field": "QN_3",
+      "sourceIndex": 2,
+      "preservedHeader": "QN_3"
+    },
+    {
+      "field": "FX",
+      "sourceIndex": 3,
+      "preservedHeader": "  FX"
+    },
+    {
+      "field": "FM",
+      "sourceIndex": 4,
+      "preservedHeader": "  FM"
+    }
+  ],
+  "transformations": [
+    "Select station 11 rows in 2024",
+    "Select five documented wind fields",
+    "Deterministic row selection",
+    "Prepend immutable study_row_id from original data row number",
+    "Serialize UTF-8 semicolon CSV with LF; preserve original field strings and headers"
+  ],
+  "rows": [
+    {
+      "outputRow": 1,
+      "studyRowId": "K4-00011-11939",
+      "originalDataRow": 11939,
+      "date": "20240107",
+      "selectionHash": "0ef2e317551eef686fdbc1e88b6c9ab702403a4b3c5811ce73e41d82b15d67d0"
+    },
+    {
+      "outputRow": 2,
+      "studyRowId": "K4-00011-11974",
+      "originalDataRow": 11974,
+      "date": "20240211",
+      "selectionHash": "10c0e7f9cdcc50db201e615f79df3f1cfec6635f6a4eed84587e0026aed74ff8"
+    },
+    {
+      "outputRow": 3,
+      "studyRowId": "K4-00011-11980",
+      "originalDataRow": 11980,
+      "date": "20240217",
+      "selectionHash": "09e15c03ae8b5a64afdcd3e5832c062bd485546eb719a7ac337eaf8b64f5e904"
+    },
+    {
+      "outputRow": 4,
+      "studyRowId": "K4-00011-11985",
+      "originalDataRow": 11985,
+      "date": "20240222",
+      "selectionHash": "0ca7177ddadae3dcf0c442b9a160b92fbc72dd85fefc720e79ae4048844c917a"
+    },
+    {
+      "outputRow": 5,
+      "studyRowId": "K4-00011-11999",
+      "originalDataRow": 11999,
+      "date": "20240307",
+      "selectionHash": "07418dcb4309ef5f2d517906aff479d7d669e363500a8f964898120240e02a78"
+    },
+    {
+      "outputRow": 6,
+      "studyRowId": "K4-00011-12012",
+      "originalDataRow": 12012,
+      "date": "20240320",
+      "selectionHash": "027fd3308933a0b3eabe2d20245aa596ca9e2eed574767dd08e8d4e58a9c8d41"
+    },
+    {
+      "outputRow": 7,
+      "studyRowId": "K4-00011-12043",
+      "originalDataRow": 12043,
+      "date": "20240420",
+      "selectionHash": "0c8f2c379882cb425c5d73f28d52521ba752fdd7218d811b30161e3c26bb2795"
+    },
+    {
+      "outputRow": 8,
+      "studyRowId": "K4-00011-12045",
+      "originalDataRow": 12045,
+      "date": "20240422",
+      "selectionHash": "0d77e3668adeab845e0d025506b45afb3932085c91d92d0949f670a9d7b6216f"
+    },
+    {
+      "outputRow": 9,
+      "studyRowId": "K4-00011-12048",
+      "originalDataRow": 12048,
+      "date": "20240425",
+      "selectionHash": "0fd0a3dd5082eea3822495764c65f99a11fe4afa279e7ab978fa1a5a8c52af67"
+    },
+    {
+      "outputRow": 10,
+      "studyRowId": "K4-00011-12052",
+      "originalDataRow": 12052,
+      "date": "20240429",
+      "selectionHash": "108b9c1605074e26dd216249ec0921807a4cef47ddac274ea46b11df07cd5ca4"
+    },
+    {
+      "outputRow": 11,
+      "studyRowId": "K4-00011-12053",
+      "originalDataRow": 12053,
+      "date": "20240430",
+      "selectionHash": "0d5eef327a40692b28d962c902e1a8c830fdf7bf0872e28b9fa553349adff6cb"
+    },
+    {
+      "outputRow": 12,
+      "studyRowId": "K4-00011-12058",
+      "originalDataRow": 12058,
+      "date": "20240505",
+      "selectionHash": "02e48d06064fc8400bb644f51698700d4bad4c2af10be7e22fefee5ae56b2c53"
+    },
+    {
+      "outputRow": 13,
+      "studyRowId": "K4-00011-12071",
+      "originalDataRow": 12071,
+      "date": "20240518",
+      "selectionHash": "0cff875cbcc6559dd12a418930511ce24c79ec16ec928e10623106931cff3968"
+    },
+    {
+      "outputRow": 14,
+      "studyRowId": "K4-00011-12085",
+      "originalDataRow": 12085,
+      "date": "20240601",
+      "selectionHash": "00e5728d605f8a2158d13434ae60a5312f9105a12454e16032dd8c894e28c160"
+    },
+    {
+      "outputRow": 15,
+      "studyRowId": "K4-00011-12141",
+      "originalDataRow": 12141,
+      "date": "20240727",
+      "selectionHash": "0eb0b96dfc6e88aa43676b2bf4fa170a7d0684f8809a820a0ae816e775f93ecc"
+    },
+    {
+      "outputRow": 16,
+      "studyRowId": "K4-00011-12183",
+      "originalDataRow": 12183,
+      "date": "20240907",
+      "selectionHash": "0d15c40589f459d87439efa13a54f781ca3d8a8ef4d34f53e43bffb2776c88d1"
+    },
+    {
+      "outputRow": 17,
+      "studyRowId": "K4-00011-12209",
+      "originalDataRow": 12209,
+      "date": "20241003",
+      "selectionHash": "00ea5fea78535a5b54d1e73271c9bd9593a88dcdae6233f923df7cfde882096f"
+    },
+    {
+      "outputRow": 18,
+      "studyRowId": "K4-00011-12212",
+      "originalDataRow": 12212,
+      "date": "20241006",
+      "selectionHash": "07cc8dc83cacb14112b22c2790d8f4fffc2f64ee42b387e3b1a4617d178a23ef"
+    },
+    {
+      "outputRow": 19,
+      "studyRowId": "K4-00011-12262",
+      "originalDataRow": 12262,
+      "date": "20241125",
+      "selectionHash": "102174bb8ecb92a3ee9ccd33f7001c52c618236a3df4a7e0cf801f72f48692a6"
+    },
+    {
+      "outputRow": 20,
+      "studyRowId": "K4-00011-12292",
+      "originalDataRow": 12292,
+      "date": "20241225",
+      "selectionHash": "0e64f024760a8707df5e202ebd9c83a81b2b964795df9e133de1f1a8627e8b2b"
+    }
+  ],
+  "independentReferences": null,
+  "injectedDefects": false,
+  "sourceFile": "produkt_klima_tag_19800901_20251231_00011.txt",
+  "implementation": {
+    "scriptSha256": "4720b71678e77c7304813d8d2d1ed7d9f14842730f8c09c2734e0c6c8ab79b8b",
+    "dependencyLockSha256": "0546f42039810c8ffc7e6a6853983ec62a4c504f80d44c5f47324fd6cffe25e5",
+    "node": "v24.14.0"
+  }
+}

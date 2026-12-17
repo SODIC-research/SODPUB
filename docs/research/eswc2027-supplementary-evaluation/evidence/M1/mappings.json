@@ -1,0 +1,82 @@
+{
+  "primary": {
+    "columnIndex": 0,
+    "iriPrefix": "https://example.org/k4/record/",
+    "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+  },
+  "columns": [
+    {
+      "columnIndex": 0,
+      "propertyIRI": "https://example.org/k4/vocab/studyRowId"
+    },
+    {
+      "columnIndex": 2,
+      "propertyIRI": "https://example.org/k4/vocab/referenceDateCode"
+    },
+    {
+      "columnIndex": 3,
+      "propertyIRI": "https://example.org/k4/vocab/qualityCode"
+    }
+  ],
+  "children": [
+    {
+      "key": "gust",
+      "propertyIRI": "https://example.org/k4/vocab/maximumGust",
+      "classIRI": "http://www.w3.org/ns/sosa/Observation",
+      "iriPrefix": "https://example.org/k4/gust/",
+      "assignments": [
+        {
+          "columnIndex": 4,
+          "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+        }
+      ]
+    },
+    {
+      "key": "mean",
+      "propertyIRI": "https://example.org/k4/vocab/meanWindSpeed",
+      "classIRI": "http://www.w3.org/ns/sosa/Observation",
+      "iriPrefix": "https://example.org/k4/mean/",
+      "assignments": [
+        {
+          "columnIndex": 5,
+          "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+        }
+      ]
+    },
+    {
+      "key": "station",
+      "propertyIRI": "http://purl.org/dc/terms/references",
+      "classIRI": "https://example.org/k4/vocab/Station",
+      "iriPrefix": "https://example.org/k4/station/",
+      "identity": {
+        "schemaVersion": "sodpub-shared-child-identity-1",
+        "columnIndices": [
+          1
+        ],
+        "literalConflict": "reject"
+      },
+      "assignments": [
+        {
+          "columnIndex": 1,
+          "propertyIRI": "http://purl.org/dc/terms/identifier"
+        }
+      ]
+    }
+  ],
+  "graphPolicy": {
+    "acyclic": true,
+    "maxIncomingSources": 20,
+    "connected": true,
+    "maxOutgoingTargets": 3,
+    "requireOutgoingReferences": true
+  },
+  "hierarchyMode": "direct",
+  "policyControl": {
+    "acyclic": true,
+    "maxIncomingSources": 20,
+    "connected": true,
+    "maxOutgoingTargets": 2,
+    "requireOutgoingReferences": true
+  },
+  "interpretation": "Local mapping declarations restrict terms for this job only. No imports, entailment, instrument identity, instant, unit triples or new observations."
+}

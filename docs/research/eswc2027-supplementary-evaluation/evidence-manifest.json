@@ -1,0 +1,2251 @@
+{
+  "schema": "eswc2027-supplement-evidence-1",
+  "title": "SODPUB: Evidence-Centric Workflows for Reproducible Semantic Open Data Publishing",
+  "scope": "One retrospective illustration and five supplementary technical cases using K4 in the same installation. No pooling with the 45 primary cases or across attempts.",
+  "hashAlgorithm": "SHA-256",
+  "pathBase": "Repository root unless a specific root is stated",
+  "self": "The separate evidence-manifest.sha256 covers this manifest. Neither file includes itself in the bundle list.",
+  "links": [
+    {
+      "id": "W1",
+      "kind": "retrospective-extraction",
+      "primaryRecords": [
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/protocol.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.selection.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.intake.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.md",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E1-K4-source-preservation.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E2-K4-decision-traceability.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E3-K4-reviewed-csv-replay.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/replay-result.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/decisions.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/source-reviewed-suggestions.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/replay-reviewed-suggestions.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/traceability-oracle.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/manifest.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/original/dataset.csv",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/improved/dataset_improved.csv",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/reproducibility/reviewed-replay.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/improved/dataset_improved.csv",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/original/dataset.csv",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/reproducibility/reviewed-replay.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/suggestions.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decision-ledger.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/rule-catalog.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decisions.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/changeset.json",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/prov-o.ttl",
+        "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-submission.json"
+      ],
+      "files": [
+        "docs/research/eswc2027-supplementary-evaluation/worked-example.md",
+        "docs/research/eswc2027-supplementary-evaluation/worked-example.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-sourceCsv.csv",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-sourceCsv.csv",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-reviewedCsv.csv",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-reviewedCsv.csv",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-reviewedSuggestions.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-reviewedSuggestions.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-protocol.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-protocol.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/suggestions.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/review-decision-ledger.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/rule-catalog.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/review-decisions.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/changeset.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/prov-o.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/review-submission.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replay-result.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/W1/change-excerpt.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.csv",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.selection.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.intake.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      ],
+      "key": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/prov-o.ttl#L71-L93",
+      "ids": [
+        "chg_000007",
+        "chg_000008",
+        "chg_000009"
+      ],
+      "jsonPointer": "/extraction",
+      "texLabel": "tab:sodpub-supp-review"
+    },
+    {
+      "id": "H0",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H0.json",
+        "bytes": 6638,
+        "sha256": "48048a8994b29b0720182aaad6036de8d0e1e54d4bced0a0e66b161ae890e54e"
+      },
+      "caseDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0",
+      "files": [
+        "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H0.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H0/input.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H0/report.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H0/assessment.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H0/replayed.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H0/comparison.json",
+        "docs/research/eswc2027-supplementary-evaluation/shacl-replay-extension.md",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/assessments.tar.gz",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/profile.lock.json"
+      ],
+      "rawPrefixes": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H0/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/commands/H0-"
+      ],
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H0/metadata/dcat-ap-de.ttl",
+        "bytes": 4271,
+        "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c"
+      },
+      "protocol": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/protocol.json",
+        "bytes": 9063,
+        "sha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+      },
+      "summary": "docs/research/eswc2027-supplementary-evaluation/results.json",
+      "jsonPointer": "/cases/0",
+      "csvKey": "H0",
+      "texLabel": "tab:sodpub-supp-shacl"
+    },
+    {
+      "id": "H1",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H1.json",
+        "bytes": 10566,
+        "sha256": "1ee058441c8d500fd08d77b4f402165d2e7d21cc9f651361f728b6dcdbc22c82"
+      },
+      "caseDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1",
+      "files": [
+        "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H1.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H1/input.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H1/report.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H1/assessment.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H1/replayed.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H1/comparison.json",
+        "docs/research/eswc2027-supplementary-evaluation/shacl-replay-extension.md",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/assessments.tar.gz",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/profile.lock.json"
+      ],
+      "rawPrefixes": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/commands/H1-"
+      ],
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1/metadata/dcat-ap-de.ttl",
+        "bytes": 4139,
+        "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9"
+      },
+      "protocol": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/protocol.json",
+        "bytes": 9063,
+        "sha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+      },
+      "summary": "docs/research/eswc2027-supplementary-evaluation/results.json",
+      "jsonPointer": "/cases/1",
+      "csvKey": "H1",
+      "texLabel": "tab:sodpub-supp-shacl"
+    },
+    {
+      "id": "H2",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H2.json",
+        "bytes": 10376,
+        "sha256": "8a43737caeb36c1e0a0c69785d7be97017c2e9ba39ec0398175f32b7de33dfb3"
+      },
+      "caseDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2",
+      "files": [
+        "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H2.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H2/input.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H2/report.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H2/assessment.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H2/replayed.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H2/comparison.json",
+        "docs/research/eswc2027-supplementary-evaluation/shacl-replay-extension.md",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/assessments.tar.gz",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/profile.lock.json"
+      ],
+      "rawPrefixes": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H2/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/commands/H2-"
+      ],
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H2/metadata/dcat-ap-de.ttl",
+        "bytes": 4416,
+        "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339"
+      },
+      "protocol": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/protocol.json",
+        "bytes": 9063,
+        "sha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+      },
+      "summary": "docs/research/eswc2027-supplementary-evaluation/results.json",
+      "jsonPointer": "/cases/2",
+      "csvKey": "H2",
+      "texLabel": "tab:sodpub-supp-shacl"
+    },
+    {
+      "id": "H3",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H3.json",
+        "bytes": 18257,
+        "sha256": "2198ea4ff6bb962d2759d0eefdd9b7efcd3bf31d872faba0843387f56e6a9d6f"
+      },
+      "caseDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3",
+      "files": [
+        "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H3.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H3/input.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H3/report.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H3/assessment.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H3/replayed.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/H3/comparison.json",
+        "docs/research/eswc2027-supplementary-evaluation/shacl-replay-extension.md",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/assessments.tar.gz",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/profile.lock.json"
+      ],
+      "rawPrefixes": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H3/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/commands/H3-"
+      ],
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H3/metadata/dcat-ap-de.ttl",
+        "bytes": 4093,
+        "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7"
+      },
+      "protocol": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/protocol.json",
+        "bytes": 9063,
+        "sha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+      },
+      "summary": "docs/research/eswc2027-supplementary-evaluation/results.json",
+      "jsonPointer": "/cases/3",
+      "csvKey": "H3",
+      "texLabel": "tab:sodpub-supp-shacl"
+    },
+    {
+      "id": "M1",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/M1.json",
+        "bytes": 43116,
+        "sha256": "56a5876d354349bd2458a985d484e6990f78054269a00f5f13afdceb8a3f2a1d"
+      },
+      "caseDirectory": "data/eswc2027-supplementary-evaluation/attempt-01/semantic",
+      "files": [
+        "docs/research/eswc2027-supplementary-evaluation/evidence/cases/M1.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/excerpt.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/mappings.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/model.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/expected-proposals.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/decisions.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/strict-preview.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/preview.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/plan.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/source-graph-comparison.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/snapshot/manifest.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/attempt.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/current-software.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/reference-evidence.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/reference-software.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/reference.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/replayed-preview.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/replayed.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/result.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/export/instances.ttl",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/export/evidence.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/export/software.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/row-subject-model.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/csvw-metadata.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/imported-property-reviews.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/imported-property-application.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/nested-resource-reviews.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/ontology-imports/ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/review-decision-ledger.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/review-decisions.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/changeset.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/suggestions.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/reviewed.csv",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/M1/inspection.json",
+        "docs/research/eswc2027-supplementary-evaluation/semantic-model-extension.md",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.csv",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.selection.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.intake.json",
+        "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md"
+      ],
+      "rawPrefixes": [
+        "data/eswc2027-supplementary-evaluation/attempt-01/semantic/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/http/",
+        "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-"
+      ],
+      "input": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/K4.csv",
+        "bytes": 1171,
+        "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+      },
+      "protocol": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/protocol.json",
+        "bytes": 9063,
+        "sha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+      },
+      "summary": "docs/research/eswc2027-supplementary-evaluation/results.json",
+      "jsonPointer": "/cases/4",
+      "csvKey": "M1",
+      "texLabel": "tab:sodpub-supp-rdf"
+    }
+  ],
+  "shared": [
+    "docs/research/eswc2027-supplementary-evaluation/results.json",
+    "docs/research/eswc2027-supplementary-evaluation/results.csv",
+    "docs/research/eswc2027-supplementary-evaluation/manuscript-summary.md",
+    "docs/research/eswc2027-supplementary-evaluation/manuscript-tables.tex",
+    "docs/research/eswc2027-supplementary-evaluation/protocol/record.md"
+  ],
+  "raw": {
+    "root": "data/eswc2027-supplementary-evaluation/attempt-01",
+    "attempt": "attempt-01",
+    "freeze": {
+      "path": "data/eswc2027-supplementary-evaluation/attempt-01/freeze.json",
+      "bytes": 10534,
+      "sha256": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c"
+    },
+    "protocol": {
+      "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/protocol.json",
+      "bytes": 9063,
+      "sha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+    },
+    "completion": {
+      "path": "data/eswc2027-supplementary-evaluation/attempt-01/completion.json",
+      "bytes": 1650,
+      "sha256": "d73a27b9c6b25bdc319db0a5729ebfd9c6706bb2846de6e765836545e9cd6212"
+    },
+    "fileCount": 7680,
+    "totalBytes": 130490689,
+    "inventory": {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/raw-inventory.json.gz",
+      "bytes": 363128,
+      "sha256": "d9101a1bc75cbe5b6e30bc6521da718ca3d3e1455d023f232ee18b230dfe0685"
+    },
+    "inventoryFormat": "gzip UTF-8 JSON. Resolve files[].path relative to root.",
+    "caseCounts": {
+      "passed": 5,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "incomplete": [],
+    "otherSupplementaryAttempts": []
+  },
+  "primary": {
+    "root": "data/eswc2027-resource-evaluation/2026-12-15-run-03",
+    "freeze": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/freeze-manifest.json",
+      "bytes": 1997154,
+      "sha256": "5845f4ef253df96ceabcb6364acd199530c7cdbed527149e5c211d13e987321b"
+    },
+    "manifest": {
+      "path": "docs/research/eswc2027-resource-evaluation/evidence-manifest.json",
+      "bytes": 38425645,
+      "sha256": "d5f2b0e0b5138bb442ed53ccdb5f4ce20f8184629f86ca33c32cf2a38cf87440"
+    },
+    "retainedInputs": [
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/freeze-manifest.json",
+        "bytes": 1997154,
+        "sha256": "5845f4ef253df96ceabcb6364acd199530c7cdbed527149e5c211d13e987321b"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/protocol.json",
+        "bytes": 5039,
+        "sha256": "4d179986c5eb087c9f1d4f2f9e7fbafc598db1976c5e72b96b58e5f7269d64d8"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/execution-start.json",
+        "bytes": 425,
+        "sha256": "937f18fb4b3652aee6b49004f7f36f5f00d422180f73f23213cb08b10fe6f94e"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/results.json",
+        "bytes": 230650,
+        "sha256": "1509f38fca56cbfe2aedcaeed6312328acb6a0d6e59ebb77ad5838902c9726a6"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/environment.json",
+        "bytes": 1666,
+        "sha256": "ae9b62015ff772063cf1061c8ce818934bd4d54da1abe1d7c76e13d834cf3c0e"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/post-execution-identity.json",
+        "bytes": 221,
+        "sha256": "b4da0220ddaf4ba76af55e4b6e3438b4a4631faaf8661a9e8a3ef131e2c101a2"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/installed-dependencies.json",
+        "bytes": 3241103,
+        "sha256": "4395ae5ef966f9883694f3dc08be801938eb39071084af594f66833acd0100e9"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/compiled-files.json",
+        "bytes": 437325,
+        "sha256": "31b4b347bccc463b65778d84d5caf10b92119c3ba3e47baf94a13fbcdf83f2e2"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-assets.json",
+        "bytes": 4401,
+        "sha256": "af2241f1205e7ccef9472934b64a4a92da4f6044a79a554b39dd909604c3ecf7"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv",
+        "bytes": 1171,
+        "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.selection.json",
+        "bytes": 6311,
+        "sha256": "d1e58712e2148fc8159292a95eaac8bd374bf1ce699ee322b7da6aa9ceae23ef"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.intake.json",
+        "bytes": 6535,
+        "sha256": "bb94753704e051a49bb9742da262ff51c95f5f6dbed859d54ffc857f46e93214"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.md",
+        "bytes": 8789,
+        "sha256": "1d2581d34d4acb14867485d398ea9d3c07b447eccceb735bb2f839286e23c879"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/software/source-manifest.json",
+        "bytes": 349282,
+        "sha256": "fccbc66fcc845967dcbbf0041790df5cdf9b1c6bdb705d5783c9b1bda44734ee"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/software/sodpub-1.145.0-source.zip",
+        "bytes": 5481679,
+        "sha256": "4479713af2e89750ed03b82d843a906e96ba0c8f8361a25778bee2d14b965ad9"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E1-K4-source-preservation.json",
+        "bytes": 1762,
+        "sha256": "06603ed83ff199a4aa08c613379e2b3b4f49cbc230d966d1b0c233e523e3b6b9"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E2-K4-decision-traceability.json",
+        "bytes": 2006,
+        "sha256": "c7aa4956111fe7bba8169f5d6a2ab983a499986a1b5ad6b3d07ca0a764361518"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E3-K4-reviewed-csv-replay.json",
+        "bytes": 6202,
+        "sha256": "b621dea55a7e3111c9f6fb07a6be9017583da1fd820db41a244156ff6531a84d"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E4-K4-semantic-rdf-replay.json",
+        "bytes": 6811,
+        "sha256": "7d5a0dcd1479afe916becaa66f20779e229c65e37a99397c2e720b89298febc4"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/cases/E5-K4-official-shacl-replay.json",
+        "bytes": 2750,
+        "sha256": "c18b70698354d0081f736eb302e2daa11f8e4c398732fc699e004e111ce38b54"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/replay-result.json",
+        "bytes": 1905,
+        "sha256": "9354d1ba0ed44ca71043039951f319c4f217c2359e862d070e84c4c89d00b4ce"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/decisions.json",
+        "bytes": 15831,
+        "sha256": "7462374dc8f73d06220e9eb69ba6cac077bb806393562ba7da4d39e1df5b400a"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/source-reviewed-suggestions.json",
+        "bytes": 29507,
+        "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/replay-reviewed-suggestions.json",
+        "bytes": 29507,
+        "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/traceability-oracle.json",
+        "bytes": 6753,
+        "sha256": "9b9d3621f0c218e6a833ba8a18de675394d223694a46e717dbc03f5b3b9845aa"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/manifest.json",
+        "bytes": 123476,
+        "sha256": "ee5ae6c72228bd68af6b5c5f47da1601ceade1ac238c98125975ea9d84689910"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/original/dataset.csv",
+        "bytes": 1171,
+        "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/improved/dataset_improved.csv",
+        "bytes": 1048,
+        "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/reproducibility/reviewed-replay.json",
+        "bytes": 18096,
+        "sha256": "fe76f85169b14fd6fe430af6010fd226a3caa569f47d4224ae6ddda3baff4b0d"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/improved/dataset_improved.csv",
+        "bytes": 1048,
+        "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/original/dataset.csv",
+        "bytes": 1171,
+        "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/reproducibility/reviewed-replay.json",
+        "bytes": 18096,
+        "sha256": "dd96dd806c08f83e64455ab1926c34b59be56148761194c025215702d1a151cc"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/suggestions.json",
+        "bytes": 31559,
+        "sha256": "821aefdff024be651975b893adb432b9f8039d48d09d923bf5d53ddc6f8e6a8d"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decision-ledger.json",
+        "bytes": 46565,
+        "sha256": "c8836806b3112311e91b0939877a645d7d3fc452e2116b7e98ce7ab4ae949fe1"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/rule-catalog.json",
+        "bytes": 2066,
+        "sha256": "a5b6b614338e4c06d393e74fd06dfcb3267b2ed1e0dc09674119853f986fd124"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decisions.json",
+        "bytes": 19870,
+        "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/changeset.json",
+        "bytes": 12339,
+        "sha256": "d5a4c3af3165b1e0033da8e82633d94519a7040a54a75bae66ab6938cb3dd7f5"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/prov-o.ttl",
+        "bytes": 82334,
+        "sha256": "cfb0f4a5169d33f9cb9c9be1f1a29c6afee664aa30f6457d84306196344e7801"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-submission.json",
+        "bytes": 17451,
+        "sha256": "aa13b8e9f68f182a7c4102e38d8ba2af1723abdf58fe4d4e20522c0cc61ae821"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/namespace/api-data/cdafd83d-035a-4115-be33-34a2985bd2e6/sodpub-output/validation/official-dcat/0aea2f6c-8488-47d8-ab60-f8f4dc960e8a/assessment.json",
+        "bytes": 1875,
+        "sha256": "5526d5abfcc06a18d0bd3366c02b0f6fdb9af68c20c7b90869c85151a229239d"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/namespace/api-data/cdafd83d-035a-4115-be33-34a2985bd2e6/sodpub-output/validation/official-dcat/0aea2f6c-8488-47d8-ab60-f8f4dc960e8a/input.ttl",
+        "bytes": 4271,
+        "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/namespace/api-data/cdafd83d-035a-4115-be33-34a2985bd2e6/sodpub-output/validation/official-dcat/0aea2f6c-8488-47d8-ab60-f8f4dc960e8a/profile.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/dcat-ap-SHACL.ttl",
+        "bytes": 178717,
+        "sha256": "92f76609d78d257123e75bc6b7155df5cc0a63f14c29fbc12b0ac95c56af2059"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/dcat-ap-SHACL-DE.ttl",
+        "bytes": 88743,
+        "sha256": "f37caba134234963a0555b05ae84c26163b5493a366b154a2b5688320d67f7a0"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/dcat-ap-de-deprecated.ttl",
+        "bytes": 4677,
+        "sha256": "236c038de933af7b3fe7fff0e58d483b44f42ec2b74ede5d56775ac5f324d61c"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/dcat-ap-spec-german-additions.ttl",
+        "bytes": 10406,
+        "sha256": "86a51b5eef5df4e6ea80e2cf33e4375ee61af2bb955fb80808975d90088765f6"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/dcat-ap-de-controlledvocabularies.ttl",
+        "bytes": 16033,
+        "sha256": "5a83bf7d17f60598f8959062c74c536b7659972eee370e425817bd063efe49e8"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/dcat-ap-de-imports.ttl",
+        "bytes": 3581,
+        "sha256": "83a171feda8438e9661445ae167a70a7318422a99ba2294c0829a00abcb9e77c"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-0.rdf",
+        "bytes": 44209,
+        "sha256": "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-1.rdf",
+        "bytes": 37034,
+        "sha256": "0802aca2eaf7f8b66225044439d83d6e7438789e7d8cb8cea0b4bb5afe612a5b"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-10.rdf",
+        "bytes": 8126,
+        "sha256": "dee319e1446f03f71af30332d7a4241f813e16cc14927b80335aa753b4751481"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-11.rdf",
+        "bytes": 63147,
+        "sha256": "61f6b44afcdd57078da68057a2b17f51ac61c56f23d1d6b4fec663e71e95e946"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-12.rdf",
+        "bytes": 39027,
+        "sha256": "ef89adcb49a363e773a65175d09a79c44550bd7af9e7ec077ed2c75c03793cba"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-13.rdf",
+        "bytes": 6601,
+        "sha256": "c793069b0b0f64b9185e558f00da063c49d7dfa87a70098379e81ba4645d196f"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-14.rdf",
+        "bytes": 195564,
+        "sha256": "c42c200b06004631fc1fb0754b8d45003952b2779d795b0df27200fd1eb9cb6c"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-15.rdf",
+        "bytes": 48072,
+        "sha256": "18f5c694fd53f56d081f69b865e66c4bf57ad61ad2779e079190103036f0babc"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-2.rdf",
+        "bytes": 84164,
+        "sha256": "903975a53b3613f9aa34ff9e4f6975d8a0b43d47941f717032548276cb1cd317"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-3.rdf",
+        "bytes": 4314557,
+        "sha256": "b6f6b4ee75e65d396dd4099adeb0ab3dc7392370f30e2c36ccbbc8a1321d3c36"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-4.rdf",
+        "bytes": 4895,
+        "sha256": "c9c58a17c1ba0508ca3e66eea07eb956b8ad62715f327bba969d2cf9767521ec"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-5.rdf",
+        "bytes": 24850,
+        "sha256": "3d91bfe6fb2d0c87b1a1df1ea8ac413970db7016e7ece8470e2fdb658093cbc3"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-6.rdf",
+        "bytes": 17244,
+        "sha256": "a6b853fc1cf7e2c2f82672642998eeb74d27ce55310541b316b5d07b0d9c51f3"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-7.rdf",
+        "bytes": 10027,
+        "sha256": "594ba73b64ccf9a200139e0daee1fcb35b33a438fa72cb2a3dec01169b47f89d"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-8.rdf",
+        "bytes": 5291,
+        "sha256": "c329961fcb8e3adf6245a886c1f686db6b2fb514ec9161afca055b1ed63af5a9"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/vocab-9.rdf",
+        "bytes": 125449,
+        "sha256": "1bd323f1e30087d0ab48dde6d1c19d0031c1285aba990846cb17197c9c33524a"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/govdata-LICENSE.txt",
+        "bytes": 34523,
+        "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/govdata-README.md",
+        "bytes": 7904,
+        "sha256": "2165d144e8012cd0c2ec21a356aa4498d498d19b4cb55ce746440fd09c90d1fe"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/govdata-config.properties",
+        "bytes": 10861,
+        "sha256": "efae26e74e31fd7683a58eabd56c8dcacf5457ad0f25ef543e70bb0a1fc01bd9"
+      },
+      {
+        "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/validation-profile/dcat-ap-README.md",
+        "bytes": 7579,
+        "sha256": "db30a844cc82c41cde0dcf067ec5b12d38d814d525cbb87eb150d1ad0d6e2764"
+      }
+    ],
+    "unchangedAtEnd": true
+  },
+  "contextualFiles": [
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-01/attempt-analysis.json",
+      "bytes": 2256,
+      "sha256": "148b27c521d227f1c4893dfa7d9b240c827fc88830d07a99ae7475ef88b0b0d9"
+    },
+    {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-02/attempt-analysis.json",
+      "bytes": 2170,
+      "sha256": "9ce1d826322508cba3324fc1ebc547069d46011def5f25fba2fbb4ad0583cf10"
+    },
+    {
+      "path": "docs/research/eswc2027-resource-evaluation.md",
+      "bytes": 107076,
+      "sha256": "8d6991b8a19b9d78d9cd08c709929511676ec035490ab7d1adbcaa2ad5a7ed1b"
+    },
+    {
+      "path": "docs/research/corpus/K4-dwd-2024.md",
+      "bytes": 8789,
+      "sha256": "1d2581d34d4acb14867485d398ea9d3c07b447eccceb735bb2f839286e23c879"
+    },
+    {
+      "path": "packages/core/src/dcatProfile.ts",
+      "bytes": 15796,
+      "sha256": "26a689a33bff17d5f2985d5011cf380c8aec3821842b5345555cafd0a2625325"
+    },
+    {
+      "path": "packages/core/src/instanceRdf.ts",
+      "bytes": 26616,
+      "sha256": "8798a50dab55e410ac18bd41f2fb6a6771d724f762a00128f63db00b948db76c"
+    },
+    {
+      "path": "packages/core/src/semanticReplay.ts",
+      "bytes": 15431,
+      "sha256": "74fa01d2b258052e05d7ed5f06b8acbb6dce1d879671bd00f23966fa8ef5a2e3"
+    },
+    {
+      "path": "services/api/src/semanticReplay.ts",
+      "bytes": 20195,
+      "sha256": "4fa80a0fc320df14cd7db20fb05832303c0252d0bdec29e8957128dd854dcd03"
+    },
+    {
+      "path": "services/api/src/manageSemanticReplay.ts",
+      "bytes": 3937,
+      "sha256": "2f8395849dfa3d5fb7bc22da9cd0facf8674c1e457c425e3d0c86c223b10d7f7"
+    },
+    {
+      "path": "services/api/dist/manageDataSnapshots.js",
+      "bytes": 5148,
+      "sha256": "7a5b2baf9afd54631a46cb0c161d516942c3f85b1e7ae7306d51c40aeb1cf34b"
+    },
+    {
+      "path": "services/api/dist/manageSemanticReplay.js",
+      "bytes": 4103,
+      "sha256": "7131e916ea66d6487d987a9841b714cc4f4904777df7e8ecd6f04ce96cb1eb54"
+    },
+    {
+      "path": "packages/core/dist/validateDcatProfile.js",
+      "bytes": 825,
+      "sha256": "3ce459b25c88f66905b967a5daa03c2fee976ea35f2c3fff018c1252318d70d9"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 245631,
+      "sha256": "04c71b7cbf7951261b07d8c33964a5b8e634ebe54208b6983cd7c1f7e4518f41"
+    },
+    {
+      "path": "infra/shacl/dcat-ap-de-3.0.lock.json",
+      "bytes": 13596,
+      "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+    },
+    {
+      "path": "scripts/buildIdentity.mjs",
+      "bytes": 10739,
+      "sha256": "4d2a9a2992a7e73c1acf5687335a61352b2fffb50a5b5b03754323968df54eec"
+    },
+    {
+      "path": "scripts/eswcResourceEvaluationServer.mjs",
+      "bytes": 1481,
+      "sha256": "f795083264e3a204055fdd35a1420d1c8a711f1b3d1a4359fd54d691372381e9"
+    }
+  ],
+  "nativeAssessments": {
+    "archive": {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/assessments.tar.gz",
+      "bytes": 965531,
+      "sha256": "9408b5bd3afffddcff18e0832318ad554c6600a5c102ee000287f855c176b7a8"
+    },
+    "root": "data/eswc2027-supplementary-evaluation/attempt-01/shacl",
+    "entries": [
+      {
+        "path": "H0/assessment/profile/dcat-ap-SHACL.ttl",
+        "bytes": 178717,
+        "sha256": "92f76609d78d257123e75bc6b7155df5cc0a63f14c29fbc12b0ac95c56af2059"
+      },
+      {
+        "path": "H0/assessment/profile/dcat-ap-SHACL-DE.ttl",
+        "bytes": 88743,
+        "sha256": "f37caba134234963a0555b05ae84c26163b5493a366b154a2b5688320d67f7a0"
+      },
+      {
+        "path": "H0/assessment/profile/dcat-ap-de-deprecated.ttl",
+        "bytes": 4677,
+        "sha256": "236c038de933af7b3fe7fff0e58d483b44f42ec2b74ede5d56775ac5f324d61c"
+      },
+      {
+        "path": "H0/assessment/profile/dcat-ap-spec-german-additions.ttl",
+        "bytes": 10406,
+        "sha256": "86a51b5eef5df4e6ea80e2cf33e4375ee61af2bb955fb80808975d90088765f6"
+      },
+      {
+        "path": "H0/assessment/profile/dcat-ap-de-controlledvocabularies.ttl",
+        "bytes": 16033,
+        "sha256": "5a83bf7d17f60598f8959062c74c536b7659972eee370e425817bd063efe49e8"
+      },
+      {
+        "path": "H0/assessment/profile/dcat-ap-de-imports.ttl",
+        "bytes": 3581,
+        "sha256": "83a171feda8438e9661445ae167a70a7318422a99ba2294c0829a00abcb9e77c"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-0.rdf",
+        "bytes": 44209,
+        "sha256": "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-1.rdf",
+        "bytes": 37034,
+        "sha256": "0802aca2eaf7f8b66225044439d83d6e7438789e7d8cb8cea0b4bb5afe612a5b"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-10.rdf",
+        "bytes": 8126,
+        "sha256": "dee319e1446f03f71af30332d7a4241f813e16cc14927b80335aa753b4751481"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-11.rdf",
+        "bytes": 63147,
+        "sha256": "61f6b44afcdd57078da68057a2b17f51ac61c56f23d1d6b4fec663e71e95e946"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-12.rdf",
+        "bytes": 39027,
+        "sha256": "ef89adcb49a363e773a65175d09a79c44550bd7af9e7ec077ed2c75c03793cba"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-13.rdf",
+        "bytes": 6601,
+        "sha256": "c793069b0b0f64b9185e558f00da063c49d7dfa87a70098379e81ba4645d196f"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-14.rdf",
+        "bytes": 195564,
+        "sha256": "c42c200b06004631fc1fb0754b8d45003952b2779d795b0df27200fd1eb9cb6c"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-15.rdf",
+        "bytes": 48072,
+        "sha256": "18f5c694fd53f56d081f69b865e66c4bf57ad61ad2779e079190103036f0babc"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-2.rdf",
+        "bytes": 84164,
+        "sha256": "903975a53b3613f9aa34ff9e4f6975d8a0b43d47941f717032548276cb1cd317"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-3.rdf",
+        "bytes": 4314557,
+        "sha256": "b6f6b4ee75e65d396dd4099adeb0ab3dc7392370f30e2c36ccbbc8a1321d3c36"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-4.rdf",
+        "bytes": 4895,
+        "sha256": "c9c58a17c1ba0508ca3e66eea07eb956b8ad62715f327bba969d2cf9767521ec"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-5.rdf",
+        "bytes": 24850,
+        "sha256": "3d91bfe6fb2d0c87b1a1df1ea8ac413970db7016e7ece8470e2fdb658093cbc3"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-6.rdf",
+        "bytes": 17244,
+        "sha256": "a6b853fc1cf7e2c2f82672642998eeb74d27ce55310541b316b5d07b0d9c51f3"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-7.rdf",
+        "bytes": 10027,
+        "sha256": "594ba73b64ccf9a200139e0daee1fcb35b33a438fa72cb2a3dec01169b47f89d"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-8.rdf",
+        "bytes": 5291,
+        "sha256": "c329961fcb8e3adf6245a886c1f686db6b2fb514ec9161afca055b1ed63af5a9"
+      },
+      {
+        "path": "H0/assessment/profile/vocab-9.rdf",
+        "bytes": 125449,
+        "sha256": "1bd323f1e30087d0ab48dde6d1c19d0031c1285aba990846cb17197c9c33524a"
+      },
+      {
+        "path": "H0/assessment/profile/govdata-LICENSE.txt",
+        "bytes": 34523,
+        "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+      },
+      {
+        "path": "H0/assessment/profile/govdata-README.md",
+        "bytes": 7904,
+        "sha256": "2165d144e8012cd0c2ec21a356aa4498d498d19b4cb55ce746440fd09c90d1fe"
+      },
+      {
+        "path": "H0/assessment/profile/govdata-config.properties",
+        "bytes": 10861,
+        "sha256": "efae26e74e31fd7683a58eabd56c8dcacf5457ad0f25ef543e70bb0a1fc01bd9"
+      },
+      {
+        "path": "H0/assessment/profile/dcat-ap-README.md",
+        "bytes": 7579,
+        "sha256": "db30a844cc82c41cde0dcf067ec5b12d38d814d525cbb87eb150d1ad0d6e2764"
+      },
+      {
+        "path": "H0/assessment/input.ttl",
+        "bytes": 4271,
+        "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c"
+      },
+      {
+        "path": "H0/assessment/report.ttl",
+        "bytes": 672,
+        "sha256": "1c6913dfc2286bb15831cde6629bd699be54ba7421eeaeb58644680b1cf2df45"
+      },
+      {
+        "path": "H0/assessment/assessment.json",
+        "bytes": 1875,
+        "sha256": "c5283b97e9977b1c3558409e611672744751b109826a1026e16040be9eb4ae35"
+      },
+      {
+        "path": "H0/assessment/profile.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      {
+        "path": "H0/assessment/shapes.ttl",
+        "bytes": 560300,
+        "sha256": "22db2452000d2bbcb852d3504886bcd5d43d4d313c7197414ba2dcc4b58ee486"
+      },
+      {
+        "path": "H1/assessment/profile/dcat-ap-SHACL.ttl",
+        "bytes": 178717,
+        "sha256": "92f76609d78d257123e75bc6b7155df5cc0a63f14c29fbc12b0ac95c56af2059"
+      },
+      {
+        "path": "H1/assessment/profile/dcat-ap-SHACL-DE.ttl",
+        "bytes": 88743,
+        "sha256": "f37caba134234963a0555b05ae84c26163b5493a366b154a2b5688320d67f7a0"
+      },
+      {
+        "path": "H1/assessment/profile/dcat-ap-de-deprecated.ttl",
+        "bytes": 4677,
+        "sha256": "236c038de933af7b3fe7fff0e58d483b44f42ec2b74ede5d56775ac5f324d61c"
+      },
+      {
+        "path": "H1/assessment/profile/dcat-ap-spec-german-additions.ttl",
+        "bytes": 10406,
+        "sha256": "86a51b5eef5df4e6ea80e2cf33e4375ee61af2bb955fb80808975d90088765f6"
+      },
+      {
+        "path": "H1/assessment/profile/dcat-ap-de-controlledvocabularies.ttl",
+        "bytes": 16033,
+        "sha256": "5a83bf7d17f60598f8959062c74c536b7659972eee370e425817bd063efe49e8"
+      },
+      {
+        "path": "H1/assessment/profile/dcat-ap-de-imports.ttl",
+        "bytes": 3581,
+        "sha256": "83a171feda8438e9661445ae167a70a7318422a99ba2294c0829a00abcb9e77c"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-0.rdf",
+        "bytes": 44209,
+        "sha256": "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-1.rdf",
+        "bytes": 37034,
+        "sha256": "0802aca2eaf7f8b66225044439d83d6e7438789e7d8cb8cea0b4bb5afe612a5b"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-10.rdf",
+        "bytes": 8126,
+        "sha256": "dee319e1446f03f71af30332d7a4241f813e16cc14927b80335aa753b4751481"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-11.rdf",
+        "bytes": 63147,
+        "sha256": "61f6b44afcdd57078da68057a2b17f51ac61c56f23d1d6b4fec663e71e95e946"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-12.rdf",
+        "bytes": 39027,
+        "sha256": "ef89adcb49a363e773a65175d09a79c44550bd7af9e7ec077ed2c75c03793cba"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-13.rdf",
+        "bytes": 6601,
+        "sha256": "c793069b0b0f64b9185e558f00da063c49d7dfa87a70098379e81ba4645d196f"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-14.rdf",
+        "bytes": 195564,
+        "sha256": "c42c200b06004631fc1fb0754b8d45003952b2779d795b0df27200fd1eb9cb6c"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-15.rdf",
+        "bytes": 48072,
+        "sha256": "18f5c694fd53f56d081f69b865e66c4bf57ad61ad2779e079190103036f0babc"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-2.rdf",
+        "bytes": 84164,
+        "sha256": "903975a53b3613f9aa34ff9e4f6975d8a0b43d47941f717032548276cb1cd317"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-3.rdf",
+        "bytes": 4314557,
+        "sha256": "b6f6b4ee75e65d396dd4099adeb0ab3dc7392370f30e2c36ccbbc8a1321d3c36"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-4.rdf",
+        "bytes": 4895,
+        "sha256": "c9c58a17c1ba0508ca3e66eea07eb956b8ad62715f327bba969d2cf9767521ec"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-5.rdf",
+        "bytes": 24850,
+        "sha256": "3d91bfe6fb2d0c87b1a1df1ea8ac413970db7016e7ece8470e2fdb658093cbc3"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-6.rdf",
+        "bytes": 17244,
+        "sha256": "a6b853fc1cf7e2c2f82672642998eeb74d27ce55310541b316b5d07b0d9c51f3"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-7.rdf",
+        "bytes": 10027,
+        "sha256": "594ba73b64ccf9a200139e0daee1fcb35b33a438fa72cb2a3dec01169b47f89d"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-8.rdf",
+        "bytes": 5291,
+        "sha256": "c329961fcb8e3adf6245a886c1f686db6b2fb514ec9161afca055b1ed63af5a9"
+      },
+      {
+        "path": "H1/assessment/profile/vocab-9.rdf",
+        "bytes": 125449,
+        "sha256": "1bd323f1e30087d0ab48dde6d1c19d0031c1285aba990846cb17197c9c33524a"
+      },
+      {
+        "path": "H1/assessment/profile/govdata-LICENSE.txt",
+        "bytes": 34523,
+        "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+      },
+      {
+        "path": "H1/assessment/profile/govdata-README.md",
+        "bytes": 7904,
+        "sha256": "2165d144e8012cd0c2ec21a356aa4498d498d19b4cb55ce746440fd09c90d1fe"
+      },
+      {
+        "path": "H1/assessment/profile/govdata-config.properties",
+        "bytes": 10861,
+        "sha256": "efae26e74e31fd7683a58eabd56c8dcacf5457ad0f25ef543e70bb0a1fc01bd9"
+      },
+      {
+        "path": "H1/assessment/profile/dcat-ap-README.md",
+        "bytes": 7579,
+        "sha256": "db30a844cc82c41cde0dcf067ec5b12d38d814d525cbb87eb150d1ad0d6e2764"
+      },
+      {
+        "path": "H1/assessment/input.ttl",
+        "bytes": 4139,
+        "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9"
+      },
+      {
+        "path": "H1/assessment/report.ttl",
+        "bytes": 1223,
+        "sha256": "b4e4ddb80c234e70ba306e33a32267c008a2e57eed09216b72746e46cc278ee7"
+      },
+      {
+        "path": "H1/assessment/assessment.json",
+        "bytes": 2796,
+        "sha256": "5441fe1f911524832a20f2754e4d4492b2fb294f415cf3720c5e04f291e07271"
+      },
+      {
+        "path": "H1/assessment/profile.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      {
+        "path": "H1/assessment/shapes.ttl",
+        "bytes": 560300,
+        "sha256": "22db2452000d2bbcb852d3504886bcd5d43d4d313c7197414ba2dcc4b58ee486"
+      },
+      {
+        "path": "H2/assessment/profile/dcat-ap-SHACL.ttl",
+        "bytes": 178717,
+        "sha256": "92f76609d78d257123e75bc6b7155df5cc0a63f14c29fbc12b0ac95c56af2059"
+      },
+      {
+        "path": "H2/assessment/profile/dcat-ap-SHACL-DE.ttl",
+        "bytes": 88743,
+        "sha256": "f37caba134234963a0555b05ae84c26163b5493a366b154a2b5688320d67f7a0"
+      },
+      {
+        "path": "H2/assessment/profile/dcat-ap-de-deprecated.ttl",
+        "bytes": 4677,
+        "sha256": "236c038de933af7b3fe7fff0e58d483b44f42ec2b74ede5d56775ac5f324d61c"
+      },
+      {
+        "path": "H2/assessment/profile/dcat-ap-spec-german-additions.ttl",
+        "bytes": 10406,
+        "sha256": "86a51b5eef5df4e6ea80e2cf33e4375ee61af2bb955fb80808975d90088765f6"
+      },
+      {
+        "path": "H2/assessment/profile/dcat-ap-de-controlledvocabularies.ttl",
+        "bytes": 16033,
+        "sha256": "5a83bf7d17f60598f8959062c74c536b7659972eee370e425817bd063efe49e8"
+      },
+      {
+        "path": "H2/assessment/profile/dcat-ap-de-imports.ttl",
+        "bytes": 3581,
+        "sha256": "83a171feda8438e9661445ae167a70a7318422a99ba2294c0829a00abcb9e77c"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-0.rdf",
+        "bytes": 44209,
+        "sha256": "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-1.rdf",
+        "bytes": 37034,
+        "sha256": "0802aca2eaf7f8b66225044439d83d6e7438789e7d8cb8cea0b4bb5afe612a5b"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-10.rdf",
+        "bytes": 8126,
+        "sha256": "dee319e1446f03f71af30332d7a4241f813e16cc14927b80335aa753b4751481"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-11.rdf",
+        "bytes": 63147,
+        "sha256": "61f6b44afcdd57078da68057a2b17f51ac61c56f23d1d6b4fec663e71e95e946"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-12.rdf",
+        "bytes": 39027,
+        "sha256": "ef89adcb49a363e773a65175d09a79c44550bd7af9e7ec077ed2c75c03793cba"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-13.rdf",
+        "bytes": 6601,
+        "sha256": "c793069b0b0f64b9185e558f00da063c49d7dfa87a70098379e81ba4645d196f"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-14.rdf",
+        "bytes": 195564,
+        "sha256": "c42c200b06004631fc1fb0754b8d45003952b2779d795b0df27200fd1eb9cb6c"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-15.rdf",
+        "bytes": 48072,
+        "sha256": "18f5c694fd53f56d081f69b865e66c4bf57ad61ad2779e079190103036f0babc"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-2.rdf",
+        "bytes": 84164,
+        "sha256": "903975a53b3613f9aa34ff9e4f6975d8a0b43d47941f717032548276cb1cd317"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-3.rdf",
+        "bytes": 4314557,
+        "sha256": "b6f6b4ee75e65d396dd4099adeb0ab3dc7392370f30e2c36ccbbc8a1321d3c36"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-4.rdf",
+        "bytes": 4895,
+        "sha256": "c9c58a17c1ba0508ca3e66eea07eb956b8ad62715f327bba969d2cf9767521ec"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-5.rdf",
+        "bytes": 24850,
+        "sha256": "3d91bfe6fb2d0c87b1a1df1ea8ac413970db7016e7ece8470e2fdb658093cbc3"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-6.rdf",
+        "bytes": 17244,
+        "sha256": "a6b853fc1cf7e2c2f82672642998eeb74d27ce55310541b316b5d07b0d9c51f3"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-7.rdf",
+        "bytes": 10027,
+        "sha256": "594ba73b64ccf9a200139e0daee1fcb35b33a438fa72cb2a3dec01169b47f89d"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-8.rdf",
+        "bytes": 5291,
+        "sha256": "c329961fcb8e3adf6245a886c1f686db6b2fb514ec9161afca055b1ed63af5a9"
+      },
+      {
+        "path": "H2/assessment/profile/vocab-9.rdf",
+        "bytes": 125449,
+        "sha256": "1bd323f1e30087d0ab48dde6d1c19d0031c1285aba990846cb17197c9c33524a"
+      },
+      {
+        "path": "H2/assessment/profile/govdata-LICENSE.txt",
+        "bytes": 34523,
+        "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+      },
+      {
+        "path": "H2/assessment/profile/govdata-README.md",
+        "bytes": 7904,
+        "sha256": "2165d144e8012cd0c2ec21a356aa4498d498d19b4cb55ce746440fd09c90d1fe"
+      },
+      {
+        "path": "H2/assessment/profile/govdata-config.properties",
+        "bytes": 10861,
+        "sha256": "efae26e74e31fd7683a58eabd56c8dcacf5457ad0f25ef543e70bb0a1fc01bd9"
+      },
+      {
+        "path": "H2/assessment/profile/dcat-ap-README.md",
+        "bytes": 7579,
+        "sha256": "db30a844cc82c41cde0dcf067ec5b12d38d814d525cbb87eb150d1ad0d6e2764"
+      },
+      {
+        "path": "H2/assessment/input.ttl",
+        "bytes": 4416,
+        "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339"
+      },
+      {
+        "path": "H2/assessment/report.ttl",
+        "bytes": 1322,
+        "sha256": "8d2da18d0fc9e9cc6b53dc72d60eb40aff0c388e1c526d8d5e331c0d34877a96"
+      },
+      {
+        "path": "H2/assessment/assessment.json",
+        "bytes": 2663,
+        "sha256": "6e0ef869235959b411b83b8898092bee633d7f8c21c0ea3f898e8f8631eb5e31"
+      },
+      {
+        "path": "H2/assessment/profile.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      {
+        "path": "H2/assessment/shapes.ttl",
+        "bytes": 560300,
+        "sha256": "22db2452000d2bbcb852d3504886bcd5d43d4d313c7197414ba2dcc4b58ee486"
+      },
+      {
+        "path": "H3/assessment/profile/dcat-ap-SHACL.ttl",
+        "bytes": 178717,
+        "sha256": "92f76609d78d257123e75bc6b7155df5cc0a63f14c29fbc12b0ac95c56af2059"
+      },
+      {
+        "path": "H3/assessment/profile/dcat-ap-SHACL-DE.ttl",
+        "bytes": 88743,
+        "sha256": "f37caba134234963a0555b05ae84c26163b5493a366b154a2b5688320d67f7a0"
+      },
+      {
+        "path": "H3/assessment/profile/dcat-ap-de-deprecated.ttl",
+        "bytes": 4677,
+        "sha256": "236c038de933af7b3fe7fff0e58d483b44f42ec2b74ede5d56775ac5f324d61c"
+      },
+      {
+        "path": "H3/assessment/profile/dcat-ap-spec-german-additions.ttl",
+        "bytes": 10406,
+        "sha256": "86a51b5eef5df4e6ea80e2cf33e4375ee61af2bb955fb80808975d90088765f6"
+      },
+      {
+        "path": "H3/assessment/profile/dcat-ap-de-controlledvocabularies.ttl",
+        "bytes": 16033,
+        "sha256": "5a83bf7d17f60598f8959062c74c536b7659972eee370e425817bd063efe49e8"
+      },
+      {
+        "path": "H3/assessment/profile/dcat-ap-de-imports.ttl",
+        "bytes": 3581,
+        "sha256": "83a171feda8438e9661445ae167a70a7318422a99ba2294c0829a00abcb9e77c"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-0.rdf",
+        "bytes": 44209,
+        "sha256": "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-1.rdf",
+        "bytes": 37034,
+        "sha256": "0802aca2eaf7f8b66225044439d83d6e7438789e7d8cb8cea0b4bb5afe612a5b"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-10.rdf",
+        "bytes": 8126,
+        "sha256": "dee319e1446f03f71af30332d7a4241f813e16cc14927b80335aa753b4751481"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-11.rdf",
+        "bytes": 63147,
+        "sha256": "61f6b44afcdd57078da68057a2b17f51ac61c56f23d1d6b4fec663e71e95e946"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-12.rdf",
+        "bytes": 39027,
+        "sha256": "ef89adcb49a363e773a65175d09a79c44550bd7af9e7ec077ed2c75c03793cba"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-13.rdf",
+        "bytes": 6601,
+        "sha256": "c793069b0b0f64b9185e558f00da063c49d7dfa87a70098379e81ba4645d196f"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-14.rdf",
+        "bytes": 195564,
+        "sha256": "c42c200b06004631fc1fb0754b8d45003952b2779d795b0df27200fd1eb9cb6c"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-15.rdf",
+        "bytes": 48072,
+        "sha256": "18f5c694fd53f56d081f69b865e66c4bf57ad61ad2779e079190103036f0babc"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-2.rdf",
+        "bytes": 84164,
+        "sha256": "903975a53b3613f9aa34ff9e4f6975d8a0b43d47941f717032548276cb1cd317"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-3.rdf",
+        "bytes": 4314557,
+        "sha256": "b6f6b4ee75e65d396dd4099adeb0ab3dc7392370f30e2c36ccbbc8a1321d3c36"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-4.rdf",
+        "bytes": 4895,
+        "sha256": "c9c58a17c1ba0508ca3e66eea07eb956b8ad62715f327bba969d2cf9767521ec"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-5.rdf",
+        "bytes": 24850,
+        "sha256": "3d91bfe6fb2d0c87b1a1df1ea8ac413970db7016e7ece8470e2fdb658093cbc3"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-6.rdf",
+        "bytes": 17244,
+        "sha256": "a6b853fc1cf7e2c2f82672642998eeb74d27ce55310541b316b5d07b0d9c51f3"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-7.rdf",
+        "bytes": 10027,
+        "sha256": "594ba73b64ccf9a200139e0daee1fcb35b33a438fa72cb2a3dec01169b47f89d"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-8.rdf",
+        "bytes": 5291,
+        "sha256": "c329961fcb8e3adf6245a886c1f686db6b2fb514ec9161afca055b1ed63af5a9"
+      },
+      {
+        "path": "H3/assessment/profile/vocab-9.rdf",
+        "bytes": 125449,
+        "sha256": "1bd323f1e30087d0ab48dde6d1c19d0031c1285aba990846cb17197c9c33524a"
+      },
+      {
+        "path": "H3/assessment/profile/govdata-LICENSE.txt",
+        "bytes": 34523,
+        "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+      },
+      {
+        "path": "H3/assessment/profile/govdata-README.md",
+        "bytes": 7904,
+        "sha256": "2165d144e8012cd0c2ec21a356aa4498d498d19b4cb55ce746440fd09c90d1fe"
+      },
+      {
+        "path": "H3/assessment/profile/govdata-config.properties",
+        "bytes": 10861,
+        "sha256": "efae26e74e31fd7683a58eabd56c8dcacf5457ad0f25ef543e70bb0a1fc01bd9"
+      },
+      {
+        "path": "H3/assessment/profile/dcat-ap-README.md",
+        "bytes": 7579,
+        "sha256": "db30a844cc82c41cde0dcf067ec5b12d38d814d525cbb87eb150d1ad0d6e2764"
+      },
+      {
+        "path": "H3/assessment/input.ttl",
+        "bytes": 4093,
+        "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7"
+      },
+      {
+        "path": "H3/assessment/report.ttl",
+        "bytes": 2434,
+        "sha256": "9f2a31ed7327e0589356981f9c04db7202cf4fb5e89f1564e25a3ce254d765d9"
+      },
+      {
+        "path": "H3/assessment/assessment.json",
+        "bytes": 4511,
+        "sha256": "7e0e0767f3a7c8d83e276a5e953318b371ccfa6927675fe85f3d1a7cb2785365"
+      },
+      {
+        "path": "H3/assessment/profile.lock.json",
+        "bytes": 13596,
+        "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+      },
+      {
+        "path": "H3/assessment/shapes.ttl",
+        "bytes": 560300,
+        "sha256": "22db2452000d2bbcb852d3504886bcd5d43d4d313c7197414ba2dcc4b58ee486"
+      }
+    ]
+  },
+  "copies": [
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H0.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H0.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H1.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H1.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H2.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H2.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H3.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H3.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/M1.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/cases/M1.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/freeze.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/freeze.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/freeze.sha256",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/freeze.sha256"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/completion.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/completion.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/protocol.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/protocol.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/software.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/software.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/profile.lock.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/profile.lock.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.csv",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.csv"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.selection.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.selection.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.intake.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/inputs/K4/source.intake.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-sourceCsv.csv",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/original/dataset.csv"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-sourceCsv.csv",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/original/dataset.csv"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-reviewedCsv.csv",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/improved/dataset_improved.csv"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-reviewedCsv.csv",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/improved/dataset_improved.csv"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-reviewedSuggestions.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/source-reviewed-suggestions.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-reviewedSuggestions.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/replay-reviewed-suggestions.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-protocol.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/reproducibility/reviewed-replay.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-protocol.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output/reproducibility/reviewed-replay.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/suggestions.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/suggestions.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/review-decision-ledger.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decision-ledger.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/rule-catalog.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/rule-catalog.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/review-decisions.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-decisions.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/changeset.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/changeset.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/prov-o.ttl",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/prov-o.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/review-submission.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/initial-package/provenance/review-submission.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replay-result.json",
+      "from": "data/eswc2027-resource-evaluation/2026-12-15-run-03/datasets/K4/csv-replay/replay-result.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/input.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/assessment/input.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/report.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/assessment/report.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/assessment.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/assessment/assessment.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/replayed.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/replayed.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/comparison.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H0/comparison.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/input.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/assessment/input.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/report.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/assessment/report.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/assessment.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/assessment/assessment.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/replayed.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/replayed.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/comparison.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/comparison.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/input.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/assessment/input.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/report.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/assessment/report.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/assessment.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/assessment/assessment.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/replayed.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/replayed.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/comparison.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H2/comparison.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/input.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/assessment/input.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/report.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/assessment/report.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/assessment.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/assessment/assessment.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/replayed.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/replayed.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/comparison.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H3/comparison.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/mappings.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/mappings.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/model.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/model.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/expected-proposals.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/expected-proposals.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/decisions.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/decisions.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/strict-preview.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/strict-preview.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/preview.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/preview.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/plan.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/plan.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/source-graph-comparison.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/source-graph-comparison.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/snapshot/manifest.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/snapshot/manifest.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/attempt.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/attempt.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/current-software.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/current-software.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/reference-evidence.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/reference-evidence.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/reference-software.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/reference-software.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/reference.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/reference.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/replayed-preview.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/replayed-preview.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/replayed.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/replayed.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/result.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/replay/result.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/export/instances.ttl",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/instance-rdf/8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f/instances.ttl"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/export/evidence.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/instance-rdf/8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f/evidence.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/export/software.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/instance-rdf/8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f/software.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/row-subject-model.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/row-subject-model.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/csvw-metadata.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/csvw-metadata.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/imported-property-reviews.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/imported-property-reviews.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/imported-property-application.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/imported-property-application.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/nested-resource-reviews.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/nested-resource-reviews.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/ontology-imports/ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/metadata/ontology-imports/ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/review-decision-ledger.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/provenance/review-decision-ledger.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/review-decisions.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/provenance/review-decisions.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/changeset.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/provenance/changeset.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/suggestions.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/provenance/suggestions.json"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/reviewed.csv",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/semantic/api-data/c06e50dc-f29b-4938-9b38-c5585eeda5a7/sodpub-output/improved/dataset_improved.csv"
+    },
+    {
+      "file": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/inspection.json",
+      "from": "data/eswc2027-supplementary-evaluation/attempt-01/commands/M1-inspect-result/stdout.log"
+    }
+  ],
+  "bundle": [
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H0.json",
+      "bytes": 6638,
+      "sha256": "48048a8994b29b0720182aaad6036de8d0e1e54d4bced0a0e66b161ae890e54e"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H1.json",
+      "bytes": 10566,
+      "sha256": "1ee058441c8d500fd08d77b4f402165d2e7d21cc9f651361f728b6dcdbc22c82"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H2.json",
+      "bytes": 10376,
+      "sha256": "8a43737caeb36c1e0a0c69785d7be97017c2e9ba39ec0398175f32b7de33dfb3"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/H3.json",
+      "bytes": 18257,
+      "sha256": "2198ea4ff6bb962d2759d0eefdd9b7efcd3bf31d872faba0843387f56e6a9d6f"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/cases/M1.json",
+      "bytes": 43116,
+      "sha256": "56a5876d354349bd2458a985d484e6990f78054269a00f5f13afdceb8a3f2a1d"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/freeze.json",
+      "bytes": 10534,
+      "sha256": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/freeze.sha256",
+      "bytes": 78,
+      "sha256": "6411f0c4c11df2c012d8f9c7612920f630ee3a731bcc1458b277ffa18ea9ac83"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/completion.json",
+      "bytes": 1650,
+      "sha256": "d73a27b9c6b25bdc319db0a5729ebfd9c6706bb2846de6e765836545e9cd6212"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/protocol.json",
+      "bytes": 9063,
+      "sha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/software.json",
+      "bytes": 2889,
+      "sha256": "f7f1d2779abc7b1c6a149b02182b6d751554f73b8fdd96154975b0e9b9fae29a"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/profile.lock.json",
+      "bytes": 13596,
+      "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.csv",
+      "bytes": 1171,
+      "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.selection.json",
+      "bytes": 6311,
+      "sha256": "d1e58712e2148fc8159292a95eaac8bd374bf1ce699ee322b7da6aa9ceae23ef"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/source.intake.json",
+      "bytes": 6535,
+      "sha256": "bb94753704e051a49bb9742da262ff51c95f5f6dbed859d54ffc857f46e93214"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/K4/attribution.md",
+      "bytes": 951,
+      "sha256": "8552bdee05c1df7bbe9bfff77ce4a76a80ecab2529b0d7e7e697b90560f31475"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-sourceCsv.csv",
+      "bytes": 1171,
+      "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-sourceCsv.csv",
+      "bytes": 1171,
+      "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-reviewedCsv.csv",
+      "bytes": 1048,
+      "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-reviewedCsv.csv",
+      "bytes": 1048,
+      "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-reviewedSuggestions.json",
+      "bytes": 29507,
+      "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-reviewedSuggestions.json",
+      "bytes": 29507,
+      "sha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/original-protocol.json",
+      "bytes": 18096,
+      "sha256": "fe76f85169b14fd6fe430af6010fd226a3caa569f47d4224ae6ddda3baff4b0d"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replayed-protocol.json",
+      "bytes": 18096,
+      "sha256": "dd96dd806c08f83e64455ab1926c34b59be56148761194c025215702d1a151cc"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/suggestions.json",
+      "bytes": 31559,
+      "sha256": "821aefdff024be651975b893adb432b9f8039d48d09d923bf5d53ddc6f8e6a8d"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/review-decision-ledger.json",
+      "bytes": 46565,
+      "sha256": "c8836806b3112311e91b0939877a645d7d3fc452e2116b7e98ce7ab4ae949fe1"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/rule-catalog.json",
+      "bytes": 2066,
+      "sha256": "a5b6b614338e4c06d393e74fd06dfcb3267b2ed1e0dc09674119853f986fd124"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/review-decisions.json",
+      "bytes": 19870,
+      "sha256": "1e917a9157709ade2a5a901eaaaa5e974d960e2fc2b8827af696dcdf8c9a7616"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/changeset.json",
+      "bytes": 12339,
+      "sha256": "d5a4c3af3165b1e0033da8e82633d94519a7040a54a75bae66ab6938cb3dd7f5"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/prov-o.ttl",
+      "bytes": 82334,
+      "sha256": "cfb0f4a5169d33f9cb9c9be1f1a29c6afee664aa30f6457d84306196344e7801"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/review-submission.json",
+      "bytes": 17451,
+      "sha256": "aa13b8e9f68f182a7c4102e38d8ba2af1723abdf58fe4d4e20522c0cc61ae821"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/replay-result.json",
+      "bytes": 1905,
+      "sha256": "9354d1ba0ed44ca71043039951f319c4f217c2359e862d070e84c4c89d00b4ce"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/W1/change-excerpt.ttl",
+      "bytes": 3361,
+      "sha256": "2791db1f07806888b2572ca6f2aa96ea0ce95bb31fba2080ff8c654438dbef5b"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/worked-example.json",
+      "bytes": 33691,
+      "sha256": "cd68ddc3b1f93cadae7c0b46442f2c9bb526b16dcce06506707136f4e32f6121"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/input.ttl",
+      "bytes": 4271,
+      "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/report.ttl",
+      "bytes": 672,
+      "sha256": "1c6913dfc2286bb15831cde6629bd699be54ba7421eeaeb58644680b1cf2df45"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/assessment.json",
+      "bytes": 1875,
+      "sha256": "c5283b97e9977b1c3558409e611672744751b109826a1026e16040be9eb4ae35"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/replayed.json",
+      "bytes": 1710,
+      "sha256": "cbf88785d65b056ae79805913f84faed3f571c53d091b01b7d69aafce6ba5202"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H0/comparison.json",
+      "bytes": 614,
+      "sha256": "d1c1594d13f87fa712f98324be7f575f833605bf8a92fcf7674a27428f0c2fb6"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/input.ttl",
+      "bytes": 4139,
+      "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/report.ttl",
+      "bytes": 1223,
+      "sha256": "b4e4ddb80c234e70ba306e33a32267c008a2e57eed09216b72746e46cc278ee7"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/assessment.json",
+      "bytes": 2796,
+      "sha256": "5441fe1f911524832a20f2754e4d4492b2fb294f415cf3720c5e04f291e07271"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/replayed.json",
+      "bytes": 2631,
+      "sha256": "ac585334cd9c4c35173c425898296e1535282e31b665ec9ab63c8760b16ab69f"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H1/comparison.json",
+      "bytes": 2492,
+      "sha256": "cc9fd9733754186da3d5929c6fad875af999a2296786b30b94819d9252f31b75"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/input.ttl",
+      "bytes": 4416,
+      "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/report.ttl",
+      "bytes": 1322,
+      "sha256": "8d2da18d0fc9e9cc6b53dc72d60eb40aff0c388e1c526d8d5e331c0d34877a96"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/assessment.json",
+      "bytes": 2663,
+      "sha256": "6e0ef869235959b411b83b8898092bee633d7f8c21c0ea3f898e8f8631eb5e31"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/replayed.json",
+      "bytes": 2498,
+      "sha256": "4c67fb07a6175bec7ac8e65a4403712e694d75d21d5d4545301b809707c0934e"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H2/comparison.json",
+      "bytes": 2560,
+      "sha256": "cac0d088c028a2149bca009b41294a559c68998f91193197e2afe84b7c641322"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/input.ttl",
+      "bytes": 4093,
+      "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/report.ttl",
+      "bytes": 2434,
+      "sha256": "9f2a31ed7327e0589356981f9c04db7202cf4fb5e89f1564e25a3ce254d765d9"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/assessment.json",
+      "bytes": 4511,
+      "sha256": "7e0e0767f3a7c8d83e276a5e953318b371ccfa6927675fe85f3d1a7cb2785365"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/replayed.json",
+      "bytes": 4346,
+      "sha256": "33e04a57a0df1140360c82d24a156865f805a4cd339521751b687a99ad13480c"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/H3/comparison.json",
+      "bytes": 6328,
+      "sha256": "7afa0bf6ea0abf62588656c54d3cdd145884e7f13792a71fad811314460c7e9f"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/assessments.tar.gz",
+      "bytes": 965531,
+      "sha256": "9408b5bd3afffddcff18e0832318ad554c6600a5c102ee000287f855c176b7a8"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/excerpt.ttl",
+      "bytes": 416,
+      "sha256": "c165a4a677be0e2b9794076f9886e0399dba30a432b53e1ec49b605ed4d09b5e"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/mappings.json",
+      "bytes": 2280,
+      "sha256": "e29ce2e8b2222d4ac39ac6fb30e758b7c6697698ebd58bfe36c4879546d8db38"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/model.ttl",
+      "bytes": 1323,
+      "sha256": "9b213991095ab0619713f6ef29f75f2037d69c70c722b62b7575a83f5ede1897"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/expected-proposals.json",
+      "bytes": 8149,
+      "sha256": "2d89136fbd4734099fe372d2daac269791876f8eb3f26750649f533a8d24e98a"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/decisions.json",
+      "bytes": 15423,
+      "sha256": "b1b643d657f7571f395a2ca187560980febd3f8b02c6933da35cb7d2328a773e"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/strict-preview.json",
+      "bytes": 23437,
+      "sha256": "4e7b486cafea5afb888c49a4cd38911f8d5d2c78fc4e62fc5fd9e2795accdeeb"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/preview.json",
+      "bytes": 21128,
+      "sha256": "0018f9dd6fac491760845dca6583c089595392567bd596820f114a47979b38e4"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/plan.json",
+      "bytes": 2366,
+      "sha256": "767d564a02f13bde6a7d1f54a74e558bd403c41c6f45afd7fbd2d9234ec2b99a"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/source-graph-comparison.json",
+      "bytes": 9690,
+      "sha256": "38f38ea5b8f8a5629211727889def96aa0eea1597e2e7f70257f80b01137986c"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/snapshot/manifest.json",
+      "bytes": 475631,
+      "sha256": "a82813e66c5230065e44749280c8dfadbaceafc82a59635c708912c85107c6ab"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/attempt.json",
+      "bytes": 3164,
+      "sha256": "3e7a4761660b8353c57925ed487f465c3f87f9b051da8103ff2a25e6bd893f0a"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/current-software.json",
+      "bytes": 121866,
+      "sha256": "98bbb10b4872ca418d64e0c888d879a7a2738df8008c07382121bd865171f005"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/reference-evidence.json",
+      "bytes": 22743,
+      "sha256": "1a744be76a9da987705ae7a88a0ecdb562a229f6767fb2056915e90ac9ec7236"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/reference-software.json",
+      "bytes": 121866,
+      "sha256": "5cef89657001c586137ab3aac76ce4069b9df3aad4e161568da808762c271ec8"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/reference.ttl",
+      "bytes": 28577,
+      "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/replayed-preview.json",
+      "bytes": 21128,
+      "sha256": "0018f9dd6fac491760845dca6583c089595392567bd596820f114a47979b38e4"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/replayed.ttl",
+      "bytes": 28577,
+      "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/replay/result.json",
+      "bytes": 3341,
+      "sha256": "a8924b6e5e16e92151eee9e6d0129400efa0e0d3dab44434a6997ef8849bfde3"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/export/instances.ttl",
+      "bytes": 28577,
+      "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/export/evidence.json",
+      "bytes": 22743,
+      "sha256": "1a744be76a9da987705ae7a88a0ecdb562a229f6767fb2056915e90ac9ec7236"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/export/software.json",
+      "bytes": 121866,
+      "sha256": "5cef89657001c586137ab3aac76ce4069b9df3aad4e161568da808762c271ec8"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/row-subject-model.json",
+      "bytes": 7652,
+      "sha256": "19380723dea9272c1fa4ab2170338c4981774cfe32b90fee2480b31d83b5ba10"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/csvw-metadata.json",
+      "bytes": 1719,
+      "sha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/imported-property-reviews.json",
+      "bytes": 4884,
+      "sha256": "16e684befdcb55bf59dbe639ab85e02b82300b089fad587729474f54124225d8"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/imported-property-application.json",
+      "bytes": 5545,
+      "sha256": "d2d2eaff21f85a9e098d90bc8c2429cd53383769b1b8165181a77590d33fda6a"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/nested-resource-reviews.json",
+      "bytes": 17257,
+      "sha256": "242e6414541c5b59f3f494ba2da7f58bd9be8c6f1b4d861715442a7e3d259260"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/metadata/ontology-imports/ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f.json",
+      "bytes": 8014,
+      "sha256": "dd15a403151094717eff89186bc7c47cd4a149da7229308a0ebd0ad8106cd7e2"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/review-decision-ledger.json",
+      "bytes": 46820,
+      "sha256": "70f8813a6cb11fbff6abecdbeb853f94bac63c8045dde60c1942a0e087e6fd11"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/review-decisions.json",
+      "bytes": 19170,
+      "sha256": "f1f000d64dafa3f48eb400713428856b8ac8b3414657397a2919bb2b2e29a3be"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/changeset.json",
+      "bytes": 26141,
+      "sha256": "b6250751e4918a2d0927a6cbb86f28dc5dc99510ae7a508f8fe715ab5e0ee1ae"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/provenance/suggestions.json",
+      "bytes": 31559,
+      "sha256": "821aefdff024be651975b893adb432b9f8039d48d09d923bf5d53ddc6f8e6a8d"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/reviewed.csv",
+      "bytes": 880,
+      "sha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/M1/inspection.json",
+      "bytes": 448,
+      "sha256": "32dac7aad0299895c9ea19359c7bdab627f6b52500c55ade34b2dbabb0b9cdb1"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/results.json",
+      "bytes": 190633,
+      "sha256": "67dd16195cc413cd0ab35253968d27fac304556c618cde7058f239eefb467843"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/results.csv",
+      "bytes": 6149,
+      "sha256": "5795e87f0b22fa7273bfec9a58e42c7f98defdb5d4e3e815a0b2b3d04c6c05a0"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/worked-example.md",
+      "bytes": 10878,
+      "sha256": "47a6aa4daefc3e95de3c2e42658ddeb7bcb7a4e0524e9f9a49a53a6803b470e9"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/shacl-replay-extension.md",
+      "bytes": 13322,
+      "sha256": "91ef8cb5800d76d320c690a6b1bb88fa3a34994df89ab1768b3fdfa30756dc21"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/semantic-model-extension.md",
+      "bytes": 12486,
+      "sha256": "4ed77f5441951eaccb453176e0743b4f5d97b3d4f68b9d154fb23757ec589a05"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/manuscript-summary.md",
+      "bytes": 4453,
+      "sha256": "5b27678380f7dac2c7b6425f72012f4b6b70f8f9f109bdc915d42458f8691178"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/manuscript-tables.tex",
+      "bytes": 2199,
+      "sha256": "8102b52eb350fa086ea106aaa2ea575b307200c72b232aa031627ea2124b1090"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/protocol/record.md",
+      "bytes": 7581,
+      "sha256": "8605aa000d093e536e16d43779d89ca6b14366ce12b5f03da79843ac7e1a2d84"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/.gitattributes",
+      "bytes": 92,
+      "sha256": "7e945979f4ee91239d744f4352970e33078b7860934f4f4e54c52d6970916ef7"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/evidence/raw-inventory.json.gz",
+      "bytes": 363128,
+      "sha256": "d9101a1bc75cbe5b6e30bc6521da718ca3d3e1455d023f232ee18b230dfe0685"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/protocol/render.mjs",
+      "bytes": 71959,
+      "sha256": "f73346b70b7dc4ed662aba5cd79b38ba9ce2d76a1bedd2c6157b83f888beb12a"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/protocol/supplement.mjs",
+      "bytes": 37856,
+      "sha256": "a769ce6892f500a7c6380c33edcba04f6a1f5c79f3cdb05556093d1283a5d0a0"
+    },
+    {
+      "path": "docs/research/eswc2027-supplementary-evaluation/protocol/verify.mjs",
+      "bytes": 13039,
+      "sha256": "d67bb8cd5ae085c6ae3e814316abc69cf2b59553147cb7edcb2aa9321c31bc4c"
+    }
+  ],
+  "localOnly": "The source archive, private working data, complete snapshots, API exchanges and command logs stay in local raw storage.",
+  "postprocessing": "Rendered after collection. Archive timestamps are fixed. Byte hashes refer to the unmodified originals. No case status changed."
+}

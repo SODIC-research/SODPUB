@@ -1,0 +1,466 @@
+[
+  {
+    "id": "chg_000001",
+    "rowIndex": null,
+    "column": "STATIONS_ID",
+    "oldValue": "STATIONS_ID",
+    "newValue": "stations_id",
+    "rule": "header.normalized_snake_case",
+    "confidence": 0.98,
+    "accepted": true,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "header.normalized_snake_case"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000004",
+    "rowIndex": null,
+    "column": "  FX",
+    "oldValue": "  FX",
+    "newValue": "fx",
+    "rule": "header.normalized_snake_case",
+    "confidence": 0.98,
+    "accepted": true,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "header.normalized_snake_case"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000007",
+    "rowIndex": 0,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000010",
+    "rowIndex": 1,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000013",
+    "rowIndex": 1,
+    "column": "  FM",
+    "oldValue": "   3.7",
+    "newValue": "3.7",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000016",
+    "rowIndex": 2,
+    "column": "  FX",
+    "oldValue": "   8.7",
+    "newValue": "8.7",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000019",
+    "rowIndex": 3,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000022",
+    "rowIndex": 4,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000025",
+    "rowIndex": 4,
+    "column": "  FM",
+    "oldValue": "   3.0",
+    "newValue": "3.0",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000028",
+    "rowIndex": 5,
+    "column": "  FX",
+    "oldValue": "   5.0",
+    "newValue": "5.0",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000031",
+    "rowIndex": 6,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000034",
+    "rowIndex": 7,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000037",
+    "rowIndex": 7,
+    "column": "  FM",
+    "oldValue": "   4.5",
+    "newValue": "4.5",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000040",
+    "rowIndex": 8,
+    "column": "  FX",
+    "oldValue": "   9.6",
+    "newValue": "9.6",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000043",
+    "rowIndex": 9,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000046",
+    "rowIndex": 10,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000049",
+    "rowIndex": 10,
+    "column": "  FM",
+    "oldValue": "   1.5",
+    "newValue": "1.5",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000052",
+    "rowIndex": 11,
+    "column": "  FX",
+    "oldValue": "  11.8",
+    "newValue": "11.8",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000055",
+    "rowIndex": 12,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000058",
+    "rowIndex": 13,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000061",
+    "rowIndex": 13,
+    "column": "  FM",
+    "oldValue": "   1.8",
+    "newValue": "1.8",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000064",
+    "rowIndex": 14,
+    "column": "  FX",
+    "oldValue": "  10.1",
+    "newValue": "10.1",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000067",
+    "rowIndex": 15,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000070",
+    "rowIndex": 16,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000073",
+    "rowIndex": 16,
+    "column": "  FM",
+    "oldValue": "   4.7",
+    "newValue": "4.7",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000076",
+    "rowIndex": 17,
+    "column": "  FX",
+    "oldValue": "   7.0",
+    "newValue": "7.0",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 4,
+    "columnTitle": "  FX",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000079",
+    "rowIndex": 18,
+    "column": "QN_3",
+    "oldValue": "   10",
+    "newValue": "10",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 3,
+    "columnTitle": "QN_3",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000082",
+    "rowIndex": 19,
+    "column": "STATIONS_ID",
+    "oldValue": "         11",
+    "newValue": "11",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 1,
+    "columnTitle": "STATIONS_ID",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  },
+  {
+    "id": "chg_000085",
+    "rowIndex": 19,
+    "column": "  FM",
+    "oldValue": "   1.5",
+    "newValue": "1.5",
+    "rule": "value.trim_whitespace",
+    "confidence": 0.99,
+    "accepted": true,
+    "columnIndex": 5,
+    "columnTitle": "  FM",
+    "rules": [
+      "value.trim_whitespace"
+    ],
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment."
+  }
+]

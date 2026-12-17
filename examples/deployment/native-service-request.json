@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "sodpub-native-service-request-1",
+  "runtime": {
+    "directory": "/srv/sodpub/native-runtime",
+    "manifestSha256": "ACTUAL_NATIVE_RUNTIME_SHA256"
+  },
+  "assemblyDirectory": "/srv/sodpub/native-candidate",
+  "previous": null,
+  "runOutput": "/srv/sodpub/runs/new-run",
+  "actor": "replace-with-operator",
+  "rationale": "Review and replace these paths and pins before authorizing this explicit native start",
+  "startAuthorization": "explicit-start-after-stopping-all-consumers",
+  "unit": {
+    "id": "sodpub-native-reviewed-run",
+    "user": "sodpub",
+    "group": "sodpub",
+    "description": "SODPUB explicit native API/frontend run"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "sodpub-status-targets-1",
+  "intervalMs": 15000,
+  "timeoutMs": 3000,
+  "targets": [
+    { "id": "api", "label": "SODPUB API", "enabled": true, "type": "http", "url": "http://127.0.0.1:8080/health", "expectedStatus": 200, "jsonEquals": { "service": "sodpub-api", "status": "ok" } },
+    { "id": "frontend", "label": "SODPUB Frontend", "enabled": true, "type": "http", "url": "http://127.0.0.1:5173/", "expectedStatus": 200, "containsText": "<title>SODPUB</title>" },
+    { "id": "minio", "label": "MinIO", "enabled": false, "type": "http", "url": "http://127.0.0.1:9000/minio/health/ready", "expectedStatus": 200 },
+    { "id": "neo4j", "label": "Neo4j Bolt", "enabled": false, "type": "tcp", "host": "127.0.0.1", "port": 7687 },
+    { "id": "zeebe", "label": "Zeebe Gateway", "enabled": false, "type": "tcp", "host": "127.0.0.1", "port": 26500 }
+  ]
+}

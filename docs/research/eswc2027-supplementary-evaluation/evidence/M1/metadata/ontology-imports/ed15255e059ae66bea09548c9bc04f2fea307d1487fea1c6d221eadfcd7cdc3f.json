@@ -1,0 +1,238 @@
+{
+  "importId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+  "inspection": {
+    "schemaVersion": "sodpub-ontology-inspection-1",
+    "sourceSha256": "9b213991095ab0619713f6ef29f75f2037d69c70c722b62b7575a83f5ede1897",
+    "baseIRI": "https://example.org/k4/vocab/",
+    "bytes": 1323,
+    "statements": 27,
+    "classes": [
+      {
+        "iri": "http://www.w3.org/ns/sosa/Observation",
+        "labels": [],
+        "superClasses": []
+      },
+      {
+        "iri": "https://example.org/k4/vocab/DailyWindRecord",
+        "labels": [],
+        "superClasses": []
+      },
+      {
+        "iri": "https://example.org/k4/vocab/Station",
+        "labels": [],
+        "superClasses": []
+      }
+    ],
+    "properties": [
+      {
+        "iri": "http://purl.org/dc/terms/identifier",
+        "labels": [],
+        "types": [
+          "http://www.w3.org/2002/07/owl#DatatypeProperty"
+        ],
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/Station",
+            "language": ""
+          }
+        ],
+        "ranges": [
+          {
+            "kind": "NamedNode",
+            "value": "http://www.w3.org/2001/XMLSchema#string",
+            "language": ""
+          }
+        ],
+        "literalRangeSupported": true,
+        "reasons": [],
+        "applicability": "requires-row-subject-review"
+      },
+      {
+        "iri": "http://purl.org/dc/terms/references",
+        "labels": [],
+        "types": [
+          "http://www.w3.org/2002/07/owl#ObjectProperty"
+        ],
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/DailyWindRecord",
+            "language": ""
+          }
+        ],
+        "ranges": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/Station",
+            "language": ""
+          }
+        ],
+        "literalRangeSupported": false,
+        "reasons": [
+          "object-property-needs-entity-model",
+          "unsupported-or-missing-literal-range"
+        ],
+        "applicability": "requires-row-subject-review"
+      },
+      {
+        "iri": "http://www.w3.org/ns/sosa/hasSimpleResult",
+        "labels": [],
+        "types": [
+          "http://www.w3.org/2002/07/owl#DatatypeProperty"
+        ],
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "http://www.w3.org/ns/sosa/Observation",
+            "language": ""
+          }
+        ],
+        "ranges": [
+          {
+            "kind": "NamedNode",
+            "value": "http://www.w3.org/2001/XMLSchema#decimal",
+            "language": ""
+          }
+        ],
+        "literalRangeSupported": true,
+        "reasons": [],
+        "applicability": "requires-row-subject-review"
+      },
+      {
+        "iri": "https://example.org/k4/vocab/maximumGust",
+        "labels": [],
+        "types": [
+          "http://www.w3.org/2002/07/owl#ObjectProperty"
+        ],
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/DailyWindRecord",
+            "language": ""
+          }
+        ],
+        "ranges": [
+          {
+            "kind": "NamedNode",
+            "value": "http://www.w3.org/ns/sosa/Observation",
+            "language": ""
+          }
+        ],
+        "literalRangeSupported": false,
+        "reasons": [
+          "object-property-needs-entity-model",
+          "unsupported-or-missing-literal-range"
+        ],
+        "applicability": "requires-row-subject-review"
+      },
+      {
+        "iri": "https://example.org/k4/vocab/meanWindSpeed",
+        "labels": [],
+        "types": [
+          "http://www.w3.org/2002/07/owl#ObjectProperty"
+        ],
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/DailyWindRecord",
+            "language": ""
+          }
+        ],
+        "ranges": [
+          {
+            "kind": "NamedNode",
+            "value": "http://www.w3.org/ns/sosa/Observation",
+            "language": ""
+          }
+        ],
+        "literalRangeSupported": false,
+        "reasons": [
+          "object-property-needs-entity-model",
+          "unsupported-or-missing-literal-range"
+        ],
+        "applicability": "requires-row-subject-review"
+      },
+      {
+        "iri": "https://example.org/k4/vocab/qualityCode",
+        "labels": [],
+        "types": [
+          "http://www.w3.org/2002/07/owl#DatatypeProperty"
+        ],
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/DailyWindRecord",
+            "language": ""
+          }
+        ],
+        "ranges": [
+          {
+            "kind": "NamedNode",
+            "value": "http://www.w3.org/2001/XMLSchema#string",
+            "language": ""
+          }
+        ],
+        "literalRangeSupported": true,
+        "reasons": [],
+        "applicability": "requires-row-subject-review"
+      },
+      {
+        "iri": "https://example.org/k4/vocab/referenceDateCode",
+        "labels": [],
+        "types": [
+          "http://www.w3.org/2002/07/owl#DatatypeProperty"
+        ],
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/DailyWindRecord",
+            "language": ""
+          }
+        ],
+        "ranges": [
+          {
+            "kind": "NamedNode",
+            "value": "http://www.w3.org/2001/XMLSchema#string",
+            "language": ""
+          }
+        ],
+        "literalRangeSupported": true,
+        "reasons": [],
+        "applicability": "requires-row-subject-review"
+      },
+      {
+        "iri": "https://example.org/k4/vocab/studyRowId",
+        "labels": [],
+        "types": [
+          "http://www.w3.org/2002/07/owl#DatatypeProperty"
+        ],
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/DailyWindRecord",
+            "language": ""
+          }
+        ],
+        "ranges": [
+          {
+            "kind": "NamedNode",
+            "value": "http://www.w3.org/2001/XMLSchema#string",
+            "language": ""
+          }
+        ],
+        "literalRangeSupported": true,
+        "reasons": [],
+        "applicability": "requires-row-subject-review"
+      }
+    ],
+    "imports": [],
+    "importsResolved": false,
+    "assignmentsApplied": false
+  },
+  "turtle": "@prefix k4: <https://example.org/k4/vocab/> .\n@prefix sosa: <http://www.w3.org/ns/sosa/> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix owl: <http://www.w3.org/2002/07/owl#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n# Job-local applicability declarations. Do not merge these restrictions into external ontologies.\nk4:DailyWindRecord a owl:Class .\nk4:Station a owl:Class .\nsosa:Observation a owl:Class .\nk4:studyRowId a owl:DatatypeProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range xsd:string .\nk4:referenceDateCode a owl:DatatypeProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range xsd:string .\nk4:qualityCode a owl:DatatypeProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range xsd:string .\nk4:maximumGust a owl:ObjectProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range sosa:Observation .\nk4:meanWindSpeed a owl:ObjectProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range sosa:Observation .\ndct:references a owl:ObjectProperty ; rdfs:domain k4:DailyWindRecord ; rdfs:range k4:Station .\ndct:identifier a owl:DatatypeProperty ; rdfs:domain k4:Station ; rdfs:range xsd:string .\nsosa:hasSimpleResult a owl:DatatypeProperty ; rdfs:domain sosa:Observation ; rdfs:range xsd:decimal .\n",
+  "baseIRI": "https://example.org/k4/vocab/",
+  "sourceName": "k4-local-application-profile.ttl",
+  "actor": "eswc-supplement-automated",
+  "timestamp": "2026-12-15T21:08:05.753Z"
+}

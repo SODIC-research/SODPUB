@@ -1,0 +1,40 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix sodpub: <https://example.org/sodpub/ontology#> .
+
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> rdf:type dcat:Dataset .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:title "Technical resource evaluation sample K4" .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:description "Prespecified technical evaluation; automated asserted actor, no independent domain judgment." .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:identifier "cdafd83d-035a-4115-be33-34a2985bd2e6" .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:publisher _:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_publisher .
+_:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_publisher rdf:type foaf:Agent .
+_:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_publisher foaf:name "Deutscher Wetterdienst" .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcat:distribution <https://example.org/sodpub/distribution/cdafd83d-035a-4115-be33-34a2985bd2e6/csv> .
+<https://example.org/sodpub/distribution/cdafd83d-035a-4115-be33-34a2985bd2e6/csv> rdf:type dcat:Distribution .
+<https://example.org/sodpub/distribution/cdafd83d-035a-4115-be33-34a2985bd2e6/csv> dcterms:title "Improved CSV distribution" .
+<https://example.org/sodpub/distribution/cdafd83d-035a-4115-be33-34a2985bd2e6/csv> dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+<https://example.org/sodpub/distribution/cdafd83d-035a-4115-be33-34a2985bd2e6/csv> dcterms:format <http://publications.europa.eu/resource/authority/file-type/CSV> .
+<https://example.org/sodpub/distribution/cdafd83d-035a-4115-be33-34a2985bd2e6/csv> dcat:accessURL <../improved/dataset_improved.csv> .
+<https://example.org/sodpub/distribution/cdafd83d-035a-4115-be33-34a2985bd2e6/csv> dcat:downloadURL <../improved/dataset_improved.csv> .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcterms:license <http://dcat-ap.de/def/licenses/cc-by/4.0> .
+<https://example.org/sodpub/distribution/cdafd83d-035a-4115-be33-34a2985bd2e6/csv> dcterms:license <http://dcat-ap.de/def/licenses/cc-by/4.0> .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcat:keyword "open data" .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcat:keyword "csv" .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcat:keyword "sodpub" .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcat:theme <http://publications.europa.eu/resource/authority/data-theme/TECH> .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> dcat:contactPoint _:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_contact .
+_:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_contact rdf:type vcard:Kind .
+_:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_contact vcard:fn "SODPUB technical evaluation contact" .
+_:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_contact vcard:hasEmail <mailto:evaluation@example.org> .
+<https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6> adms:identifier _:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_identifier .
+_:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_identifier rdf:type adms:Identifier .
+_:sodpub_96f72782f580b493675379f89ff200f3c13cb4f69167f8ba83efeec92a8ae421_identifier skos:notation "cdafd83d-035a-4115-be33-34a2985bd2e6" .

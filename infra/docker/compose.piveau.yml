@@ -1,0 +1,7 @@
+# Opt-in connector configuration; does not deploy a piveau server.
+services:
+  api:
+    environment:
+      PIVEAU_BASE_URL: ${PIVEAU_BASE_URL:?Set the piveau Hub Repo URL reachable from the API container}
+      PIVEAU_API_KEY: ${PIVEAU_API_KEY:?Set a catalogue-authorized piveau API key}
+      PIVEAU_CATALOGUE_ID: ${PIVEAU_CATALOGUE_ID:?Set an existing piveau catalogue identifier}

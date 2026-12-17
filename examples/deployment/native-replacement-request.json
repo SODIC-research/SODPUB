@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "sodpub-native-replacement-request-1",
+  "replacementId": "00000000-0000-4000-8000-000000000001",
+  "actor": "REPLACE_WITH_ACTUAL_OPERATOR",
+  "rationale": "REPLACE_WITH_REVIEWED_REPLACEMENT_PURPOSE",
+  "predecessor": {
+    "directory": "./REPLACE_WITH_STOPPED_PREDECESSOR_RUN",
+    "manifestSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "candidate": {
+    "runtimeDirectory": "./REPLACE_WITH_NEW_PREPARED_RUNTIME",
+    "runtimeSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "assemblyDirectory": "./REPLACE_WITH_NEW_PREPARED_ASSEMBLY"
+  },
+  "acknowledgements": {
+    "exclusiveMaintenance": true,
+    "predecessorStopped": true,
+    "snapshotPreparedAfterStop": true,
+    "externalSystemsReviewed": true,
+    "oldInstallationRetained": true
+  }
+}

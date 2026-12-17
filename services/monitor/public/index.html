@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SODPUB Status Monitor</title>
+  <link rel="stylesheet" href="/monitor.css">
+  <script src="/monitor.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div><p class="eyebrow">SODPUB</p><h1 data-text="heading">Unabhängiger Service-Status</h1><p data-text="intro">Beobachtet konfigurierte Dienste auch dann, wenn die API nicht erreichbar ist.</p></div>
+      <label><span data-text="language">Sprache</span><select id="language"><option value="de">Deutsch</option><option value="en">English</option></select></label>
+    </header>
+    <section class="toolbar" aria-label="Access">
+      <label><span data-text="key">Monitor-Schlüssel, falls eingerichtet</span><input id="key" type="password" maxlength="256" autocomplete="off" spellcheck="false"></label>
+      <button id="connect" type="button" data-text="connect">Verbinden / Ansicht aktualisieren</button>
+      <button id="clear" type="button" class="secondary" data-text="clear">Ansicht und Schlüssel leeren</button>
+    </section>
+    <p id="error" class="message" role="alert" hidden></p>
+    <p id="activity" role="status"></p>
+    <section id="summary" class="summary" aria-label="Summary"></section>
+    <section><h2 data-text="services">Dienste</h2><div id="targets" class="targets"></div></section>
+    <section class="panel">
+      <h2 data-text="changes">Letzte Statuswechsel</h2><p id="window"></p>
+      <div class="tableWrap"><table><thead><tr><th data-text="time">Zeit</th><th data-text="service">Dienst</th><th data-text="state">Zustand</th><th data-text="finding">Meldung</th></tr></thead><tbody id="events"></tbody></table></div>
+    </section>
+    <footer><p data-text="scope">Proben zeigen Erreichbarkeit beziehungsweise den konfigurierten Health-Zustand. Sie prüfen keine Veröffentlichung, Job-Ergebnisse oder vollständige Dienstfunktion.</p><p data-text="memory">Beobachtungen bleiben im Arbeitsspeicher und beginnen nach einem Monitor-Neustart neu. Kein wissenschaftliches Audit oder vollständiger Verfügbarkeitsnachweis.</p><p id="source"></p></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+@prefix ex: <https://example.org/sodpub/multi-class#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Synthetic modeling example, not an alignment recommendation for real datasets.
+ex:Record a owl:Class ; rdfs:label "Record"@en, "Datensatzobjekt"@de .
+ex:Identified a owl:Class ; rdfs:label "Identified object"@en, "Objekt mit Kennung"@de .
+ex:Linked a owl:Class ; rdfs:label "Linked object"@en, "Verknüpftes Objekt"@de .
+
+ex:identifier a owl:DatatypeProperty ;
+  rdfs:domain ex:Record, ex:Identified ;
+  rdfs:range xsd:string .
+
+ex:relatedRecord a owl:ObjectProperty ;
+  rdfs:domain ex:Record, ex:Linked ;
+  rdfs:range ex:Record, ex:Linked .

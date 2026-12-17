@@ -1,0 +1,276 @@
+{
+  "id": "H1",
+  "run": "data/eswc2027-supplementary-evaluation/attempt-01",
+  "status": "passed",
+  "expected": {
+    "conforms": false,
+    "counts": {
+      "violations": 1,
+      "warnings": 0,
+      "info": 0
+    }
+  },
+  "input": {
+    "path": "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1/metadata/dcat-ap-de.ttl",
+    "bytes": 4139,
+    "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9"
+  },
+  "startedAt": "2026-12-15T21:07:11.609Z",
+  "evidence": [
+    "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1"
+  ],
+  "pin": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c",
+  "original": {
+    "schemaVersion": "sodpub-official-dcat-validation-1",
+    "status": "completed",
+    "generatedAt": "2026-12-15T21:07:13.148Z",
+    "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+    "profile": "govdata-dcat-ap-de-3.0",
+    "upstreamProfile": "v30_de_spec",
+    "upstream": {
+      "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+      "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+    },
+    "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+    "engine": {
+      "name": "rdf-validate-shacl",
+      "version": "0.6.5"
+    },
+    "conforms": false,
+    "counts": {
+      "violations": 1,
+      "warnings": 0,
+      "info": 0
+    },
+    "input": {
+      "artifact": "metadata/dcat-ap-de.ttl",
+      "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+      "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9",
+      "quadCount": 26
+    },
+    "shapeQuads": 3089,
+    "contextQuads": 31552,
+    "results": [
+      {
+        "severity": "http://www.w3.org/ns/shacl#Violation",
+        "focusNode": {
+          "termType": "NamedNode",
+          "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+        },
+        "path": {
+          "termType": "NamedNode",
+          "value": "http://purl.org/dc/terms/title"
+        },
+        "value": null,
+        "sourceShape": {
+          "termType": "NamedNode",
+          "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+        },
+        "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+        "messages": [
+          {
+            "termType": "Literal",
+            "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen.",
+            "language": "de",
+            "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+      "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+      "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+      "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+    ],
+    "evidence": {
+      "shapesSha256": "22db2452000d2bbcb852d3504886bcd5d43d4d313c7197414ba2dcc4b58ee486",
+      "reportSha256": "b4e4ddb80c234e70ba306e33a32267c008a2e57eed09216b72746e46cc278ee7"
+    }
+  },
+  "replayed": {
+    "schemaVersion": "sodpub-official-dcat-validation-1",
+    "status": "completed",
+    "generatedAt": "2026-12-15T21:07:14.773Z",
+    "jobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+    "profile": "govdata-dcat-ap-de-3.0",
+    "upstreamProfile": "v30_de_spec",
+    "upstream": {
+      "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+      "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+    },
+    "profileLockSha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b",
+    "engine": {
+      "name": "rdf-validate-shacl",
+      "version": "0.6.5"
+    },
+    "conforms": false,
+    "counts": {
+      "violations": 1,
+      "warnings": 0,
+      "info": 0
+    },
+    "input": {
+      "artifact": "metadata/dcat-ap-de.ttl",
+      "baseIRI": "https://example.org/sodpub/package/cdafd83d-035a-4115-be33-34a2985bd2e6/metadata/dcat-ap-de.ttl",
+      "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9",
+      "quadCount": 26
+    },
+    "shapeQuads": 3089,
+    "contextQuads": 31552,
+    "results": [
+      {
+        "severity": "http://www.w3.org/ns/shacl#Violation",
+        "focusNode": {
+          "termType": "NamedNode",
+          "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+        },
+        "path": {
+          "termType": "NamedNode",
+          "value": "http://purl.org/dc/terms/title"
+        },
+        "value": null,
+        "sourceShape": {
+          "termType": "NamedNode",
+          "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+        },
+        "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+        "messages": [
+          {
+            "termType": "Literal",
+            "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen.",
+            "language": "de",
+            "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Executes the locked GovData v30_de_spec SHACL files and all 16 direct vocabulary imports, with an additional expected-dataset guard.",
+      "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+      "Strict engine conformance includes warnings/info. This is not a GovData ingestion approval or proof of every normative requirement, domain correctness or live link availability.",
+      "The upstream 3.0 shapes are under development. No equivalence certification with the hosted ITB validator is claimed."
+    ],
+    "inputHashesVerified": true
+  },
+  "comparison": {
+    "checks": {
+      "input": true,
+      "dependencies": true,
+      "retainedReportAndShapes": true,
+      "expectedCounts": true,
+      "expectedConformance": true,
+      "targetedConstraints": true,
+      "conformanceEqual": true,
+      "countsEqual": true,
+      "nativeInputHashesVerified": true,
+      "exitSemantics": true
+    },
+    "originalMatches": {
+      "found": [
+        "title"
+      ],
+      "matched": true
+    },
+    "replayMatches": {
+      "found": [
+        "title"
+      ],
+      "matched": true
+    },
+    "rawOrderedFindingsEqual": true,
+    "rawFindingMultisetsEqual": true,
+    "normalizedCompleteFindingsEqual": true,
+    "normalizedOriginal": [
+      {
+        "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+        "focusNode": {
+          "termType": "NamedNode",
+          "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+        },
+        "messages": [
+          {
+            "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+            "language": "de",
+            "termType": "Literal",
+            "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen."
+          }
+        ],
+        "path": {
+          "termType": "NamedNode",
+          "value": "http://purl.org/dc/terms/title"
+        },
+        "severity": "http://www.w3.org/ns/shacl#Violation",
+        "sourceShape": {
+          "termType": "NamedNode",
+          "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+        },
+        "value": null
+      }
+    ],
+    "normalizedReplay": [
+      {
+        "constraint": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+        "focusNode": {
+          "termType": "NamedNode",
+          "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+        },
+        "messages": [
+          {
+            "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+            "language": "de",
+            "termType": "Literal",
+            "value": "dcat:Dataset: dcterms:title MUSS MINDESTEN einmal vorkommen."
+          }
+        ],
+        "path": {
+          "termType": "NamedNode",
+          "value": "http://purl.org/dc/terms/title"
+        },
+        "severity": "http://www.w3.org/ns/shacl#Violation",
+        "sourceShape": {
+          "termType": "NamedNode",
+          "value": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/shacl/dcat-ap-SHACL.ttl#dcat:DatasetShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9"
+        },
+        "value": null
+      }
+    ]
+  },
+  "durationMs": 3283.4429,
+  "finishedAt": "2026-12-15T21:07:14.892Z",
+  "commands": [
+    {
+      "label": "H1-assess",
+      "startedAt": "2026-12-15T21:07:11.609Z",
+      "finishedAt": "2026-12-15T21:07:13.281Z",
+      "durationMs": 1671.8366999999998,
+      "exitCode": 1,
+      "signal": null,
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "packages/core/dist/validateDcatProfile.js",
+        "data/eswc2027-supplementary-evaluation/attempt-01/frozen/H1",
+        "data/eswc2027-supplementary-evaluation/attempt-01/frozen/profile",
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/assessment"
+      ],
+      "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H1-assess/stdout.log",
+      "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H1-assess/stderr.log"
+    },
+    {
+      "label": "H1-replay",
+      "startedAt": "2026-12-15T21:07:13.284Z",
+      "finishedAt": "2026-12-15T21:07:14.866Z",
+      "durationMs": 1582.9099999999999,
+      "exitCode": 1,
+      "signal": null,
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "packages/core/dist/validateDcatProfile.js",
+        "--replay",
+        "data/eswc2027-supplementary-evaluation/attempt-01/shacl/H1/assessment"
+      ],
+      "stdout": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H1-replay/stdout.log",
+      "stderr": "data/eswc2027-supplementary-evaluation/attempt-01/commands/H1-replay/stderr.log"
+    }
+  ]
+}

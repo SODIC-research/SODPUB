@@ -1,0 +1,30 @@
+# Shared child backend consumers — 2026-10-24
+
+Unreleased after finalized **1.145.0**. See the [review/relationship/RDF guide](../architecture/shared-child-consumers.md). This records implementation, compilation and static observations, **not functional verification or completed frontend support**.
+
+A new API adapter selects ordinary or own-identity endpoint contexts, reuses checked call-local contexts and projects shared row explanations with explicit entity/reference units. Core context-based inspection/explanation entry points let it reuse source/target models without accepting serialized contexts. Child summary types distinguish emitted entities from source occurrences.
+
+Local relationship source evidence and separate child snapshots now bind their interpretation marker and matching method. Preview, accepted review, row explanation, retained comparison and export revalidation use the same endpoint selection. Shared required references aggregate by source entity; distinct-source target usage and original row/list positions remain separate. Actual included IRIs determine shared-context sibling collisions. Complete current child validation checks whole-context IRI ownership before export.
+
+Child API preview/decision now accepts explicit own identity through the canonical adapter and captures original own/ancestor bindings under existing confirmation/revision/role gates. Shared presence explanations use schema 2, and shared separate-endpoint explanations use schema 4. OpenAPI advertises the explicit child policy and target-specific tuple arity. The ordinary base definition parser, old methods, version-1 templates and current frontend controls retain their earlier scope. The target chooser still disables shared contexts for the pending editor update.
+
+Normal/queued RDF preparation and its existing checked download/composition callers choose the actual generator from local/foreign child identity and include its method in the revision hash. Identity bindings enter new evidence only. Existing generator 37, old source revisions, write fences and original retained artifacts remain separate; no artifact or metadata history was migrated or rewritten.
+
+Evidence is retained under `data/implementation-shared-child-consumers-2026-10-24/`. Before snapshots cover inspected API/core/schema files. Initial API compilation exposed optional target-observation/type annotation issues, which were narrowed and recompiled. The first full build exposed an impossible cross-dataset positional-resolution union reaching the frontend; an explicit invariant narrows it. Final build/type/OpenAPI, source/contract/link and immutable archive observations are recorded there. These observations do not prove behavior or semantic/serialization equivalence.
+
+| Observation | Recorded result |
+|---|---|
+| Core/API increments | Core exit 0; first API exit 2 for optional observation/definition typing; narrowed API and reviewed-input API builds exit 0. `core-consumer-build.log`, `api-consumer-build.log`, `api-consumer-fixed-build.log`, `api-review-build.log`. |
+| Complete production build | First pass exit 1 at frontend resolution typing; final core/API/worker/frontend pass exit 0. `full-build-initial.log`, `full-build-final.log`. Existing Vite large-chunk warning remains. |
+| Final API contract source | Description-only follow-up core compilation exit 0; `core-contract-final-build.log`. |
+| All-workspace type checks | Final exit 0; `typecheck-final.log`. |
+| OpenAPI generation | Exit 0; `openapi-export.log`. Static inspection records the strict own-identity object, required version/columns/conflict policy, one-to-four ordered distinct positions bounded to 19,999 and explicit rejection of conflicts. |
+| Source boundaries | Fifteen implementation hashes; the core RDF generator, ordinary base child parser and existing editor remain byte-identical to their respective before snapshots. API source revision hashing records the actual generator method; `source-checks.json`. This is static evidence, not runtime equivalence. |
+| Documentation links | Seven affected documents, 585 local links checked, none missing; `documentation-links.json`. |
+| Finalized software archive | SHA-256 unchanged: `0466a908979e0674611da371b9c20da3a0bc57e3bfa1d4dfc16b9960d7cfa1c8`; root and all four workspaces remain 1.145.0. `source-release-hash.json`. No archive rebuild, tag or publication. |
+
+No unit, fixture, functional/API/CSV/model/RDF, browser, concurrency/recovery, broker/container or portal tests were run or added. No own-identity function, review/reference/RDF example or domain HTTP request was executed by the agent. Deferred verification includes all old/new source/target endpoint combinations, ordinary/shared ancestors and siblings, actual IRI ownership, source/target tuple sizes, presence and invalid literal diagnostics, original review/snapshot/hash replay, interpretation markers, entity versus occurrence/reference counts, required aggregation, all target constraints and cycles, scalar/JSON lists, new/old row schemas, queued execution/stop/recovery, generated/downloaded/composed graph equivalence, evidence limits and unchanged legacy outputs. Frontend/draft/template/end-to-end checks additionally await implementation.
+
+The prior normal PTY **86039** was observed live and stopped with `q`, exit zero, API/frontend stopped and data ownership released. No process was force-killed and no claim was removed or recovered. Normal development availability and current control are recorded separately after source compilation.
+
+`before-development-start.json` records free 5173/8080 ports, no matching development/API processes and absent root/API-workspace owner claims. The restored normal PTY is **67557**, with coordinator PID **17468** and direct API child PID **2780**. At **2026-10-24 16:27:44 UTC**, health, authentication configuration and frontend each returned HTTP 200. `development-availability.json` records only availability; `data/local-development/current.json` retains owner identity and `q` control. No source files were edited after restoration.

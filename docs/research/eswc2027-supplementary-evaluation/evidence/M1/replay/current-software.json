@@ -1,0 +1,3432 @@
+{
+  "schemaVersion": "sodpub-semantic-software-1",
+  "observedAt": "2026-12-15T21:09:34.060Z",
+  "identitySha256": "3b6939da23f54e21883b54e01f881b58a0a4ec0f657dbeac0b7e5c4b34c3797a",
+  "mode": "compiled",
+  "runtime": {
+    "node": "v24.14.0",
+    "platform": "win32",
+    "arch": "x64",
+    "timezone": "UTC",
+    "locale": "de-DE"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 945,
+      "sha256": "a1c130d50e0fb3f2797bef95f460ebb870afe70f44e1ea8fe0939642e512b64b"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 245631,
+      "sha256": "04c71b7cbf7951261b07d8c33964a5b8e634ebe54208b6983cd7c1f7e4518f41"
+    },
+    {
+      "path": "package.json",
+      "bytes": 5258,
+      "sha256": "fb0ffae32f67d94421cc7539f8817c85d23d04d46d0dd9a78512adb1c142b389"
+    },
+    {
+      "path": "packages/core/dist/activationAdoptionProtocol.js",
+      "bytes": 5768,
+      "sha256": "e52314314da707ba8b0b760a83a25dce4912bae0c4a776bc74eb0c966cf7f034"
+    },
+    {
+      "path": "packages/core/dist/apiBootstrapCompositionExtraction.js",
+      "bytes": 6567,
+      "sha256": "791fe543f728bab93d03210c28da9c22670e648aea78a53f89f018782ce6facc"
+    },
+    {
+      "path": "packages/core/dist/apiDataSnapshots.js",
+      "bytes": 7072,
+      "sha256": "b218996cf93c01939e007503a92b017feb575a50932c8376f43a40ff064c2820"
+    },
+    {
+      "path": "packages/core/dist/apiIntegrationHarness.js",
+      "bytes": 12401,
+      "sha256": "3d00f6e032ce661a693104b494e92c02e9de5d93932f58dbd0ac910ca78612d9"
+    },
+    {
+      "path": "packages/core/dist/apiRouterModularization.js",
+      "bytes": 11672,
+      "sha256": "66dd749ec5105aa90a9d4e4a091ac0251a54ea0e550677628bf3f2a2e946d301"
+    },
+    {
+      "path": "packages/core/dist/approvalOperatorRouterExtraction.js",
+      "bytes": 8075,
+      "sha256": "6982293a47ede3aab7bb0903bd00f0425fdc1f68fcc9c963ac0ee91d4142c3a3"
+    },
+    {
+      "path": "packages/core/dist/approvalWorkflow.js",
+      "bytes": 8074,
+      "sha256": "d1b0dbd11d599dbc5f3f21db1eafbb4e917a477ce813cc64849452420f686a21"
+    },
+    {
+      "path": "packages/core/dist/architectureNarrativePackage.js",
+      "bytes": 9831,
+      "sha256": "ef5d7e5712af75c9edf8dab847c98c3986fccb6c8c6c6246642151607ffbaff8"
+    },
+    {
+      "path": "packages/core/dist/archivalCase.js",
+      "bytes": 7106,
+      "sha256": "14e346117044c0a7b2c9b4456831177e0974eba4f9355821b8db56da407ceb06"
+    },
+    {
+      "path": "packages/core/dist/archivalCaseCli.js",
+      "bytes": 1834,
+      "sha256": "defdef3f9d1b91c4ebac74e5f4565820ff56e6d903a506774809b568ab3150f8"
+    },
+    {
+      "path": "packages/core/dist/archivalCaseDocumentation.js",
+      "bytes": 2813,
+      "sha256": "83a9b5de45913e5f620fe4924fb422ced529c6ebff970dfd0481a1e1c26bfee4"
+    },
+    {
+      "path": "packages/core/dist/archivalCaseFiles.js",
+      "bytes": 15553,
+      "sha256": "e292590af32e7b0e1083f7f38748e184e32f14f854c7ada3f9d348212c3c95d5"
+    },
+    {
+      "path": "packages/core/dist/archivalCaseZip.js",
+      "bytes": 12309,
+      "sha256": "3ef684c20f75d59a3b35dd8f46f8ed0336857957dc6fd647d59ede90f58fb75a"
+    },
+    {
+      "path": "packages/core/dist/archivalRelease.js",
+      "bytes": 431,
+      "sha256": "290debeca304e793ce3ce533cdda39ea86341ca33fff4679c54ef4401743055a"
+    },
+    {
+      "path": "packages/core/dist/artifactAccess.js",
+      "bytes": 8564,
+      "sha256": "29d7dd1f940b4f4f4b1f5c25b6674cf9d14d24d1770cd3d0e09a87a0de057c25"
+    },
+    {
+      "path": "packages/core/dist/artifactRouterExtraction.js",
+      "bytes": 6620,
+      "sha256": "6c0834a2e4be6f9f4d7f103ae5ee69338dfefe033b3cd63667a4e0572fceb8d6"
+    },
+    {
+      "path": "packages/core/dist/atomicJson.js",
+      "bytes": 2239,
+      "sha256": "f83f2da026ee015f273dedd00d1a1a4ff99b4a5c0145f6f907b2149d0f7b90d8"
+    },
+    {
+      "path": "packages/core/dist/authoringTemplateCli.js",
+      "bytes": 1514,
+      "sha256": "1a0c9f38f19ba10a585712b07ed004642072ac6adb1f9afa7cefcd0c287f1813"
+    },
+    {
+      "path": "packages/core/dist/authoringTemplateInspection.js",
+      "bytes": 4465,
+      "sha256": "5dc6106a9ece826d09564130ca4ed798caac1f9cb7086b7d01bd353c541441c9"
+    },
+    {
+      "path": "packages/core/dist/authoringTemplates.js",
+      "bytes": 12137,
+      "sha256": "6f8820a0e98d703df64af08a4285408dcbc8c71cf7c1c7485fc13873ed305ed8"
+    },
+    {
+      "path": "packages/core/dist/batchEvaluate.js",
+      "bytes": 3985,
+      "sha256": "64ecc687ed0cf859346262474bab72cde2840c4d05e53c1f9fc33dafe323e423"
+    },
+    {
+      "path": "packages/core/dist/buildIdentityDocumentation.js",
+      "bytes": 3614,
+      "sha256": "04ce08d6e68ce5505bf055cad71cb91c46cef3317adfd017f1af54b94430503d"
+    },
+    {
+      "path": "packages/core/dist/buildIdentityProtocol.js",
+      "bytes": 8568,
+      "sha256": "d9134bfb6efb5f16465704ad8eeed1a3c8d0040ed7b78302771aaedbbdeafca3"
+    },
+    {
+      "path": "packages/core/dist/catalogFederation.js",
+      "bytes": 7927,
+      "sha256": "cf28dedfa0decdff056440ea9b81ebb1684ac3b420732d7f84e19d2a73712251"
+    },
+    {
+      "path": "packages/core/dist/ciReleaseAutomation.js",
+      "bytes": 6864,
+      "sha256": "88e277b2f282c438d14aff7616d70ea902eba052d9818c25fcae5314c5415d57"
+    },
+    {
+      "path": "packages/core/dist/ckanConnector.js",
+      "bytes": 11414,
+      "sha256": "1b52354a0716c6b30e7a2b959347cfc0d09f117a3795996bc8abd2d46b5158c8"
+    },
+    {
+      "path": "packages/core/dist/ckanObservation.js",
+      "bytes": 11153,
+      "sha256": "1fe2c45722bb331ad076d0ae4422df699971c4383eb8a6ea4f5f2c981480e121"
+    },
+    {
+      "path": "packages/core/dist/ckanObservationDocumentation.js",
+      "bytes": 6256,
+      "sha256": "ed11e13c8fc37801bfecf7eed4c5541af5750ca9a942acede2097ab0c990aede"
+    },
+    {
+      "path": "packages/core/dist/cli.js",
+      "bytes": 2186,
+      "sha256": "624c1ad83d8debdacc7a8db82f2c1fd936b476c5817b98fcc96df048a56c3266"
+    },
+    {
+      "path": "packages/core/dist/combinedGraphPolicy.js",
+      "bytes": 6814,
+      "sha256": "8c11b3ead781ba753777dfcc2fc43be166c12bbc5452af92f348235b84c28357"
+    },
+    {
+      "path": "packages/core/dist/combinedRelationGraph.js",
+      "bytes": 7344,
+      "sha256": "118001599583cd8fa434f9ffce4e94fedef36d6536959b67f12daae9f5aeaaee"
+    },
+    {
+      "path": "packages/core/dist/completionDocumentation.js",
+      "bytes": 2788,
+      "sha256": "015eea7fa040269adbe60f5704bedcc0bf7db55e64d97d0527bbf4a0694ae7e3"
+    },
+    {
+      "path": "packages/core/dist/completionProtocol.js",
+      "bytes": 3468,
+      "sha256": "e81bb77e831052382c8f6e57bf616643f8f13fca6f8bdc02f8133d93a86f4370"
+    },
+    {
+      "path": "packages/core/dist/composedRdf.js",
+      "bytes": 6367,
+      "sha256": "7091f29ff1edf10d56ccc4a7925bc037a5815cf9991dd7f58edccaf27ae87d22"
+    },
+    {
+      "path": "packages/core/dist/composedRdfBundle.js",
+      "bytes": 7706,
+      "sha256": "9faff818ae34129fb1b65c52b5f76ea354b437987092eddf03aa7637f5d713dc"
+    },
+    {
+      "path": "packages/core/dist/composedRdfBundleCli.js",
+      "bytes": 3164,
+      "sha256": "6b0044411c8ee1f653dcbec3c8fd293c821dc6b828d2521373497d50b76446a5"
+    },
+    {
+      "path": "packages/core/dist/composedRdfBundleContract.js",
+      "bytes": 5280,
+      "sha256": "4aec7de56dfbde472f93d569cddc1c186ba64437f78d5504b3e520213bb1042f"
+    },
+    {
+      "path": "packages/core/dist/composedRdfBundleDocumentation.js",
+      "bytes": 2957,
+      "sha256": "fc06e75c43c681ed37ff1c2186a337fb671bfb2a461dad663c1f266a8e32905c"
+    },
+    {
+      "path": "packages/core/dist/composedRdfBundleZip.js",
+      "bytes": 6636,
+      "sha256": "e0d0f8752181d953522e1a1843aa21430fbe09ded478622238d5a31258f90543"
+    },
+    {
+      "path": "packages/core/dist/composedRdfContract.js",
+      "bytes": 7646,
+      "sha256": "02d0d4787e72e11f02f1327faaf29eba97b586569f94c7e15d782ed508cb9601"
+    },
+    {
+      "path": "packages/core/dist/composedRdfDependencies.js",
+      "bytes": 6499,
+      "sha256": "50ada370c4149d32e786994a8ae55447208fe67959d0613e44a8f68e899a512c"
+    },
+    {
+      "path": "packages/core/dist/composedRdfDependencyDocumentation.js",
+      "bytes": 3781,
+      "sha256": "d9862aa6c6796fb0bd10cc37c5c75713d3ac9d4c555063750751841249565c89"
+    },
+    {
+      "path": "packages/core/dist/composedRdfDocumentation.js",
+      "bytes": 5613,
+      "sha256": "53541936b171a3d6e593b16ee09d1cedc9ff44d42f8ff56f2fba10d96181b127"
+    },
+    {
+      "path": "packages/core/dist/composedRdfRetention.js",
+      "bytes": 5137,
+      "sha256": "4dfef5410cc94588673db7a656dbf816aad04e680ce8eb29baea851d9757d852"
+    },
+    {
+      "path": "packages/core/dist/composedRdfRetentionDocumentation.js",
+      "bytes": 4745,
+      "sha256": "b0356b66fa886eac98d133208a8eba4d82688b46c0b4d7100b902c99e9de9001"
+    },
+    {
+      "path": "packages/core/dist/conditionalClassTemplate.js",
+      "bytes": 3407,
+      "sha256": "0b6f0419bd020aabcc05b1a899375edd5451c8913d7f780a60c62aa30154615b"
+    },
+    {
+      "path": "packages/core/dist/configuredConnectorHarness.js",
+      "bytes": 6903,
+      "sha256": "29a5897da962e45b70c9cae5801cc3b83206db185f61d16db11f50e6304f981a"
+    },
+    {
+      "path": "packages/core/dist/connectorHealth.js",
+      "bytes": 8378,
+      "sha256": "350469a4721f374e479f24d35dc6f55bf1ed529eae86e94fa5a502cb5f3543e9"
+    },
+    {
+      "path": "packages/core/dist/connectorRouterExtraction.js",
+      "bytes": 9064,
+      "sha256": "d4826f652ea575da96dcde22edddff21da4bfab5f45039aacc75aa25012f6d56"
+    },
+    {
+      "path": "packages/core/dist/connectorSmokeHarness.js",
+      "bytes": 6871,
+      "sha256": "c7f811e5a5a8a01968be56e30c6ba2681896c71aa9baf9c6df5246b1f2a7396a"
+    },
+    {
+      "path": "packages/core/dist/containerDataSnapshotProtocol.js",
+      "bytes": 8527,
+      "sha256": "5f2e4f0f695a8e64ba9c18ce44305937a369c52c807131384c19b0f542b66b4f"
+    },
+    {
+      "path": "packages/core/dist/csv.js",
+      "bytes": 2542,
+      "sha256": "c2b4f6d4dfa849d1cdd8326a37e226df552b33fa52bd9f29744e79d5dc693458"
+    },
+    {
+      "path": "packages/core/dist/csvChange.js",
+      "bytes": 9634,
+      "sha256": "1edd9b595687449a2e4957c26fbb4fb24a626ecbd13fa15b807939b2a2dc9eec"
+    },
+    {
+      "path": "packages/core/dist/csvChangeBrowser.js",
+      "bytes": 245,
+      "sha256": "203b9a7267da77d8d3bd74fe6110b068c238648f6d19242f840487e036a60600"
+    },
+    {
+      "path": "packages/core/dist/csvChangeCli.js",
+      "bytes": 1722,
+      "sha256": "236d05a30f1a1f87ed622f457bb56ea300bd03949f880fb5af8cf0a311761a4a"
+    },
+    {
+      "path": "packages/core/dist/csvChangeProtocol.js",
+      "bytes": 11935,
+      "sha256": "2f78c8fce3bb03e4bdac708ade24d1e38d78f8edef8cb8eaafe006caad395cc2"
+    },
+    {
+      "path": "packages/core/dist/csvChangeReplay.js",
+      "bytes": 4432,
+      "sha256": "2e495be0ee7e2e0e71410ec15be7e2b8aaff58cdb445174e9a2c8051156de38f"
+    },
+    {
+      "path": "packages/core/dist/csvDialect.js",
+      "bytes": 2305,
+      "sha256": "13310fb5e014a18270fa136690edd89c58e263ac9eac4a2bcce405ce1bb8822c"
+    },
+    {
+      "path": "packages/core/dist/csvIntake.js",
+      "bytes": 8046,
+      "sha256": "dccd696b812774724b96db30cac8402cfc50a912512ea50ac23f724e808b56d5"
+    },
+    {
+      "path": "packages/core/dist/csvIntakeBrowser.js",
+      "bytes": 372,
+      "sha256": "10fd80e3c009656f314c1fd9fd02d32eac457083173c85b57a2a1f0a5a883450"
+    },
+    {
+      "path": "packages/core/dist/csvOriginalSourceDocumentation.js",
+      "bytes": 3948,
+      "sha256": "6e27eee6f42662372c4924244efd460e941b9e27e20cc7527d62be75c9376ced"
+    },
+    {
+      "path": "packages/core/dist/csvReviewJournalCli.js",
+      "bytes": 1993,
+      "sha256": "b42089e6234d6bc6d5a916ebe629693435c33724f966c6b87e7d632407256ae8"
+    },
+    {
+      "path": "packages/core/dist/csvReviewJournalInspection.js",
+      "bytes": 20203,
+      "sha256": "b4080aed3cc0c1b96dab4e776e9251020d1ac2adcf69b4b1fcca8a0787725d1d"
+    },
+    {
+      "path": "packages/core/dist/csvReviewResumption.js",
+      "bytes": 2368,
+      "sha256": "5ad6a3a303845521d03b55fb45c1bfb890fbfd801d2e25533e5706d4ebaf3ed4"
+    },
+    {
+      "path": "packages/core/dist/csvReviewResumptionDocumentation.js",
+      "bytes": 6862,
+      "sha256": "51c1e96c0580694198817333fe3c0a0322f555a727ed5af546fde7897eb6053b"
+    },
+    {
+      "path": "packages/core/dist/csvReviewWorkspace.js",
+      "bytes": 8171,
+      "sha256": "c04c319cdd3250fc7fc29a03e74dfdc4a517bdec98113955a923449cfa7e05a5"
+    },
+    {
+      "path": "packages/core/dist/csvReviewWorkspaceDocumentation.js",
+      "bytes": 11359,
+      "sha256": "2d769540541b6657294b3fc907b77bcbc354f13e2e86acde9d8683f64d6a0034"
+    },
+    {
+      "path": "packages/core/dist/dataDictionaryStewardship.js",
+      "bytes": 5983,
+      "sha256": "cf8da651876b5db2a09944d53186e00860e1eb64643efc05e090795da3bfbe18"
+    },
+    {
+      "path": "packages/core/dist/dataOwnership.js",
+      "bytes": 248,
+      "sha256": "8dc4637a90e535fe3b99ae08afbe053f85f4c663fc3f12226406d7befda43125"
+    },
+    {
+      "path": "packages/core/dist/dataPreview.js",
+      "bytes": 6014,
+      "sha256": "be32ec33df55347ef9e0ec60634c731012f563dbec478dc2b5c412a594a1c956"
+    },
+    {
+      "path": "packages/core/dist/dataQuality.js",
+      "bytes": 7827,
+      "sha256": "f4587cd5cc6d98ba5c2058b3f8a59735b30769a8de43f2e6c98c2bca68c584a7"
+    },
+    {
+      "path": "packages/core/dist/dataThemes.js",
+      "bytes": 2380,
+      "sha256": "adde369c8060a50b5ade9eb9f4342fadd8b566e8dbd390f0eea2e3682d8ca98b"
+    },
+    {
+      "path": "packages/core/dist/datasetEvidenceReadme.js",
+      "bytes": 2350,
+      "sha256": "7079239146e50649d7ba63dcf06ee646b2c9713cf54afebfb6fe8810010c4add"
+    },
+    {
+      "path": "packages/core/dist/datasetVersionCli.js",
+      "bytes": 1519,
+      "sha256": "24d5436347d2c75a84f6ebd38b556f2fcf22fdc33ad276614d99971002edd135"
+    },
+    {
+      "path": "packages/core/dist/datasetVersionDocumentation.js",
+      "bytes": 6955,
+      "sha256": "132930927e4b469eebae38dbabd931abd6ad9ce0fb3b9f1f51c2f746c84b5dcb"
+    },
+    {
+      "path": "packages/core/dist/datasetVersionInspection.js",
+      "bytes": 2926,
+      "sha256": "ca068731c3f20c4b843bb7b9ddb0730e82206d89712155455521686502952210"
+    },
+    {
+      "path": "packages/core/dist/datasetVersionLinks.js",
+      "bytes": 10014,
+      "sha256": "fca46514cf6b41a761cb8417ae11530154579fed05da1e4c849f814f66293599"
+    },
+    {
+      "path": "packages/core/dist/dcatProfile.js",
+      "bytes": 15014,
+      "sha256": "a17ef25b7c868968e883913da6f89c9a687f067da4bd953ca14d979d234c0564"
+    },
+    {
+      "path": "packages/core/dist/deployment.js",
+      "bytes": 10510,
+      "sha256": "1c65d8bbe5537445de1fb1a3a24307f06e8488e3a4b567babbf6572dbd4ab7ef"
+    },
+    {
+      "path": "packages/core/dist/deploymentCutoverProtocol.js",
+      "bytes": 7826,
+      "sha256": "3414cec324d305997459cd954cb15a6c860d8a13bf673b804abdeffa1a3a5e05"
+    },
+    {
+      "path": "packages/core/dist/deploymentDocker.js",
+      "bytes": 16485,
+      "sha256": "e51e6e5a234ccef1e164933c33b9d0d1f44f0bc4244871d722d5cd4e0772f8f4"
+    },
+    {
+      "path": "packages/core/dist/deploymentImageArchives.js",
+      "bytes": 41794,
+      "sha256": "042a20cd64fb010d4896cc1697b85b52ddb25d56cd6ba699b62d377b7408f1ed"
+    },
+    {
+      "path": "packages/core/dist/deploymentImageProtocol.js",
+      "bytes": 2424,
+      "sha256": "88577d76f38d203a1a4c7d7a08d2b6359082c8d24f33047f49cf2ca3630eeeac"
+    },
+    {
+      "path": "packages/core/dist/deploymentLifecycleProtocol.js",
+      "bytes": 4790,
+      "sha256": "8d103968b2bf2f4f47f88471b56bda8b9eabc987d915b703f11f4a0e06616872"
+    },
+    {
+      "path": "packages/core/dist/deploymentObservation.js",
+      "bytes": 25013,
+      "sha256": "ee3470664421b05c4b0a35d8bb2f70c8defdf1387cdb2c80cb6fe7ea366bd8f0"
+    },
+    {
+      "path": "packages/core/dist/deploymentObservationCli.js",
+      "bytes": 3714,
+      "sha256": "bd0fa33c0994a6b50062ba2028b0c248d8042ca391bd81cc2b4e82956d42fbac"
+    },
+    {
+      "path": "packages/core/dist/deploymentObservationProtocol.js",
+      "bytes": 15778,
+      "sha256": "5e2b28cda6b12fbf79f9b8590f2e8ac7c2aa66441e87bff612dd6cf422dc6548"
+    },
+    {
+      "path": "packages/core/dist/deploymentReplacementProtocol.js",
+      "bytes": 9531,
+      "sha256": "0d43b9e1f7babc0e74bea538db74567bad4e58a6713f4e23fcb16266750d0199"
+    },
+    {
+      "path": "packages/core/dist/deploymentStartupProtocol.js",
+      "bytes": 6853,
+      "sha256": "4e6c199fd3712f9fe58a3d688382f6c42b2d399a1e918f7f16aba0e5e2dc7cb4"
+    },
+    {
+      "path": "packages/core/dist/developerDocumentation.js",
+      "bytes": 12445,
+      "sha256": "e42ffc00b000f6c407a5f1fa4181773a202cc204ebb4ddffa77e7082aedc65d0"
+    },
+    {
+      "path": "packages/core/dist/dissertationEvaluationRunner.js",
+      "bytes": 9816,
+      "sha256": "7d028f6922fd7ead7d9b8ba5dfe3233c4b33a4d5fff8be9e1c1ad3fbbc3fd9c3"
+    },
+    {
+      "path": "packages/core/dist/docsRouterExtraction.js",
+      "bytes": 6366,
+      "sha256": "188d17f3f760f3c3368f0225564c4cdd13b7d467953dd0c5029744c997bf3c4a"
+    },
+    {
+      "path": "packages/core/dist/doctor.js",
+      "bytes": 2417,
+      "sha256": "65773469949f93d521cdc7707cda430c92c7954cfbf36ef57e4e52fe01a31045"
+    },
+    {
+      "path": "packages/core/dist/domainArtifactSummaryRouterExtraction.js",
+      "bytes": 8548,
+      "sha256": "80b99c8c5b36459f1d490c281b17d20b4af981c8dec0a7e4fce399a7dcfd08aa"
+    },
+    {
+      "path": "packages/core/dist/evaluationExportDashboard.js",
+      "bytes": 9228,
+      "sha256": "48c80dd5064e90072ff258199c766a9b79b7f2cb3e4ee425fb6b847f246f45ab"
+    },
+    {
+      "path": "packages/core/dist/evaluationRouterExtraction.js",
+      "bytes": 7743,
+      "sha256": "ab311cb6bad7885ebfbf56fd6a2d43cc5a4ea6f33e3aeeff6cb77e8885602a28"
+    },
+    {
+      "path": "packages/core/dist/evaluationSuite.js",
+      "bytes": 8045,
+      "sha256": "3300ee4e2ec1b455ad3ffcb44b2783c16bf66d647c1f07956da7fbe1e200a299"
+    },
+    {
+      "path": "packages/core/dist/evidence.js",
+      "bytes": 148018,
+      "sha256": "d661db80b36df8cf7c5a39d43722afcfa7c74a884b819d59ce582f518c68f1b8"
+    },
+    {
+      "path": "packages/core/dist/evidenceArtifactPaths.js",
+      "bytes": 116415,
+      "sha256": "fff9924600cc4d521dcd0c8e11f1393e22e5feb2be0fead97e7dcf05b1041de9"
+    },
+    {
+      "path": "packages/core/dist/evidenceContracts.js",
+      "bytes": 11130,
+      "sha256": "b2665ed0a2bbfa09f1022a2f2d97501b67cfa2cab5cb35dd313b1900ea8ebb86"
+    },
+    {
+      "path": "packages/core/dist/evidenceProfile.js",
+      "bytes": 1573,
+      "sha256": "c5cae2b1575148e13534a89882f3372986307210eda6f2e166cd767d3f7e1440"
+    },
+    {
+      "path": "packages/core/dist/evidenceValidator.js",
+      "bytes": 56161,
+      "sha256": "3dcdd3005d38e1e74f4c73fe2dc15f55d39befc02b301dce9f0f49fd13f9b04a"
+    },
+    {
+      "path": "packages/core/dist/externalValidatorArtifacts.js",
+      "bytes": 7109,
+      "sha256": "0fbb0587cd1313ab2b50516f02ab607b0ac9e3c4f118738474742c56e2becb85"
+    },
+    {
+      "path": "packages/core/dist/externalValidatorExecution.js",
+      "bytes": 6468,
+      "sha256": "deaf92d874cc2830bce5a4aba1b1f7c6884e1411098ee6981f57dded8bd4798f"
+    },
+    {
+      "path": "packages/core/dist/finalizationDocumentation.js",
+      "bytes": 2875,
+      "sha256": "5d516d0653578c9b27a7e4d352c9db08ccde7ad732e87ae3421c90c809eefc61"
+    },
+    {
+      "path": "packages/core/dist/finalizationProtocol.js",
+      "bytes": 2838,
+      "sha256": "131624ce386038c119148ceeee4ddb7bd3eb43e23c6e7ecac29a3b0bc9acb0fc"
+    },
+    {
+      "path": "packages/core/dist/frontendGatewayProtocol.js",
+      "bytes": 7305,
+      "sha256": "4e277fdf08b931a2353c6c0322db2b801bad95eecdf171bae524fe319126d61f"
+    },
+    {
+      "path": "packages/core/dist/frontendProductization.js",
+      "bytes": 9799,
+      "sha256": "a60059b70800f701e5bf1d8356a43223c05bb39d0d0bfd223f897807a00462f5"
+    },
+    {
+      "path": "packages/core/dist/frontendSmokeHarness.js",
+      "bytes": 6740,
+      "sha256": "3c0cd121d1e2570cab08553294cacd49b5f64af763b68b23daa863590051e09c"
+    },
+    {
+      "path": "packages/core/dist/fs.js",
+      "bytes": 5135,
+      "sha256": "d04dc11065c0c0fc8da846ded2bc05ae7fef72286f73da9508a2c97fd86aa77f"
+    },
+    {
+      "path": "packages/core/dist/fullSystemReadinessReport.js",
+      "bytes": 10122,
+      "sha256": "b72d0d3bf20e13621d1407e49d2ef623120e29bcbc650d66bb328a5230c2bd8c"
+    },
+    {
+      "path": "packages/core/dist/guidedWorkflow.js",
+      "bytes": 9511,
+      "sha256": "dc3aebf385e94ee6c467923e4ecbef636bf8c78a5db107f0be4aa0ba7b83f2aa"
+    },
+    {
+      "path": "packages/core/dist/identity.js",
+      "bytes": 988,
+      "sha256": "95f3fedcb538a8052663054344334502973a49c0c924e6c1b412b08ee2bd3511"
+    },
+    {
+      "path": "packages/core/dist/imageImportProtocol.js",
+      "bytes": 8261,
+      "sha256": "109db9338866182224a688d23230ddc97815a631d0dbe658b66713e520ae206e"
+    },
+    {
+      "path": "packages/core/dist/improve.js",
+      "bytes": 3417,
+      "sha256": "3459a3c74f3462978e9117bea0bd265f8484ba8a4e3493a2e82f9acd4f63cd90"
+    },
+    {
+      "path": "packages/core/dist/index.js",
+      "bytes": 13804,
+      "sha256": "00c30292d595d3f35db0d90d1d13de1f46a9b9e1c75b8594b4d809dd24d1aba3"
+    },
+    {
+      "path": "packages/core/dist/initialComputation.js",
+      "bytes": 3630,
+      "sha256": "338319998619e8f8162a4ba23e47b25fd27bfb7c536caf76d5a04e83fd556f04"
+    },
+    {
+      "path": "packages/core/dist/initialComputationChild.js",
+      "bytes": 7908,
+      "sha256": "fb4557483caefe2c6f7da26c3268de0e9182fd68d9fcb1ec886f9f951d8c1a56"
+    },
+    {
+      "path": "packages/core/dist/initialComputationProtocol.js",
+      "bytes": 4381,
+      "sha256": "c5a1eb92dde278bb1928d1dec7c0b750f8495e3e1da08ff72903aea49dae3ac2"
+    },
+    {
+      "path": "packages/core/dist/initialExecutionDocumentation.js",
+      "bytes": 7221,
+      "sha256": "73f39aebe93f45ed0377feb2e9c34f15902f4bc59eb411c84765b2e6566b9923"
+    },
+    {
+      "path": "packages/core/dist/initialExecutionMonitoring.js",
+      "bytes": 7989,
+      "sha256": "dee5c899abbc610ec470da14bfbdd5df8ab52c944c88ecb9d43da73a49617626"
+    },
+    {
+      "path": "packages/core/dist/installationMaterializationProtocol.js",
+      "bytes": 9560,
+      "sha256": "023901076326b942cf7e93b10e066e9ea13f8a46de8fb40c8efa3169ff32115e"
+    },
+    {
+      "path": "packages/core/dist/installationPreservationProtocol.js",
+      "bytes": 13669,
+      "sha256": "8f1f88cb6d5020bd9b6bbc101efcb68db774c41dd8ed7a9ca6cf88b8a8f90b43"
+    },
+    {
+      "path": "packages/core/dist/installationRuntimeProtocol.js",
+      "bytes": 9159,
+      "sha256": "fc154994f6b49b8fa9d1b225938b82b079f5944bab7b687dd65c5dd301c24234"
+    },
+    {
+      "path": "packages/core/dist/instanceRdf.js",
+      "bytes": 26550,
+      "sha256": "17461d34a9a46a342cb39a713509f507d2ae36fda73933ba5b7f11436ee7a6e2"
+    },
+    {
+      "path": "packages/core/dist/instanceShaclDocumentation.js",
+      "bytes": 7352,
+      "sha256": "2080c528fd5c82e865829503535b3d7c79ee3ccb1d0ceb12f7641818abaa1d95"
+    },
+    {
+      "path": "packages/core/dist/instanceShaclProfile.js",
+      "bytes": 12112,
+      "sha256": "274e29b88ea65d9fe896633ec4a92cb809b349cba3abd7d662d7464cbf53d7b8"
+    },
+    {
+      "path": "packages/core/dist/instanceShaclProtocol.js",
+      "bytes": 2751,
+      "sha256": "5f9098fd57a5a7620c58d1f5c0d7a0ec9d13c4d644b616799599f40ff2810d79"
+    },
+    {
+      "path": "packages/core/dist/instanceShaclRunner.js",
+      "bytes": 3160,
+      "sha256": "45e5e61342a3fc65768730c77e8624b0f1f0726547172959738b1bc095b97be7"
+    },
+    {
+      "path": "packages/core/dist/instanceShaclWorker.js",
+      "bytes": 6285,
+      "sha256": "756ae23d1ada0f86530ba00a2dca5ffdf5396eb3f6a13c65157b2bff9bb3b50c"
+    },
+    {
+      "path": "packages/core/dist/integerLiteral.js",
+      "bytes": 1744,
+      "sha256": "531380d7c6bdca33574638a74337cbcd105b0dee1a0ec86ba42e2c4264c7119a"
+    },
+    {
+      "path": "packages/core/dist/integrationSmokeHarness.js",
+      "bytes": 12302,
+      "sha256": "67148bd4eb00ec23e9c2baafbd391829ca1f2c9f810a96c578691b90b96cf649"
+    },
+    {
+      "path": "packages/core/dist/interoperability.js",
+      "bytes": 5569,
+      "sha256": "ef9e0a34c8fa24f5286ec41d337294e717e4a3780339f460451613a245ff0a6d"
+    },
+    {
+      "path": "packages/core/dist/jobInventoryDocumentation.js",
+      "bytes": 7402,
+      "sha256": "a3f9ac836aac428b5e48457f8302f384a4ed805fc890c3fb29189ac388f67f66"
+    },
+    {
+      "path": "packages/core/dist/jobInventoryProtocol.js",
+      "bytes": 3394,
+      "sha256": "8d5eb5a24f7cfbdf9f55d2a79211870f60ea7bac94bc74310071a7386630c90a"
+    },
+    {
+      "path": "packages/core/dist/jobLifecycleRouterExtraction.js",
+      "bytes": 7965,
+      "sha256": "710887c32250ac701cdb5923114968b8cfc848c321afc6dbed7e08af9c6dbfea"
+    },
+    {
+      "path": "packages/core/dist/jobManifest.js",
+      "bytes": 1301,
+      "sha256": "94e1d034b4192f0f3a596b69e925c967f9364d26a1e01d455b73c00fd78329b2"
+    },
+    {
+      "path": "packages/core/dist/jobUploadDocumentation.js",
+      "bytes": 9710,
+      "sha256": "ffda4096fab8a838601ab5dc1df056a30d5b4992d717f25c0bc754bbfbe81f3e"
+    },
+    {
+      "path": "packages/core/dist/jobUploadProtocol.js",
+      "bytes": 4567,
+      "sha256": "cb7707895bf13e43b3985dbf0eb88c340c239014f794d5aa783b8780db36f5a9"
+    },
+    {
+      "path": "packages/core/dist/legacyArtifactAuditRouterExtraction.js",
+      "bytes": 6263,
+      "sha256": "548961ace920ce3246c4c338441276550490bc6b217175e442dbd609865be696"
+    },
+    {
+      "path": "packages/core/dist/literalColumnProfile.js",
+      "bytes": 3750,
+      "sha256": "5ede9c89ca36343bd06e8f12d7105768919766121b70a1ed936f37981ca8abab"
+    },
+    {
+      "path": "packages/core/dist/literalConstraints.js",
+      "bytes": 8033,
+      "sha256": "7abeef61279f86aa65d64861f995a39e3be5c152a6aa7592d00b1527fbaae171"
+    },
+    {
+      "path": "packages/core/dist/literalLanguage.js",
+      "bytes": 2502,
+      "sha256": "96355462dc3815836b60c9b9dcadc0ce364959d0f39c57ce32f035bb7201ecf4"
+    },
+    {
+      "path": "packages/core/dist/literalLength.js",
+      "bytes": 1174,
+      "sha256": "a5b03908012a8652fe3e6cc2e2fa400467c10a8bb145b356a39f39b3f95cfb66"
+    },
+    {
+      "path": "packages/core/dist/literalLexical.js",
+      "bytes": 2411,
+      "sha256": "784f7b6a4e40ef9e98a720d4b7fbc8b90906a5fb42d24562733ff60a8ebc2e5c"
+    },
+    {
+      "path": "packages/core/dist/literalPolicyTemplate.js",
+      "bytes": 1238,
+      "sha256": "f54b17cf8acc9db1bfd62c359cdf78d55a52f593b094e02e47b1dd7e9fb8fd55"
+    },
+    {
+      "path": "packages/core/dist/localOperationComposition.js",
+      "bytes": 2833,
+      "sha256": "acbcceaf3cb87f7b1cb3b9abbf93037cc0083eb927b10bc6a626b3e391e395ac"
+    },
+    {
+      "path": "packages/core/dist/localOperationCompositionDocumentation.js",
+      "bytes": 3440,
+      "sha256": "fbf3df21cf2ab95b62ff4e39d49c18c3362d9c53bce4a5c709e6b25f4a01ad61"
+    },
+    {
+      "path": "packages/core/dist/localOperationStop.js",
+      "bytes": 4566,
+      "sha256": "144b0f3ea8a12b85b1d96171a64371f9365d9c7a238dcfec6f27dafd702e2d80"
+    },
+    {
+      "path": "packages/core/dist/localOperationStopDocumentation.js",
+      "bytes": 2211,
+      "sha256": "5a4c33fa2685dfd950e8c24276ab448e78cbccbfb7d99e4ad52d30c3b0ebd9bb"
+    },
+    {
+      "path": "packages/core/dist/localOperations.js",
+      "bytes": 3247,
+      "sha256": "7ade8ea027de419fb9b0273673f2be9f7a5e73c76046076737d2d682d99f1482"
+    },
+    {
+      "path": "packages/core/dist/maintainabilityAudit.js",
+      "bytes": 13983,
+      "sha256": "7c0aebe02fe63c80a66770638f3b0357d826d06eb232f4396d7569d5c1473275"
+    },
+    {
+      "path": "packages/core/dist/metadata.js",
+      "bytes": 9330,
+      "sha256": "865a42f9551bc412796cbdbae7ba6ad3798c519b38f2651de2735ae9d46c2c43"
+    },
+    {
+      "path": "packages/core/dist/metadataDistributions.js",
+      "bytes": 5085,
+      "sha256": "36b972f2194c2d0ab1f8d8aea9b3b9aa9897278defd6ed518d1c2f638d61b4cd"
+    },
+    {
+      "path": "packages/core/dist/metadataLanguageDocumentation.js",
+      "bytes": 5319,
+      "sha256": "fe93388f0b9157aa7c531ead2e3343b774d69c8360d4cc7a66e4b8717e38e572"
+    },
+    {
+      "path": "packages/core/dist/metadataLanguages.js",
+      "bytes": 5873,
+      "sha256": "2109907c1f2072555820c974782dbd330ec4e9545a0d5f4f20c251d62de23d35"
+    },
+    {
+      "path": "packages/core/dist/metadataMaterialization.js",
+      "bytes": 4821,
+      "sha256": "99163cc052a25272d512c561adf156b1f97bb515df522e16460ab430ca74d731"
+    },
+    {
+      "path": "packages/core/dist/metadataStewardship.js",
+      "bytes": 8816,
+      "sha256": "e0057ef7b1cb525e20c0735cfc2f615c0b6d3990f1956a402532d965923ca8a3"
+    },
+    {
+      "path": "packages/core/dist/modelingDraftDocumentation.js",
+      "bytes": 8544,
+      "sha256": "bbab3451b03a24c9fc068919484ff1979ddfde48162f36a120ce19254c08d75f"
+    },
+    {
+      "path": "packages/core/dist/modelingDrafts.js",
+      "bytes": 10381,
+      "sha256": "d2ddfa245399dcbf33e31ddb003f94254ffa17fd6edefb03979a7cf7e0faf231"
+    },
+    {
+      "path": "packages/core/dist/modelingOverview.js",
+      "bytes": 8741,
+      "sha256": "a1e92e56f01c6f0ec001eab49411519d57c877e971cbc2e693a6701d056ebb56"
+    },
+    {
+      "path": "packages/core/dist/modelingOverviewDocumentation.js",
+      "bytes": 4987,
+      "sha256": "c90d53893e1e783cbb2ad56f55f4dbd9f7f1408bcea594aea19775c2945802fe"
+    },
+    {
+      "path": "packages/core/dist/modelingTemplateCli.js",
+      "bytes": 1183,
+      "sha256": "3856d8c219452a2a8da8b9dfdbc41a795778fda50cf8268ce6798276d8e2492d"
+    },
+    {
+      "path": "packages/core/dist/modelingTemplateInspection.js",
+      "bytes": 3330,
+      "sha256": "9c3eb6f92018b7d4bace27f619cc0e0ade9e36f65930f0a2d74a9ac3eff9aca8"
+    },
+    {
+      "path": "packages/core/dist/modelingTemplates.js",
+      "bytes": 10946,
+      "sha256": "a89c327dabd15008704b61e3fdc8c23fce747accc7b29b879964247c6a2b521c"
+    },
+    {
+      "path": "packages/core/dist/naming.js",
+      "bytes": 942,
+      "sha256": "8d37814b247bfe148a55508df7d3619edcab89d97214d577b5eac7ab73d57563"
+    },
+    {
+      "path": "packages/core/dist/nativeContinuationProtocol.js",
+      "bytes": 7398,
+      "sha256": "9472f004065adce6caf0772f528f4e09455c1eb0f6be0f18bf196cb088d19d52"
+    },
+    {
+      "path": "packages/core/dist/nativeInstallationProtocol.js",
+      "bytes": 6116,
+      "sha256": "d84eed61d497416b08a42200b6066f604a881c27c90f118faccc7b0aded2e721"
+    },
+    {
+      "path": "packages/core/dist/nativeReplacementProtocol.js",
+      "bytes": 10944,
+      "sha256": "d03aa802f9d41603e3b8d67b469dcd66ec802e4b54361ef4ebb00f2b3ed03c08"
+    },
+    {
+      "path": "packages/core/dist/nativeRuntimeProtocol.js",
+      "bytes": 10489,
+      "sha256": "a489ca7b6cfe53d119d7ec043f48707603988ba0b962fe12878aee0091d4d3ac"
+    },
+    {
+      "path": "packages/core/dist/nativeServiceProtocol.js",
+      "bytes": 5145,
+      "sha256": "844d65abece3e2fdc45d041ab1ebc9065805b54204d45634301b3b4af630077d"
+    },
+    {
+      "path": "packages/core/dist/nativeStartProtocol.js",
+      "bytes": 9559,
+      "sha256": "2b3cbe09dc73387b2ceee068ada9f2f1772a5ed4fe860470a1a7d77723d39c3c"
+    },
+    {
+      "path": "packages/core/dist/neo4jConfiguredHarness.js",
+      "bytes": 6605,
+      "sha256": "1b3609323eec203170a26e9056d4b1b525ac900abcc5b5df0c5d987087bb2420"
+    },
+    {
+      "path": "packages/core/dist/neo4jGraph.js",
+      "bytes": 10850,
+      "sha256": "c777668730c73e28b38a0a99aa446e2e8e25a054330113a6013c314d253e3209"
+    },
+    {
+      "path": "packages/core/dist/nestedPresence.js",
+      "bytes": 6100,
+      "sha256": "979f4162cfeb1d29ed5c188cdf5e0ec0ea006cf865f8de3ec85188fe4fff160a"
+    },
+    {
+      "path": "packages/core/dist/nestedPresenceCondition.js",
+      "bytes": 1665,
+      "sha256": "65d08d4b6cbea8c8ba654b0c390079ce227ced2c476adee792618f779e5ea15a"
+    },
+    {
+      "path": "packages/core/dist/nestedPresenceExpression.js",
+      "bytes": 4770,
+      "sha256": "23052239752804c5e8c20ba29507e49baf96b35a8601a74531b2ca3e3037b33c"
+    },
+    {
+      "path": "packages/core/dist/nestedPresenceRow.js",
+      "bytes": 3677,
+      "sha256": "50e2aa390eaff3606501e2a4636bb38b392a0d5beae01e7de3fffea8bb066a98"
+    },
+    {
+      "path": "packages/core/dist/nestedRelationDefinition.js",
+      "bytes": 3697,
+      "sha256": "523feabbcda32d6982e090f4b0dac2eab9cf2512627bcf231d0aa51f1611804e"
+    },
+    {
+      "path": "packages/core/dist/nestedRelationTemplate.js",
+      "bytes": 3781,
+      "sha256": "fcc67466bf7f811321e5a8e2357d142755c327c58525a3135c20ce9532ae3748"
+    },
+    {
+      "path": "packages/core/dist/nestedRelations.js",
+      "bytes": 11506,
+      "sha256": "d412c690f2dbc3a14752fdcb5f69b8484a7d19db6c4a66715eb725f8eba7bb35"
+    },
+    {
+      "path": "packages/core/dist/nestedResourceDefinition.js",
+      "bytes": 4518,
+      "sha256": "49e44fdc87ccce4d8e228f9aefc8fc08c0845d4f511e3bfd6201c3acf3578993"
+    },
+    {
+      "path": "packages/core/dist/nestedResourceHierarchy.js",
+      "bytes": 2049,
+      "sha256": "b7db79532c2eb0c991a288bc9ea6f837e3550196229232813f67ec2eeaf679e7"
+    },
+    {
+      "path": "packages/core/dist/nestedResourceTarget.js",
+      "bytes": 10957,
+      "sha256": "a4bcada760072b69ce8b9fc4bb35982da002820762793dc84ebffb8c9486853e"
+    },
+    {
+      "path": "packages/core/dist/nestedResourceTemplate.js",
+      "bytes": 2033,
+      "sha256": "6e3af3cae5ac6f2bb2855bd92581e242000313f7dbc0544120522c291d1ed48e"
+    },
+    {
+      "path": "packages/core/dist/nestedResources.js",
+      "bytes": 15018,
+      "sha256": "e92a48856aa40839f195a593fd9d46f0c8f423577eeb1f47f564269d2357bb48"
+    },
+    {
+      "path": "packages/core/dist/nodeRuntimeProtocol.js",
+      "bytes": 9229,
+      "sha256": "41e7f266c7afce80bc289ffaaff02ede8ae106f9832cdcd6face0e2c44ecd8d7"
+    },
+    {
+      "path": "packages/core/dist/numericRange.js",
+      "bytes": 3526,
+      "sha256": "6af62e18410f74c135c98b94dcb2b89343a5440129b47c9b0f1a2b29f7624442"
+    },
+    {
+      "path": "packages/core/dist/objectStorage.js",
+      "bytes": 4028,
+      "sha256": "568a6022dbc9abc71ed27ca917281acd60a7513aedf5fe3553304e6eb39143da"
+    },
+    {
+      "path": "packages/core/dist/observability.js",
+      "bytes": 7763,
+      "sha256": "8609a7a4a28fe1959245673fddc3b2e04b4829f3181e4001ae98ff9cdc8886d9"
+    },
+    {
+      "path": "packages/core/dist/ontologyApplicability.js",
+      "bytes": 12306,
+      "sha256": "efed910f3b422b8632a17b895b4b858d2d288cec788d3f42074b0a639dcc040f"
+    },
+    {
+      "path": "packages/core/dist/ontologyBundle.js",
+      "bytes": 9326,
+      "sha256": "4882ccca97f54ca13cd82ebf23d8d98103eaeb2d5f8b2d83474fef41b5ce980c"
+    },
+    {
+      "path": "packages/core/dist/ontologyBundleProtocol.js",
+      "bytes": 2637,
+      "sha256": "a37a38f39f9e56a9ee3ea0fa4d2f9e77c67f501236509ab83ddbb7f5b73c28f2"
+    },
+    {
+      "path": "packages/core/dist/ontologyDisjointness.js",
+      "bytes": 5934,
+      "sha256": "6bef399ea16703fea99910c3dd80eaa9f6530c83b01c36d56f141e464e87b5fa"
+    },
+    {
+      "path": "packages/core/dist/ontologyEquivalence.js",
+      "bytes": 1798,
+      "sha256": "d2c555fa2fa53a4fc6a955ecf7d66632c67c13827152acba22d0fe95d031f8e5"
+    },
+    {
+      "path": "packages/core/dist/ontologyHierarchy.js",
+      "bytes": 7664,
+      "sha256": "80c710decb2376f949d66010a04d4b26897dd337a2213b95856648ba64a5e1fe"
+    },
+    {
+      "path": "packages/core/dist/ontologyInspection.js",
+      "bytes": 10743,
+      "sha256": "d528e708821ddaf937724e053242d9f5dcc1481360e7ce562629cbf1d11bdae9"
+    },
+    {
+      "path": "packages/core/dist/ontologySourceDocumentation.js",
+      "bytes": 4459,
+      "sha256": "dc858dce1f7e23c012bfe5c1f096d9f73007ca2706041589d9616e30fe77d516"
+    },
+    {
+      "path": "packages/core/dist/openApiDocumentation.js",
+      "bytes": 177184,
+      "sha256": "704b87c69884056b2766b3468f554050a526faaefffdb71a1e7c51ccf2157c7b"
+    },
+    {
+      "path": "packages/core/dist/operatorActionCommandPalette.js",
+      "bytes": 9054,
+      "sha256": "95031d25cae5494fbcdc3864d1d55d3f6bd869058e5648a24ec2a53c5cee50df"
+    },
+    {
+      "path": "packages/core/dist/operatorActionHistoryTracking.js",
+      "bytes": 5597,
+      "sha256": "b25915a1526fade397d50a770765bb6ceb63fcca0859fb946d4f13874e2a3575"
+    },
+    {
+      "path": "packages/core/dist/operatorConsole.js",
+      "bytes": 7323,
+      "sha256": "102c672c2b113792fa7bed2b6986b9ebf95ba3863ba98d37f858be7db4feedb3"
+    },
+    {
+      "path": "packages/core/dist/opsRouterExtraction.js",
+      "bytes": 7053,
+      "sha256": "7a8e3ac0dd382374809a3802a0de8735ffd1544e686b8c4d40cc872d37d01700"
+    },
+    {
+      "path": "packages/core/dist/orchestration.js",
+      "bytes": 8613,
+      "sha256": "21ccb76f3600e58f236735de170946a536a5bc178df77be30e88b68d61f1f7b3"
+    },
+    {
+      "path": "packages/core/dist/orchestrationOverviewRouterExtraction.js",
+      "bytes": 5805,
+      "sha256": "f559e706e8f6f07735b1fb4972f00c160b0159decad47f02c8b6cc4651b72087"
+    },
+    {
+      "path": "packages/core/dist/ownedComputation.js",
+      "bytes": 13524,
+      "sha256": "d70f21b435e0378e100722d824fe558028b57020d6fd6f03209ede78801e0fc4"
+    },
+    {
+      "path": "packages/core/dist/ownedComputationProtocol.js",
+      "bytes": 583,
+      "sha256": "6c2c53bc6117280dd9d9b687b5d7cc893ff85047e2bdcc33104eb09391102db2"
+    },
+    {
+      "path": "packages/core/dist/packageRefresh.js",
+      "bytes": 7945,
+      "sha256": "efbe500842395757cede3c5d5d41b1dc3b18e7586a49727a2837c911364206a4"
+    },
+    {
+      "path": "packages/core/dist/persistence.js",
+      "bytes": 69300,
+      "sha256": "494ce95295ad82d161bcc9edde9f1341e353b449f07468f3a7ee8f3d304318e7"
+    },
+    {
+      "path": "packages/core/dist/pilotBaselineComparison.js",
+      "bytes": 7343,
+      "sha256": "128a20c207dee64aeeb50c960135464be684eaf242f76ff981a66bcaa88bb736"
+    },
+    {
+      "path": "packages/core/dist/pilotCameraReadyPackage.js",
+      "bytes": 7972,
+      "sha256": "31c70f1cc9c25ab6b8679969bdf4fd0aea4d6a9f8cc59b10618a2c77f6405933"
+    },
+    {
+      "path": "packages/core/dist/pilotConferenceSubmissionPackage.js",
+      "bytes": 7621,
+      "sha256": "66e012168f04faaade49a45928ba0e881de16a67147418df8b44f5a3548def51"
+    },
+    {
+      "path": "packages/core/dist/pilotDatasetExecution.js",
+      "bytes": 6759,
+      "sha256": "e286128654ac116c345a9d11e1f672640edcd7ba65004712e8faca14b07170cc"
+    },
+    {
+      "path": "packages/core/dist/pilotDeploymentPack.js",
+      "bytes": 6564,
+      "sha256": "816d21071dd9262aa87e919a2bf1f9c99845a604da3ab92aab3c836ced42005d"
+    },
+    {
+      "path": "packages/core/dist/pilotDoiDepositPackage.js",
+      "bytes": 7828,
+      "sha256": "7826800c1fd2087f9d124bf04cdc6ab5931aa2192bec40592d6223b935102184"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalAnalysisPackage.js",
+      "bytes": 9511,
+      "sha256": "342a924ddabcc47c0a238da4c49cef665efcfdaff071c2c93d94670e54d1c365"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalCameraReadyPackage.js",
+      "bytes": 10510,
+      "sha256": "f453b71a5de264804cef4e78c5eb2fd009f791ab8c9bf5fdec1e8e392aed6dd3"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalDataAvailabilityPackage.js",
+      "bytes": 10431,
+      "sha256": "a6e3487fc611544857f5f17c163842870f3c4387fb9b5feb1e72f173c12f29ca"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalDataPublicationPackage.js",
+      "bytes": 10851,
+      "sha256": "28eb84468f196191e87c4fd090e90595372338fe45ecac8149a8d73b303bb4e9"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalFinalSubmissionArchivePackage.js",
+      "bytes": 11032,
+      "sha256": "682aaa850a58751bc0d7fc8ca8e506946b8a3b2acd4aaa31ee7b494abad28bae"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalImpactEvidencePackage.js",
+      "bytes": 10195,
+      "sha256": "104627774da97551d26cba0c56c5f0e61d628a3f5d981611c7c281e6e6477d4f"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalImpactReportPackage.js",
+      "bytes": 9819,
+      "sha256": "455267edf7a68b42321174bae15b55970f1a8487329becfa9a65830e5758b1d5"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalLongTermStewardshipPackage.js",
+      "bytes": 11457,
+      "sha256": "f6c1b7c9c0edd97360b0e08486507618a4838cb61f1560fd7a1bad3b4ed5ae19"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalManuscriptIntegrationPackage.js",
+      "bytes": 10919,
+      "sha256": "75ab44d49d3b48b218af2023c60e046a495964c403d95359b60a1f80c6e43ca3"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalPostPublicationMonitoringPackage.js",
+      "bytes": 11866,
+      "sha256": "4df82bc4afb7f0cfb67040c5a15072d9aa77d8144a3dee5d2b7e5ede4f501c3d"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalPublicationReleasePackage.js",
+      "bytes": 10867,
+      "sha256": "5bb7ea3f6058b0506ef9ac0e5ae49f15f6c183c9fb0d82103d2d099f1e1fbd73"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalRepositoryDepositPackage.js",
+      "bytes": 10144,
+      "sha256": "62b519f49fb6b9fdef378066277cf6c781ab4ba464c8141e4cfd46660d73534d"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalResultsComputationPackage.js",
+      "bytes": 9385,
+      "sha256": "d003e8025401bfd272a64dfef82126d3358ca01527b1972e4f06950fcccd4a4e"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalResultsReportingPackage.js",
+      "bytes": 10024,
+      "sha256": "75dd8a7c90a480dfda12f4a4004243429b150b53b645198306a34c9f2605d08c"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalReviewResponsePackage.js",
+      "bytes": 10619,
+      "sha256": "d2fdd0094bc10019bd5db720a5fc2a2f7eeffdb7dd443ed9bd76a6ef5697d58b"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalStudyExecutionPackage.js",
+      "bytes": 9706,
+      "sha256": "b73a90fdd7002f2c6aff7624bb0fdcf1026c1f39d50892c5918d20322bb51471"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalSubmissionReadinessPackage.js",
+      "bytes": 11241,
+      "sha256": "74edb59d6ee537ed66a51a99c9ac559f407e326955c7d83bdd694051e7f83179"
+    },
+    {
+      "path": "packages/core/dist/pilotEmpiricalSynthesis.js",
+      "bytes": 7872,
+      "sha256": "fe57f2a09825a609197ddc7ca3cb36f89353102c1a096fad91f46bcf2644dae4"
+    },
+    {
+      "path": "packages/core/dist/pilotEvaluationMetrics.js",
+      "bytes": 6510,
+      "sha256": "2bceb6d22fd04d706272720001915f2ebcce52357d0cd92bb1aa07e6ccddf056"
+    },
+    {
+      "path": "packages/core/dist/pilotFindingsReport.js",
+      "bytes": 6342,
+      "sha256": "61ded0b6f2e1474d68d143ac829509c2e0458e11c45dfa1d75a2958e067de7ff"
+    },
+    {
+      "path": "packages/core/dist/pilotGovernanceHandoverPackage.js",
+      "bytes": 8436,
+      "sha256": "83eb5ae984e8991fbbce7daf89f9ed8117478da9091a3b9d609b7e41d8524b3e"
+    },
+    {
+      "path": "packages/core/dist/pilotMaintenancePackage.js",
+      "bytes": 7922,
+      "sha256": "386ddfcbb0fde310e1c8cab6730f44a8f3fd63ea3ed99dcba308ee39f6a52120"
+    },
+    {
+      "path": "packages/core/dist/pilotManuscriptPackage.js",
+      "bytes": 7173,
+      "sha256": "1fc1ef8939bb2b32c6b231c7dd28f05f36cdaf18f065dddf29586880d5d9df5b"
+    },
+    {
+      "path": "packages/core/dist/pilotObservationAnalysis.js",
+      "bytes": 6619,
+      "sha256": "1263e93e582f2218750e0ac09f1dad76a7f02c09d4a6c1e3aa09ea425e5485b3"
+    },
+    {
+      "path": "packages/core/dist/pilotOperationalLaunchPackage.js",
+      "bytes": 7933,
+      "sha256": "4e299a7e0c052b80333422ab69845db14eca97c8ad24482792e942e923861ec1"
+    },
+    {
+      "path": "packages/core/dist/pilotParticipantFeedback.js",
+      "bytes": 7214,
+      "sha256": "0c1b742ce9428645b60438ad4cfb98bf659eb8d76f223f0fbbdff0894ede8038"
+    },
+    {
+      "path": "packages/core/dist/pilotPreservationPackage.js",
+      "bytes": 7489,
+      "sha256": "9364d111a647d5dffc2744aa640d5fc81bfafdf8d53823943f4bd07c15972b21"
+    },
+    {
+      "path": "packages/core/dist/pilotReadinessGate.js",
+      "bytes": 6201,
+      "sha256": "2fb89b50d05c9e639447d0e893c370fdbbba78b5ddaf03bacb3fd66a7778aa00"
+    },
+    {
+      "path": "packages/core/dist/pilotRehearsalExecution.js",
+      "bytes": 6896,
+      "sha256": "bfaddf408a08fe94a0141b71c363735edc7a5aa7cab93f02fe574679134d5b71"
+    },
+    {
+      "path": "packages/core/dist/pilotRehearsalPack.js",
+      "bytes": 6800,
+      "sha256": "447dc6cbf582e895a61fe9dd5003f0106b0aa1466671190784aac19926a9409f"
+    },
+    {
+      "path": "packages/core/dist/pilotReleaseArchivePackage.js",
+      "bytes": 7138,
+      "sha256": "cc0b7cba72eb8b0001d50d1655e500008b50039fbfe477dc40584b47e97f335a"
+    },
+    {
+      "path": "packages/core/dist/pilotRepositoryReleasePackage.js",
+      "bytes": 8305,
+      "sha256": "eb8cf56320049bd94dfdb184b337e631bc2210eff42ebde32f6f75e7c1b81af8"
+    },
+    {
+      "path": "packages/core/dist/pilotResearchWritingPackage.js",
+      "bytes": 8672,
+      "sha256": "8bd20eebd0f6d15737ee17f57b7a3c8581958f1514ac83ef9221b9003718f1a6"
+    },
+    {
+      "path": "packages/core/dist/pilotStewardshipReviewPackage.js",
+      "bytes": 7662,
+      "sha256": "29682fe84feb79aa6e19ab1c9cd1069549d58f3690bd5e62fe017ea9760239c0"
+    },
+    {
+      "path": "packages/core/dist/pilotStudyDossier.js",
+      "bytes": 7650,
+      "sha256": "e303ecc0992c1c62f12249eab27ee6e6658eab5417d617ef81f2e3fa43815f0b"
+    },
+    {
+      "path": "packages/core/dist/pilotSystemConsolidationPackage.js",
+      "bytes": 10125,
+      "sha256": "dae0618de9a7fa2cdb0935b046ee9d2facb6c9a038cddebcd5d092d846b6679e"
+    },
+    {
+      "path": "packages/core/dist/pipeline.js",
+      "bytes": 7984,
+      "sha256": "8ae75e346f060d32aca6b85219b7a7b8f77207ec342a5cf04acd1a0420a6e1e2"
+    },
+    {
+      "path": "packages/core/dist/pipeline/artifactWrites.js",
+      "bytes": 3693,
+      "sha256": "4a29332e68b2a8a753c7086aeb83e35d43fbc9ef8c5c97012c6705c8fc729731"
+    },
+    {
+      "path": "packages/core/dist/pipeline/checkpointFiles.js",
+      "bytes": 3768,
+      "sha256": "1f1d33a028b31e7c71fe8131e6ebc084f0f8b1f5d2124f9d1c1cc14a95ca1bdb"
+    },
+    {
+      "path": "packages/core/dist/pipeline/completion.js",
+      "bytes": 17194,
+      "sha256": "effe8e91029b83da9f5fc9f0d610575c3b7edf76667e442103470edb82739590"
+    },
+    {
+      "path": "packages/core/dist/pipeline/evidenceWrites.js",
+      "bytes": 862,
+      "sha256": "05887557ae862b5ee4a5241a82c5efdc5a16f145411dd364f4600ba70341404b"
+    },
+    {
+      "path": "packages/core/dist/pipeline/review.js",
+      "bytes": 1370,
+      "sha256": "c999ef43ff08956963884320e1ef446990a9650a931417b9f91fd8c34e19639f"
+    },
+    {
+      "path": "packages/core/dist/pipeline/writers/architecture.js",
+      "bytes": 178690,
+      "sha256": "2b975652699f7a690e5f803fe6dfb0f593724b4e02269265d14de2d14a83f146"
+    },
+    {
+      "path": "packages/core/dist/pipeline/writers/core.js",
+      "bytes": 2540,
+      "sha256": "700316cf4660772507ab496e5e0178cd863991024917c8121a9d08ea464c3362"
+    },
+    {
+      "path": "packages/core/dist/pipeline/writers/governance.js",
+      "bytes": 22032,
+      "sha256": "b4562debcb805d9b6c4ae9cb0c581da3ff32e165892d0e57e0e93f31c1960a38"
+    },
+    {
+      "path": "packages/core/dist/pipeline/writers/integrationDistribution.js",
+      "bytes": 13334,
+      "sha256": "36e30a8be2241441064fcdb09c6d8af0015b7c656eadbbb22439f9a081102116"
+    },
+    {
+      "path": "packages/core/dist/pipeline/writers/privacyRelease.js",
+      "bytes": 17639,
+      "sha256": "a1e073dd465bbe55dc06e943787c0091b437f11651a2ffc4d99a60f61a06cd8c"
+    },
+    {
+      "path": "packages/core/dist/pipeline/writers/researchOrchestration.js",
+      "bytes": 22016,
+      "sha256": "d06a0d8dafe7725a34c1c065d40113c58917a17f973a812b1e9cea49126314fb"
+    },
+    {
+      "path": "packages/core/dist/pipeline/writers/workbenchOperations.js",
+      "bytes": 25039,
+      "sha256": "f4e5e5cdfd6125c5c213d2c70b64bfcb85d5ec7951a19a3dd188dfc48cf12ad5"
+    },
+    {
+      "path": "packages/core/dist/pipelineArtifactProgress.js",
+      "bytes": 1453,
+      "sha256": "89953a9cdd0f84f02c78de56ef2fb2f4dc2b4b0a858a720a9042ae0ae3f705e6"
+    },
+    {
+      "path": "packages/core/dist/pipelineFinalization.js",
+      "bytes": 20540,
+      "sha256": "0f96f1299c83d7a8b5b76fc6dcb68c06e7fe08a045e16761305214049ce5e778"
+    },
+    {
+      "path": "packages/core/dist/portalRecordCli.js",
+      "bytes": 1473,
+      "sha256": "a862bc5682c244a5b7596498baabffa5c0fc58cb8bb147cce502a4ab743ef90e"
+    },
+    {
+      "path": "packages/core/dist/portalRecordDocumentation.js",
+      "bytes": 7398,
+      "sha256": "a230a4177e9e8f2e8a99aaad5ceb163c8fa85e256bb181c4aa6440409e00f5f6"
+    },
+    {
+      "path": "packages/core/dist/portalRecordInspection.js",
+      "bytes": 2792,
+      "sha256": "5749346ede42008fd2c928f62101a2724dd1a04a8fee4d0b9545020bc2602e95"
+    },
+    {
+      "path": "packages/core/dist/portalRecordTargets.js",
+      "bytes": 8871,
+      "sha256": "8943c70ac647fc97f8d827b231039e9f29df8afc0588d295e443278bf6537cf9"
+    },
+    {
+      "path": "packages/core/dist/portalStatus.js",
+      "bytes": 7202,
+      "sha256": "28759edc6cec7e826a24851aea9a0ae61a864c890e1561498b6cbd6e34b927ba"
+    },
+    {
+      "path": "packages/core/dist/portalStatusDocumentation.js",
+      "bytes": 4775,
+      "sha256": "d97df872afef31cbb15eafe91903ccdd4b3a611a86e93637b249843dc449f3b7"
+    },
+    {
+      "path": "packages/core/dist/portalTargets.js",
+      "bytes": 7660,
+      "sha256": "d5aef0695377976695dde7c03817df539df71e55582894ddd9a22e5d2a3e8bff"
+    },
+    {
+      "path": "packages/core/dist/portalTargetsDocumentation.js",
+      "bytes": 6148,
+      "sha256": "d9f8a095fe578206d4bf946ebf7dcacf9e6c856af0d2b21e770e91e7bffa9413"
+    },
+    {
+      "path": "packages/core/dist/precheck.js",
+      "bytes": 770,
+      "sha256": "dc4ced65535e6ecc1212e5923e01ef9d2081543945d7da4631608511b80ded74"
+    },
+    {
+      "path": "packages/core/dist/preparationDocumentation.js",
+      "bytes": 2165,
+      "sha256": "2bd6f8e5410c1c13ad67781ebb213b598a6e143b4309354e5217805018121570"
+    },
+    {
+      "path": "packages/core/dist/preparationProtocol.js",
+      "bytes": 2000,
+      "sha256": "fecb1399343eb7aa1a3607b1539037bb8d8df42851119f51d3325ed601054dd3"
+    },
+    {
+      "path": "packages/core/dist/previewArtifactAccessRouterExtraction.js",
+      "bytes": 7110,
+      "sha256": "6acfb9e86b3de685813320b612c2d8a33c59f3b4e011a01cf7b0722ae156faa7"
+    },
+    {
+      "path": "packages/core/dist/privacy.js",
+      "bytes": 7413,
+      "sha256": "c0200219c2f060c69ac755d61904b036827b07e3c12e523d643d004aa358fba1"
+    },
+    {
+      "path": "packages/core/dist/privacyAwareReleaseCandidate.js",
+      "bytes": 8696,
+      "sha256": "b42446948030438d93befea1f82a182a0f693811cd68df9b9f3a71b258f29ac3"
+    },
+    {
+      "path": "packages/core/dist/privacyPublicationGate.js",
+      "bytes": 11839,
+      "sha256": "4db25e7c74d9f99114e20592f058d937315a73151cca4842dd8530f663a939be"
+    },
+    {
+      "path": "packages/core/dist/privacyValidationRouterExtraction.js",
+      "bytes": 9118,
+      "sha256": "f4cc5efa501c132ff0d3e22b41531cc0e34f5e011770e5fa54132466959f69f4"
+    },
+    {
+      "path": "packages/core/dist/processEventCollectionDocumentation.js",
+      "bytes": 8263,
+      "sha256": "801fd112d1beaf96fc80310cf9ebf4b45140c1908ad3b7e6cd4e082d659bc733"
+    },
+    {
+      "path": "packages/core/dist/processEventCollections.js",
+      "bytes": 8856,
+      "sha256": "54cf309ba840f8a014a370525f61c74f4e6a702d741b67f95c57dde417d330a2"
+    },
+    {
+      "path": "packages/core/dist/productionOps.js",
+      "bytes": 9151,
+      "sha256": "6443885ed02038a7e550d857462c0a4c14477d54e087e44dea887faf53c4f423"
+    },
+    {
+      "path": "packages/core/dist/productionSecurityHardening.js",
+      "bytes": 11426,
+      "sha256": "0349f6bd2684434c70b3045979351f75d021c5821f7e59bcac824d749932cdab"
+    },
+    {
+      "path": "packages/core/dist/profiling.js",
+      "bytes": 2224,
+      "sha256": "d6c5dc2592490a992749aa5cbc9c19d773416163e518409840e8c6450974fc70"
+    },
+    {
+      "path": "packages/core/dist/propertyNameRanking.js",
+      "bytes": 4661,
+      "sha256": "520e604e102f00b115fc5f414a3e8ecb1c7cda816d2e3156b7f31d4a70c38ce2"
+    },
+    {
+      "path": "packages/core/dist/propertyRankingDocumentation.js",
+      "bytes": 6592,
+      "sha256": "acc6d3204ca562e4f95cfbc89ebaf74d7b52fb29ff696c64a79e74e6062f1203"
+    },
+    {
+      "path": "packages/core/dist/propertyRankingProtocol.js",
+      "bytes": 6890,
+      "sha256": "ff4ef3e698bdf58eb49b094c94a204ca651af487bf00ebb9533f7b60265eb234"
+    },
+    {
+      "path": "packages/core/dist/provenance.js",
+      "bytes": 4382,
+      "sha256": "94b4a04d6f4a881eac1b1788e1b6b1a705ee887693f3fef156a342fef9e12627"
+    },
+    {
+      "path": "packages/core/dist/publicDistribution.js",
+      "bytes": 5057,
+      "sha256": "6a8dfae099e68e0393fc40a6690c19d22f7c4434256d14968bb853233fe95234"
+    },
+    {
+      "path": "packages/core/dist/publicDistributionDocumentation.js",
+      "bytes": 3623,
+      "sha256": "cd91eb7fed5a0a7b81e46a4b0b576bd5d56085c8fe9e48e328cb25263956f940"
+    },
+    {
+      "path": "packages/core/dist/publicDistributionObservation.js",
+      "bytes": 6327,
+      "sha256": "cd67a77e02053ecba025f5c9136026abcf60b2e115069cf13f18a926272a1d57"
+    },
+    {
+      "path": "packages/core/dist/publicDistributionObservationDocumentation.js",
+      "bytes": 4224,
+      "sha256": "625a0c590997d4d34198080c620f36c71b467b2a5787207380f6e3e339a8ded5"
+    },
+    {
+      "path": "packages/core/dist/publicRdfDistribution.js",
+      "bytes": 5083,
+      "sha256": "51a2eec826f5ace026bdf346000896ea49473b97514485065856f8b3895f9673"
+    },
+    {
+      "path": "packages/core/dist/publicRdfDistributionDocumentation.js",
+      "bytes": 3588,
+      "sha256": "fde3b07cea60f308da5bc3661d63740c5393312a0e1060154b8c0623e760f36f"
+    },
+    {
+      "path": "packages/core/dist/publicReleaseBundle.js",
+      "bytes": 6897,
+      "sha256": "8a2827270ebdef7907a20fbe7987a11a64cbbd9e56d7c56489dbf37250364a90"
+    },
+    {
+      "path": "packages/core/dist/publication.js",
+      "bytes": 8525,
+      "sha256": "ac5e22a32b51aff15888181e4b9df950551049899bf4a9e879be775eafb724cb"
+    },
+    {
+      "path": "packages/core/dist/publicationBundle.js",
+      "bytes": 5956,
+      "sha256": "9a97f589420f5c1372b14cd300a8d302f6e81369dcb579284aebbdd0ef939e84"
+    },
+    {
+      "path": "packages/core/dist/publicationHandoff.js",
+      "bytes": 10795,
+      "sha256": "b475ed5e88c468e6ea3c73cd24e6153775ef8e89ddff767d974c68201216dc27"
+    },
+    {
+      "path": "packages/core/dist/publicationHandoffDocumentation.js",
+      "bytes": 6986,
+      "sha256": "2fb5fdb719a0b8dcb4d009a6a6847648dbe419160a49499a9d807587e27918c4"
+    },
+    {
+      "path": "packages/core/dist/publicationPackageRouterExtraction.js",
+      "bytes": 8874,
+      "sha256": "c43f99fac2d3ac8ad7bfeca25c19e7ccdf9e58847fa80ccc9b9f46dd4b322331"
+    },
+    {
+      "path": "packages/core/dist/publicationWorkflow.js",
+      "bytes": 58,
+      "sha256": "700a1a9ecfd142e67d696d90b00ff0647cbee531f582f1b9d1c7ebf086d7c53b"
+    },
+    {
+      "path": "packages/core/dist/publishability.js",
+      "bytes": 5820,
+      "sha256": "a8c33e0d8cd9beab04de3add90d3b62a1960b0e5bcccc2998ed16db1af05845c"
+    },
+    {
+      "path": "packages/core/dist/quality.js",
+      "bytes": 5835,
+      "sha256": "fed07895b73a3ab639f4576af90258a7136750b348f85b183233471c7d5776b4"
+    },
+    {
+      "path": "packages/core/dist/rdf.js",
+      "bytes": 1849,
+      "sha256": "96354da4f5c4479b7515cd9878238c9e583c026411f5e53320277467031b93f9"
+    },
+    {
+      "path": "packages/core/dist/rdfCollection.js",
+      "bytes": 10258,
+      "sha256": "40f0101cbd3c152cd229202eb6a91f9bff3311f70fdbe759a4301686708a4063"
+    },
+    {
+      "path": "packages/core/dist/rdfCollectionCli.js",
+      "bytes": 1688,
+      "sha256": "61a55f2835c468a5485b0306fd10b6be5fda6b971340b05337d0b7e00fc9658b"
+    },
+    {
+      "path": "packages/core/dist/rdfCollectionContract.js",
+      "bytes": 8722,
+      "sha256": "5962c4f80efed1fe6f8c8aa84df17af840266829f1b44a653b8c02731ababa52"
+    },
+    {
+      "path": "packages/core/dist/rdfCollectionDocumentation.js",
+      "bytes": 4202,
+      "sha256": "85ffb8db36354cc2693efd0cc76abbb1a634f258a9c46d6726f51cf17a1f94db"
+    },
+    {
+      "path": "packages/core/dist/rdfCollectionRetention.js",
+      "bytes": 7549,
+      "sha256": "10a5a37b2c6967450537b8455e2db67065f5a91b0613fbae9eefd8410006dc08"
+    },
+    {
+      "path": "packages/core/dist/rdfCollectionRetentionDocumentation.js",
+      "bytes": 5159,
+      "sha256": "5a30ad82b5e85d01fc9e65d3cf4f83dce76de9a88eef5f5c55f13fb1b24c19b4"
+    },
+    {
+      "path": "packages/core/dist/rdfStore.js",
+      "bytes": 4423,
+      "sha256": "7d9b6dcb50920a23ab2ed9f83c7ec0ecb5ff86ac70f6e470bf4e9806763be5e5"
+    },
+    {
+      "path": "packages/core/dist/readinessArtifactRouterExtraction.js",
+      "bytes": 33873,
+      "sha256": "9615189d6a0ba1c88602c57e9e5561b7e00c8d363d90482ad563da7d6e1a84cb"
+    },
+    {
+      "path": "packages/core/dist/redactionWorkflow.js",
+      "bytes": 7089,
+      "sha256": "07e70a89743c92a73d0d95f4200f4c0a6c3942fcb81c650ec40512ef395b4491"
+    },
+    {
+      "path": "packages/core/dist/refactoringExecution.js",
+      "bytes": 13027,
+      "sha256": "bf275414b40c9885287ebab1423b2a8115ac37f7b5ba28cd6a0ce7fd3c9e2846"
+    },
+    {
+      "path": "packages/core/dist/referenceCycles.js",
+      "bytes": 2041,
+      "sha256": "3fa5c6b1d5bb362287fae52b3e1400a3ae02de1e904df1c8849ab2e3cc98ac70"
+    },
+    {
+      "path": "packages/core/dist/referenceValues.js",
+      "bytes": 4315,
+      "sha256": "967d57575393ae7ff83e4d943a50cb573aa8c3e80dc2f0fb46c04fbb4281012c"
+    },
+    {
+      "path": "packages/core/dist/releaseFreeze.js",
+      "bytes": 6839,
+      "sha256": "6350da068ff24ade1b6e7ae51175904ba90ce8af171860623eba34cd07cffd92"
+    },
+    {
+      "path": "packages/core/dist/releaseManagement.js",
+      "bytes": 8526,
+      "sha256": "417ee2889c42310d5c2dfa84d9e2dd83814649fd028d636ab2f15cd207edfd04"
+    },
+    {
+      "path": "packages/core/dist/report.js",
+      "bytes": 8468,
+      "sha256": "77af36aedc767b36ebbe31f390c20a6bc47ab66c4da6cea1a7099417c0b83709"
+    },
+    {
+      "path": "packages/core/dist/reportContract.js",
+      "bytes": 139,
+      "sha256": "4e8b5da9776776fd52c1581cc336787d9e5ae8bf1d24e2360a7b18e0e8cc951b"
+    },
+    {
+      "path": "packages/core/dist/reproducibility.js",
+      "bytes": 1802,
+      "sha256": "546f1b39ed3fa872333ff3f8a0c020b34883a83620292023fbd5e1d4f3dca54f"
+    },
+    {
+      "path": "packages/core/dist/researchCoreArchitectureFreezePackage.js",
+      "bytes": 11802,
+      "sha256": "5e0aa77d991d169b399f6b4a0558ad3c478de7d945f32f9626d035f1246cfcb2"
+    },
+    {
+      "path": "packages/core/dist/researchCoreAuditReportPackage.js",
+      "bytes": 9516,
+      "sha256": "76b106a64789f3129528b1a977863de8995dd8c22c583d0b96ec52529c360e6a"
+    },
+    {
+      "path": "packages/core/dist/researchCoreDistributionPackage.js",
+      "bytes": 10237,
+      "sha256": "441b1898f5b8e4f76ddc0631817aed90c4dd0fee3647249a136a5d2da739a107"
+    },
+    {
+      "path": "packages/core/dist/researchCoreExtractionPackage.js",
+      "bytes": 10264,
+      "sha256": "e52e5686a76d9c3e945a951f17a7115cc6b264413479031d8ab3eba110f1ceee"
+    },
+    {
+      "path": "packages/core/dist/researchCoreFinalReviewPackage.js",
+      "bytes": 9307,
+      "sha256": "618ec59ba82b2727e35ae1b23c2bf471628308a3814c739d0ffe4a18ff2310f9"
+    },
+    {
+      "path": "packages/core/dist/researchCoreReleaseCapsulePackage.js",
+      "bytes": 10567,
+      "sha256": "98cb71cf61e496a7b69de52171f81286fd824b1628c15437fb34d9ec6980c119"
+    },
+    {
+      "path": "packages/core/dist/researchCoreReviewerHandoffPackage.js",
+      "bytes": 10550,
+      "sha256": "dbc73a9c2dff35a328e89247cf3953c24e2c1b07e6649bc52e77043c2d414145"
+    },
+    {
+      "path": "packages/core/dist/researchCoreTraceabilityMatrixPackage.js",
+      "bytes": 11021,
+      "sha256": "28e9bc08e7d85c3fb75147be0fb8d2c7c354414e4f1e90dae4194c48b8bd1866"
+    },
+    {
+      "path": "packages/core/dist/researchEvaluation.js",
+      "bytes": 7759,
+      "sha256": "5bd0691f15a55c5ca7eb05d1383330d01453607f57aefd47384b20818ee575d0"
+    },
+    {
+      "path": "packages/core/dist/researchRepositoryDeposit.js",
+      "bytes": 9453,
+      "sha256": "215cfb046b998b46b906c287dd23a2e8892485f56b1ab58511a1a4c92f49ecf9"
+    },
+    {
+      "path": "packages/core/dist/researcherCli.js",
+      "bytes": 13518,
+      "sha256": "d797bd72bd5b07798c96521f1afac0262e31204477556bef2775945c4ce200a9"
+    },
+    {
+      "path": "packages/core/dist/reviewDecisions.js",
+      "bytes": 2392,
+      "sha256": "22250d78c93ffc779f175bdc8a62bf49ff5835a24166de70ca587fcde6656d43"
+    },
+    {
+      "path": "packages/core/dist/reviewGovernance.js",
+      "bytes": 3986,
+      "sha256": "0d1d102302086312abbac8b763dbcbbed008c02f7a4aa9984ffc79015259308a"
+    },
+    {
+      "path": "packages/core/dist/reviewPolicy.js",
+      "bytes": 777,
+      "sha256": "efee7d92518dcc70c04a80b781421f3950f771f9a0af84dbcea2742827500c8f"
+    },
+    {
+      "path": "packages/core/dist/reviewedReplay.js",
+      "bytes": 18909,
+      "sha256": "6973399927333dfd1b007972b9b6c2d499f7329f67dfb02c913bea12bcda6f82"
+    },
+    {
+      "path": "packages/core/dist/reviewedReplayCli.js",
+      "bytes": 3132,
+      "sha256": "d274b1842fa82cb92c3cf3d0ef89ae7931b8be8a460939f164679c6b9b4b1bda"
+    },
+    {
+      "path": "packages/core/dist/reviewedReplayRun.js",
+      "bytes": 7309,
+      "sha256": "9403efe8cfc6c7cfbadebc72779cd3a25c6e8b404ee8296adb27d4c6c88ec148"
+    },
+    {
+      "path": "packages/core/dist/rowRelations.js",
+      "bytes": 24571,
+      "sha256": "8018ff1be86df62b4915aa604b4a504dc1a8937f6866bd8611f7a9347dbcee30"
+    },
+    {
+      "path": "packages/core/dist/rowSubjectModel.js",
+      "bytes": 13600,
+      "sha256": "939e1085b05af62f46bd39ddf8cfd580cdbdcd02c9fe45c66ffa4b123704dd5b"
+    },
+    {
+      "path": "packages/core/dist/ruleCatalog.js",
+      "bytes": 3403,
+      "sha256": "1a5f59c134d74bad007789cfb8f7e8b535828b9a32465c8f32897da52d4eee04"
+    },
+    {
+      "path": "packages/core/dist/ruleEngine.js",
+      "bytes": 8082,
+      "sha256": "beecd12a13731b0740f8ad843f14f7c0d2bf71fcbdaa041b02cde47546436897"
+    },
+    {
+      "path": "packages/core/dist/runtimeEquivalenceHarness.js",
+      "bytes": 8439,
+      "sha256": "0fec652d265dc684c2c69835fae5a50932e7405bdc842ea7e725199236b320bf"
+    },
+    {
+      "path": "packages/core/dist/runtimeEquivalenceTesting.js",
+      "bytes": 9000,
+      "sha256": "9c16aa50b1194c2fe0f73da9846e9b8aa357ec1f90ef41ef26731e2104a4c54d"
+    },
+    {
+      "path": "packages/core/dist/runtimeExecution.js",
+      "bytes": 6048,
+      "sha256": "4129252bf8c1c5abd450a69ffa695715df30138dbaade59c9d9f10aa382f46ec"
+    },
+    {
+      "path": "packages/core/dist/runtimeWorkerRouterExtraction.js",
+      "bytes": 8195,
+      "sha256": "4a603edc47caea50655be540166c1e5c78dd0060454d80a35ff67d55e603411f"
+    },
+    {
+      "path": "packages/core/dist/schemaIntelligence.js",
+      "bytes": 5637,
+      "sha256": "a0f4a709712d6d080821dc76f02b9e9b62b6ae2825b7f7c5d3cfb47c255f6bcf"
+    },
+    {
+      "path": "packages/core/dist/schemaProfile.js",
+      "bytes": 911,
+      "sha256": "fd04780705def9250e2e242c45d3ccc1d301dfa17d53e146605784b243d3068a"
+    },
+    {
+      "path": "packages/core/dist/security.js",
+      "bytes": 8759,
+      "sha256": "57d1440358dfa319d8f5f6c90a991ae5cd64a9794799fea99cfdf4d4870e10b1"
+    },
+    {
+      "path": "packages/core/dist/semanticComputation.js",
+      "bytes": 10315,
+      "sha256": "9354a4974cb38ee6affb9eb44f24905d2a5cf1a9fb7e39235377c44ba4fcdd91"
+    },
+    {
+      "path": "packages/core/dist/semanticComputationChild.js",
+      "bytes": 6679,
+      "sha256": "e5531dfc8ea31a1964ad0043a3cbbd288b2578008732628f07ae8881d1b172d6"
+    },
+    {
+      "path": "packages/core/dist/semanticComputationProtocol.js",
+      "bytes": 4883,
+      "sha256": "412af1a79d40ede59f9fa67d11af6c8740e4ed6fd73bc09b4d9f42831ba97f6a"
+    },
+    {
+      "path": "packages/core/dist/semanticMapping.js",
+      "bytes": 7984,
+      "sha256": "eb42a50da9b85c5a6969fd2de0fdc9b29e9ef437aad5787b793adfbfc5c6747a"
+    },
+    {
+      "path": "packages/core/dist/semanticReplay.js",
+      "bytes": 12487,
+      "sha256": "fe94fafabda8231439f506aa47b0696c20cc9109ad9723b69666bb65b2b9ab1f"
+    },
+    {
+      "path": "packages/core/dist/semanticValidation.js",
+      "bytes": 3972,
+      "sha256": "55a100a146bbcd6d6455b2d8516c2a3753bbb6cb407183818645c6357f46922f"
+    },
+    {
+      "path": "packages/core/dist/semanticValidationHandoff.js",
+      "bytes": 4979,
+      "sha256": "334912c14ec4c1470757b43494b78afe3147a6d6f2ac2bf9c0bcc0a2357bebe2"
+    },
+    {
+      "path": "packages/core/dist/semanticWorkflow.js",
+      "bytes": 7769,
+      "sha256": "54e4b8fdb732c1b762d8b137929df2482fa743fc416358a0e9217dd3d07a6d34"
+    },
+    {
+      "path": "packages/core/dist/semanticWorkflowDocumentation.js",
+      "bytes": 7130,
+      "sha256": "67cfed6e3fb2a02288e1ca6dcf5986f1656d1fe258814302218ec1de11399a66"
+    },
+    {
+      "path": "packages/core/dist/shacl.js",
+      "bytes": 8536,
+      "sha256": "7a99d86cfb3fef263a8d9a99d233ced5fd0585e5328e2c745d5a700a92e14e60"
+    },
+    {
+      "path": "packages/core/dist/sharedChildBinding.js",
+      "bytes": 5966,
+      "sha256": "93e232b7b3f60e766ce3b2eb411fe9668b93bbab2e8bac1336393625d64d8385"
+    },
+    {
+      "path": "packages/core/dist/sharedChildDefinition.js",
+      "bytes": 1743,
+      "sha256": "0948a9a76c41ef966863fa7345c37c656b48749d6caafd5f077feaca7a504b0b"
+    },
+    {
+      "path": "packages/core/dist/sharedChildIdentity.js",
+      "bytes": 6922,
+      "sha256": "43a63dc53674bd48d94eb18ac48d4598dab74ef98ec4b4768d814cbee0c509c9"
+    },
+    {
+      "path": "packages/core/dist/sharedChildIdentityProtocol.js",
+      "bytes": 2231,
+      "sha256": "840ea31f6d627d1c19a2b2c791db3bbba160cffdcdda8265deccb1df369813e0"
+    },
+    {
+      "path": "packages/core/dist/sharedNestedResources.js",
+      "bytes": 6951,
+      "sha256": "1157f82b644778d3ae938efc19c9544779797571edd81c17588ce9d2a20aeb12"
+    },
+    {
+      "path": "packages/core/dist/sharedResourceContext.js",
+      "bytes": 7070,
+      "sha256": "3c0f6d423b8e322db7bb29279b55ed90029a055171fa70ecba6ab118c81a945b"
+    },
+    {
+      "path": "packages/core/dist/sharedResourceExplanation.js",
+      "bytes": 8157,
+      "sha256": "3a69adfecd57b96ec922ad29816ac01ec6f860a67eebad7cf6e0d6617e1d484f"
+    },
+    {
+      "path": "packages/core/dist/sharedResourceRelations.js",
+      "bytes": 12500,
+      "sha256": "b74871077c51714ab16cb5e7b73b11563d4a0abd50bd0e33c55e9bfac91784b2"
+    },
+    {
+      "path": "packages/core/dist/signoffExecution.js",
+      "bytes": 5900,
+      "sha256": "63e984934a5e3faabdcc02142bbdf01188d1a45475486ed9dc805ac66fa2be60"
+    },
+    {
+      "path": "packages/core/dist/sourceChildRelation.js",
+      "bytes": 8887,
+      "sha256": "ebff9d0eac535ee6e50323aa6437655c76ab7377e2203c6ae8540623ee658ea9"
+    },
+    {
+      "path": "packages/core/dist/stagedCompletion.js",
+      "bytes": 15798,
+      "sha256": "ab10e788583b577f66d5c6348bc90ac541592bfe5cdbd96afcc0e2aa26868a82"
+    },
+    {
+      "path": "packages/core/dist/stagedPreparation.js",
+      "bytes": 19007,
+      "sha256": "66fb43b5242c1769de2c1905935c159c29cca3d6afa7012cb9443d4864aeb11c"
+    },
+    {
+      "path": "packages/core/dist/standardsCompliance.js",
+      "bytes": 9652,
+      "sha256": "e99a66cca1a6242900162d8d61dbac8383cfaf38315542695faffd9f875b75e3"
+    },
+    {
+      "path": "packages/core/dist/stewardInteractiveEditing.js",
+      "bytes": 6696,
+      "sha256": "bdc4ab5c097e5149b32b334b0365ee4b773a80aaf4cc3448351e5b26443bfb22"
+    },
+    {
+      "path": "packages/core/dist/stewardWorkbench.js",
+      "bytes": 6421,
+      "sha256": "b8c9c49ece7275d605045a333dd36d491cfdd1e278d9c263384fbbaee871c933"
+    },
+    {
+      "path": "packages/core/dist/stewardshipRouterExtraction.js",
+      "bytes": 7515,
+      "sha256": "d44691796451858bb6f80a8d5eaffff7f0285115fd30a255387d3cba43c753e1"
+    },
+    {
+      "path": "packages/core/dist/strictValidation.js",
+      "bytes": 7657,
+      "sha256": "23304b7512db6d638848adad70301665e81c175075a43b4048644fe86e3a0948"
+    },
+    {
+      "path": "packages/core/dist/studyAnalysis.js",
+      "bytes": 11441,
+      "sha256": "70f278b7bc01d07646f3bfb103e95912ce0e181f105f00da1542ace9689c1db1"
+    },
+    {
+      "path": "packages/core/dist/studyBundle.js",
+      "bytes": 9901,
+      "sha256": "8294bd201c6459babe066a6eb1f75d8c9371f3dfe2de20d5f648bb891ff90f90"
+    },
+    {
+      "path": "packages/core/dist/studyCli.js",
+      "bytes": 6338,
+      "sha256": "00af081a3564847416a5466bf506311d091ea708fa25f3743b26449409273f12"
+    },
+    {
+      "path": "packages/core/dist/studyMapping.js",
+      "bytes": 16107,
+      "sha256": "97bfe05cb97891a95e54921d6eb58e693e0c6dd1c0a5d69873f7660ba425fd12"
+    },
+    {
+      "path": "packages/core/dist/studyRatings.js",
+      "bytes": 1450,
+      "sha256": "bd38b92181f3fc9b11521af87fdbe5fa416ec3420d1a1a07cd3b343443bc26e5"
+    },
+    {
+      "path": "packages/core/dist/studyScoring.js",
+      "bytes": 9704,
+      "sha256": "d4fe05f9438926a8435b3cb7a343d723917355d9b3ebb8629b7a46987972e186"
+    },
+    {
+      "path": "packages/core/dist/suggestions.js",
+      "bytes": 8853,
+      "sha256": "cf2e406f7604e5be1e9178c434b66e1047807564f9a481c437bf9bb8f7078b53"
+    },
+    {
+      "path": "packages/core/dist/supplyChainAudit.js",
+      "bytes": 10944,
+      "sha256": "bbe678ccf51484e853b5e0e781cc3c0abd4da25699b31eea25fa732fb976cff6"
+    },
+    {
+      "path": "packages/core/dist/targetCardinality.js",
+      "bytes": 1879,
+      "sha256": "b04f0584b9b70c97ddddd7ea78228b3eabe6310234df646ab0745bf4e4fdb711"
+    },
+    {
+      "path": "packages/core/dist/targetRelationTemplate.js",
+      "bytes": 7700,
+      "sha256": "52942d045ddb7d1225291b1d3228cc285509bdf801adc0a052b5468e1169bde5"
+    },
+    {
+      "path": "packages/core/dist/temporalLiteral.js",
+      "bytes": 2180,
+      "sha256": "4faaacd51842a6748a306de4aadd5955e1afbf3994cbed510d9e861bdfcdc687"
+    },
+    {
+      "path": "packages/core/dist/types.js",
+      "bytes": 44,
+      "sha256": "01ae2a5b120382f9a648ced7ee8507493a134f216d100fc61600c6c9738235d2"
+    },
+    {
+      "path": "packages/core/dist/validateDcatProfile.js",
+      "bytes": 825,
+      "sha256": "3ce459b25c88f66905b967a5daa03c2fee976ea35f2c3fff018c1252318d70d9"
+    },
+    {
+      "path": "packages/core/dist/validatePackage.js",
+      "bytes": 408,
+      "sha256": "627402f709aeaa5ccfe6949e88f8a8328b508fc5e8ec54fcc35d49d7fbe39734"
+    },
+    {
+      "path": "packages/core/dist/validateRdf.js",
+      "bytes": 644,
+      "sha256": "0911879754302962559f837c3afc2807919b5acf89fd61ea03c6bb5f6c9c1fc6"
+    },
+    {
+      "path": "packages/core/dist/validation.js",
+      "bytes": 1372,
+      "sha256": "9614e3b65898fb527d4f53e31adde4a41a2620df7e7f7540452bf1598957f377"
+    },
+    {
+      "path": "packages/core/dist/version.js",
+      "bytes": 267,
+      "sha256": "cdcc59b9605b41c71992dda3ca54ac855d5f1488f940c5af8311edbbe047116f"
+    },
+    {
+      "path": "packages/core/dist/workbenchDraftDocumentation.js",
+      "bytes": 12057,
+      "sha256": "c9f23cbc1b8bfe2c839c2161dd363ecfbee61f907dcdcbbbfc8c8df57fb79dc5"
+    },
+    {
+      "path": "packages/core/dist/workbenchDraftInventory.js",
+      "bytes": 2702,
+      "sha256": "b096f880631b5c587bfc65d13f894e8a9b8aab59c06ace0d28e93f2f9967aadc"
+    },
+    {
+      "path": "packages/core/dist/workbenchDrafts.js",
+      "bytes": 4750,
+      "sha256": "f95e315c268a95b8a5bc7dbb7b648cfa0249228a42e0c935e5861c0956600c4a"
+    },
+    {
+      "path": "packages/core/dist/workerDispatcher.js",
+      "bytes": 9336,
+      "sha256": "3e4a3285bee1d647f5c339fc41b7618ca73d86cfa0c93c3019779099535171c5"
+    },
+    {
+      "path": "packages/core/dist/workerHandlerScaffold.js",
+      "bytes": 8435,
+      "sha256": "fce8a11f89b29c7ceae1125d5af504bcabcab33100114e7b3ea5aa590725e425"
+    },
+    {
+      "path": "packages/core/dist/workerRuntime.js",
+      "bytes": 6361,
+      "sha256": "4f95fa44675d0971ba2ae63bad7b76d3baa9a7c5b7361a502567d9d3d4d70a62"
+    },
+    {
+      "path": "packages/core/dist/workflowExecution.js",
+      "bytes": 3513,
+      "sha256": "5932e7e7400f608bb65fac2ca6fd0d4bc8a9c6f1b2f9ca3f65e0ec25765ad420"
+    },
+    {
+      "path": "packages/core/dist/workingRevisions.js",
+      "bytes": 6615,
+      "sha256": "5ea26ec1614a19d06f4425b6c312d8eb919001aaf43471c5e3c70a188082294f"
+    },
+    {
+      "path": "packages/core/dist/writerCheckpointDocumentation.js",
+      "bytes": 2738,
+      "sha256": "70684cbc41550c926d635f73a6f5b821a4bdbd9f066adaa0f40ae052163e8874"
+    },
+    {
+      "path": "packages/core/dist/writerCheckpointProtocol.js",
+      "bytes": 2619,
+      "sha256": "e1bcede11779c39201b3b313f08ba02eb6015b874bb4caeddd51e1774dc7ff15"
+    },
+    {
+      "path": "packages/core/dist/writerCheckpoints.js",
+      "bytes": 15471,
+      "sha256": "e17d908eeb38dd8787d97b16e40b5709024a75ba08718e315bafe9b2ecb7bc0e"
+    },
+    {
+      "path": "packages/core/dist/zeebeRuntimeCutover.js",
+      "bytes": 10105,
+      "sha256": "369091cb32033b183c25ec04725365fbbbb7f0c52535793c563e45d6936a77ad"
+    },
+    {
+      "path": "packages/core/dist/zeebeRuntimeExecution.js",
+      "bytes": 7025,
+      "sha256": "a6da33c2f28ab600cbc780d941d8befcf048d6d8523f5907b0b13fb493ff2dc4"
+    },
+    {
+      "path": "packages/core/package.json",
+      "bytes": 990,
+      "sha256": "a8eac08ef97234c35f2a3c7fd25a11ae2351985e0c216c22fb76a1d09d6b40e5"
+    },
+    {
+      "path": "services/api/dist/activationAdoption.js",
+      "bytes": 15498,
+      "sha256": "546d13c65b1df469ed2c774a7e782e48e99fcb74b5c2672b1de3a06d027c8a41"
+    },
+    {
+      "path": "services/api/dist/activationAdoptionEvidence.js",
+      "bytes": 10569,
+      "sha256": "76a332417d6990848a1470bf8df91b31c602160c322c53dffd64af623d49e0cc"
+    },
+    {
+      "path": "services/api/dist/activationAdoptionInspection.js",
+      "bytes": 13456,
+      "sha256": "6e14c147ace23ac5a8feae66ffdd3f1b0c51f299e5102259ed580674aed95c23"
+    },
+    {
+      "path": "services/api/dist/apiActivity.js",
+      "bytes": 3217,
+      "sha256": "3e7c94a1a1bde9305eb61dad207151ce47ece4373bdb3f59baf62e7940c257d4"
+    },
+    {
+      "path": "services/api/dist/apiDataSnapshots.js",
+      "bytes": 23147,
+      "sha256": "02f1c42dab09982a78b9ad050145208cf4bea6f9ad37908dd979108d26a8327e"
+    },
+    {
+      "path": "services/api/dist/apiIntegrationHarness.js",
+      "bytes": 17952,
+      "sha256": "cabb09be514d00667cc8fd16f5c8306a13fb98df5153307e7904c1c0646448f7"
+    },
+    {
+      "path": "services/api/dist/architectureNarrativePackage.js",
+      "bytes": 15566,
+      "sha256": "72ffda92bde92af9030d9c7ee786a70283f0177340af04fff8e2a89c59a32062"
+    },
+    {
+      "path": "services/api/dist/archivalFiles.js",
+      "bytes": 7184,
+      "sha256": "683dbecbb62606236bc03c19a2085a0221b127e6ce438111668364575c2e3baa"
+    },
+    {
+      "path": "services/api/dist/archivalReleases.js",
+      "bytes": 23844,
+      "sha256": "893e3284d5b7e9b8e32a400a532dd73aee960f3b935ed08f843210a596ea9d04"
+    },
+    {
+      "path": "services/api/dist/artifactAccess.js",
+      "bytes": 2324,
+      "sha256": "16510e4b1ac3f628bb1c48dfbe7085e623c5cc3742b571c0b6636f8979ca65f5"
+    },
+    {
+      "path": "services/api/dist/audit.js",
+      "bytes": 92,
+      "sha256": "d4957d7963054ca353929de3ff3c83220357f45947f1ae54c1d5676c1cec7de4"
+    },
+    {
+      "path": "services/api/dist/auditLedger.js",
+      "bytes": 17288,
+      "sha256": "0c0c0acc1aa975b70ad02653afb7a98446c8d9bdffcdc08e85c8df1ac83f6729"
+    },
+    {
+      "path": "services/api/dist/auditPostgres.js",
+      "bytes": 7248,
+      "sha256": "a2bf8ae64535e7b0f20f573fed1ee275f0daf6f5d8acff1c344dfedd4cf75be1"
+    },
+    {
+      "path": "services/api/dist/auth.js",
+      "bytes": 7550,
+      "sha256": "b85820af47af5aa7de6deca726d21476b8c9ffcbdb9162a07e1fb4179ff53e07"
+    },
+    {
+      "path": "services/api/dist/buildIdentity.js",
+      "bytes": 7468,
+      "sha256": "c9a7bada7cf1cca7ce08abbcf77a79f3535604e8ae4898e0c3ab76ab031c0c7e"
+    },
+    {
+      "path": "services/api/dist/ckan.js",
+      "bytes": 18086,
+      "sha256": "4c20fc72db0f977203d5a5faac84d073aa2fb66aa22c17496e00b787f7a261f3"
+    },
+    {
+      "path": "services/api/dist/ckanHistory.js",
+      "bytes": 3540,
+      "sha256": "bb9c3c45c5de0682e0942fd3b05e0773aee36b6d89cad2b61838e2cc78866dae"
+    },
+    {
+      "path": "services/api/dist/ckanMetadata.js",
+      "bytes": 478,
+      "sha256": "9e40f188c65ff35be666517523623490857406f186f67b63f40c9b99eec38dbd"
+    },
+    {
+      "path": "services/api/dist/ckanObservation.js",
+      "bytes": 11511,
+      "sha256": "aa6926995b37fdcbe0d56ee293eb1accffcd729fc2230c5a42c0f255de696709"
+    },
+    {
+      "path": "services/api/dist/ckanObservationComparison.js",
+      "bytes": 6927,
+      "sha256": "7be36c75705e4913069b3ef94c9d19b28d0c43cc8450d34d06bdf73439a6aaf6"
+    },
+    {
+      "path": "services/api/dist/composedRdf.js",
+      "bytes": 7760,
+      "sha256": "8cc2c4dbd69900e629baea10d6f3e9f9769e9e8ba588585939bcff2be728405a"
+    },
+    {
+      "path": "services/api/dist/composedRdfDependencies.js",
+      "bytes": 4921,
+      "sha256": "1710c6331d091034153e2ca8c5fc13b24f85ba64729366b964ffa98331421515"
+    },
+    {
+      "path": "services/api/dist/composedRdfRetention.js",
+      "bytes": 14460,
+      "sha256": "88cd3c7f91e4ce821b50c895d93d68830a8df47f161a5ef888aac640b7572fe5"
+    },
+    {
+      "path": "services/api/dist/configuredConnectorHarness.js",
+      "bytes": 16926,
+      "sha256": "7d12aff7d8d6e81d18fc20c04a4fa857fc5849d9ed89fce5dc9dc9b73ae095e8"
+    },
+    {
+      "path": "services/api/dist/connectorSmokeHarness.js",
+      "bytes": 10549,
+      "sha256": "3bfa8ab60e313a3aee7ab1bf4962c7575adfc9e78d5e5def89971f095e35d3f6"
+    },
+    {
+      "path": "services/api/dist/containerDataDocker.js",
+      "bytes": 2559,
+      "sha256": "db20102f4265175576c5d42144299214d6df756facfef92a1dfbff1db89b2dde"
+    },
+    {
+      "path": "services/api/dist/containerDataHistory.js",
+      "bytes": 4297,
+      "sha256": "f15b18a3193587b7197af8773e751bc0de89b07b226bbd4eefa7e5a7bf2b9739"
+    },
+    {
+      "path": "services/api/dist/containerDataSnapshot.js",
+      "bytes": 14920,
+      "sha256": "8a049390584bbd3e7ce56dfcc419fa27addfd20fb49c5b8f1809e38eef8f70d4"
+    },
+    {
+      "path": "services/api/dist/containerDataSnapshotInspection.js",
+      "bytes": 8669,
+      "sha256": "5452b893b32aacb9b8227a9bf3cf9d108b89b5e7f5590efdc055b0bcfff4b784"
+    },
+    {
+      "path": "services/api/dist/containerDataTar.js",
+      "bytes": 9733,
+      "sha256": "db0cc5bbcab3f10c9dfd71c49c5156b935c2cfda350242603a27d8e9f0dd5bd0"
+    },
+    {
+      "path": "services/api/dist/createApp.js",
+      "bytes": 12685,
+      "sha256": "de42c22b7266305b2a58ad1d0c6a0f01f95d8c07ba0b2785deb68c082f2ccc1a"
+    },
+    {
+      "path": "services/api/dist/csvOriginalSource.js",
+      "bytes": 4024,
+      "sha256": "4fb5269c38cba5be35a3857b0a9e9297e7e281511516319359149f5f8c654ef6"
+    },
+    {
+      "path": "services/api/dist/csvReviewFiles.js",
+      "bytes": 2465,
+      "sha256": "f62261ab98c344ead3972c945bcaab55bd4c930419045ec66985b608908b945d"
+    },
+    {
+      "path": "services/api/dist/csvReviewJournal.js",
+      "bytes": 12258,
+      "sha256": "1f32f8117bfd76cebc2b94f1fb3aad3bdb810ed1f2ebc722093fa11fe25b2038"
+    },
+    {
+      "path": "services/api/dist/csvReviewResumption.js",
+      "bytes": 3895,
+      "sha256": "9aad4e0b3c01d0602db6a67cee917a74845a3adb8719e32ec2c1e45134f01303"
+    },
+    {
+      "path": "services/api/dist/csvReviewSources.js",
+      "bytes": 6884,
+      "sha256": "e47d149b669edd147fefff04763d32933ade464fb2d2b8c8241b2bf7600d3995"
+    },
+    {
+      "path": "services/api/dist/csvReviewWorkspaces.js",
+      "bytes": 22088,
+      "sha256": "e08b293c51629e8f759b475d2132869520428043707cf3336619bb0f59514d24"
+    },
+    {
+      "path": "services/api/dist/dataDictionary.js",
+      "bytes": 6748,
+      "sha256": "f296151b84e5caa5f7398c8880c4e9c89121b52d1a0edda29f44cf42eabc50e1"
+    },
+    {
+      "path": "services/api/dist/dataOwnership.js",
+      "bytes": 13621,
+      "sha256": "ff435361a390ef677f4ab3c4e14917e8932baed5fced0f7e5b2ff177be592d45"
+    },
+    {
+      "path": "services/api/dist/datasetVersionLinks.js",
+      "bytes": 11922,
+      "sha256": "a302236a2e7071293eba323be458900da38ea507514dc8eb1f6bb07e2df5aa30"
+    },
+    {
+      "path": "services/api/dist/deploymentCutover.js",
+      "bytes": 18011,
+      "sha256": "b08c237fcd5f419972081aad987cbccb594c43c28132b4a8b521890bfc892299"
+    },
+    {
+      "path": "services/api/dist/deploymentCutoverFiles.js",
+      "bytes": 15792,
+      "sha256": "40f5e60f52156d3ad6397e6a4069de47559071707d32454a35bba1c374ccb9e4"
+    },
+    {
+      "path": "services/api/dist/deploymentCutoverInspection.js",
+      "bytes": 16603,
+      "sha256": "1ea7a1a87f84dbd8fe511d54fdbf9f1ec0d0642d6da1bfd7a0587d03453db78d"
+    },
+    {
+      "path": "services/api/dist/deploymentCutoverPrefix.js",
+      "bytes": 13427,
+      "sha256": "cedd541534e46fd32b7c4fb89e79bf92638840d9def39abfa1f1bff2fedb5be7"
+    },
+    {
+      "path": "services/api/dist/deploymentLifecycle.js",
+      "bytes": 30641,
+      "sha256": "502143b895fba73d9cfc0f984705febaeecbd7585b39b9059ec1ad9b9544d1c0"
+    },
+    {
+      "path": "services/api/dist/deploymentReplacement.js",
+      "bytes": 16100,
+      "sha256": "b27aabab5103cdb34f889ed5348de3cfba642b334083ffb767951091f962a9ed"
+    },
+    {
+      "path": "services/api/dist/deploymentReplacementData.js",
+      "bytes": 14995,
+      "sha256": "b4ee965d7d75b52eef04e91939ac7f2f5db85117dea096368224d6f7de902125"
+    },
+    {
+      "path": "services/api/dist/deploymentReplacementInspection.js",
+      "bytes": 17472,
+      "sha256": "87dc4fc279256e97e009997cbec664bc9831e44ed2c3f43829332cc7c4a9263a"
+    },
+    {
+      "path": "services/api/dist/deploymentStartup.js",
+      "bytes": 33878,
+      "sha256": "9d2568963b6800f832b4437929707623d9858d0a2cddd1c4d6353a0f78e598b3"
+    },
+    {
+      "path": "services/api/dist/durableJson.js",
+      "bytes": 207,
+      "sha256": "66f968210f3812c4d2cac036d09afc41536ed0792264afa6540442b82fc4d625"
+    },
+    {
+      "path": "services/api/dist/executionControl.js",
+      "bytes": 4125,
+      "sha256": "dcd46205c9cbd7fdf0da394c4ee9eaa29e0b6015f4c331b102924b6aab0bf08a"
+    },
+    {
+      "path": "services/api/dist/exportOpenApiSpec.js",
+      "bytes": 415,
+      "sha256": "1c53506eceee221f1f28c7fc237ab669408b6f9972f63ff565c582b0ce38b6ca"
+    },
+    {
+      "path": "services/api/dist/frontendGateway.js",
+      "bytes": 11775,
+      "sha256": "40a09fafb8c86b2c206f1cccc7a830c0224028910ca8f723e30e2fd29b16f60f"
+    },
+    {
+      "path": "services/api/dist/frontendGatewayProxy.js",
+      "bytes": 6775,
+      "sha256": "ded482ef80c0a5a720b35b2203c3a5b151fc91fd7fbc4a0ff0dadd122c3cd7b4"
+    },
+    {
+      "path": "services/api/dist/frontendGatewayState.js",
+      "bytes": 11949,
+      "sha256": "fc5c5c969981230fef354cf0b51c83143a63d3742fc1a56059363763fd41789c"
+    },
+    {
+      "path": "services/api/dist/fullSystemReadinessReport.js",
+      "bytes": 19944,
+      "sha256": "6a4536d15c86fe644209cf3baf398ed4c22c6defa48ddb8c1d369f6b0d2b8dab"
+    },
+    {
+      "path": "services/api/dist/importedPropertyReviews.js",
+      "bytes": 6174,
+      "sha256": "98a3eef1eaf32baeef725b33febe1327f5654542d5a253b7f5b2ccb3fac95e9e"
+    },
+    {
+      "path": "services/api/dist/index.js",
+      "bytes": 5782,
+      "sha256": "8cc2d83dd80c109429e9ed75a7b2e011091398e6f5a2beed21405eb35969a346"
+    },
+    {
+      "path": "services/api/dist/initialExecutionMonitor.js",
+      "bytes": 10408,
+      "sha256": "4b05c0d912f7697bd9f17532678083917eb213a645c1ee89b195aa7ed11f34eb"
+    },
+    {
+      "path": "services/api/dist/installationImageImport.js",
+      "bytes": 23146,
+      "sha256": "c5159e594f92e20c1a16b72224b2a1755995a03da1adba39eab884eab9be2b7b"
+    },
+    {
+      "path": "services/api/dist/installationMaterialization.js",
+      "bytes": 21143,
+      "sha256": "58eb3abee4053ed7884abffa4dd30298b4c087854669c72dad9c1f2fe40dd6bf"
+    },
+    {
+      "path": "services/api/dist/installationPreservation.js",
+      "bytes": 27787,
+      "sha256": "d536c8b068c0a74e83a1e7fb6f6596d94d9ff78ecd64ee6c87611db78d628c2d"
+    },
+    {
+      "path": "services/api/dist/installationPreservationFiles.js",
+      "bytes": 16387,
+      "sha256": "98799b40f1113169ddc1f9b7a7d73f9855d2677b083f7b2ac198e55acda16288"
+    },
+    {
+      "path": "services/api/dist/installationRuntime.js",
+      "bytes": 28570,
+      "sha256": "2a354329b9d8d5ffc40050fe10de92efefc2e0c7d3788026a889c772cd23c263"
+    },
+    {
+      "path": "services/api/dist/instanceRdf.js",
+      "bytes": 21259,
+      "sha256": "9892a685ffca49fefbf5990d040b8d793ebbd325767a8b33f36e3bfccb8fa123"
+    },
+    {
+      "path": "services/api/dist/instanceShacl.js",
+      "bytes": 13341,
+      "sha256": "e59075335cb5036893b8262d56cb61949b752d9617e2de2116feb74bcaec4756"
+    },
+    {
+      "path": "services/api/dist/instanceShaclStore.js",
+      "bytes": 13230,
+      "sha256": "2d0a23ac5c8915e3ea767c5c6d8a1845334a6a017c88f7345e315e454dbc585a"
+    },
+    {
+      "path": "services/api/dist/jobExecution.js",
+      "bytes": 100091,
+      "sha256": "8635b6d67ea3fe25243f20805c3fd85a2a378ba07e4b21d8fe93e6d57bdc9071"
+    },
+    {
+      "path": "services/api/dist/jobInventory.js",
+      "bytes": 11089,
+      "sha256": "0256bfa3a8955c28cc96c6ac78c5e2a7ebfe494d60636d66c3e059c79c255e8e"
+    },
+    {
+      "path": "services/api/dist/jobUploads.js",
+      "bytes": 21736,
+      "sha256": "13c7cd013d06297faa86406c1096baa7540b4489313dd0a47f269f06b75fc6eb"
+    },
+    {
+      "path": "services/api/dist/localOperationActions.js",
+      "bytes": 17965,
+      "sha256": "c928a56ac0cdb15783de36832c4cb999611893e755f9bd776e419b461722bddf"
+    },
+    {
+      "path": "services/api/dist/localOperations.js",
+      "bytes": 39859,
+      "sha256": "cf022448c645211efb1b8fe913f3176dc6a7cdb75f27b32241fcac4419f5f5a2"
+    },
+    {
+      "path": "services/api/dist/manageContainerDataSnapshot.js",
+      "bytes": 3744,
+      "sha256": "d70ff9be72e41b47c7d6ab46dd4cbc4de1a8e99c591bf7591de525ffd1e1f435"
+    },
+    {
+      "path": "services/api/dist/manageDataOwnership.js",
+      "bytes": 1765,
+      "sha256": "bb3d1567796118b225ed82bf821d6f69a7424274061f4c4189c88aa7ed1bfa9c"
+    },
+    {
+      "path": "services/api/dist/manageDataSnapshots.js",
+      "bytes": 5148,
+      "sha256": "7a5b2baf9afd54631a46cb0c161d516942c3f85b1e7ae7306d51c40aeb1cf34b"
+    },
+    {
+      "path": "services/api/dist/manageDeploymentCutover.js",
+      "bytes": 8050,
+      "sha256": "1e859b07504fb24de85e0d5d530b209b72f6a7406087d1c2c6530780b1ee84aa"
+    },
+    {
+      "path": "services/api/dist/manageDeploymentLifecycle.js",
+      "bytes": 4517,
+      "sha256": "5c87e7a0424bddddc1c08ff503f3d6733357e1b29f01cb6a79d38346c5563b0e"
+    },
+    {
+      "path": "services/api/dist/manageDeploymentReplacement.js",
+      "bytes": 3703,
+      "sha256": "afcbba822a5e364bff00d94eacebb019a71f84b07b64b65d8b7961ea270fcce4"
+    },
+    {
+      "path": "services/api/dist/manageDeploymentStartup.js",
+      "bytes": 4388,
+      "sha256": "3bda1f194fd0666a744f559d2c0694982c388ff33e9ba6d634f6568862c35298"
+    },
+    {
+      "path": "services/api/dist/manageFrontendGateway.js",
+      "bytes": 4959,
+      "sha256": "e3d67398a8d2ad07b98c25ee5f5e25364c1696bf924118b5b805e342449a8c26"
+    },
+    {
+      "path": "services/api/dist/manageInstallationImages.js",
+      "bytes": 4849,
+      "sha256": "59cb79fd6480f89ec384e220a348a3b17330a39ec14b289a345ad55c94c5e4f9"
+    },
+    {
+      "path": "services/api/dist/manageInstallationMaterialization.js",
+      "bytes": 3914,
+      "sha256": "c0c5405a20e46a1be7e1382012e3c6264b5f9cf7cb39c28fdf71be13e0b7e732"
+    },
+    {
+      "path": "services/api/dist/manageInstallationPreservation.js",
+      "bytes": 3372,
+      "sha256": "872a600bc4c262b95b55a09ebd4d27541c511b2e5c316849e81de85b4a3317ba"
+    },
+    {
+      "path": "services/api/dist/manageInstallationRuntime.js",
+      "bytes": 4385,
+      "sha256": "014fd3b30e59ad2a6ce6efea203bbe6a1799d306ce1ecb0d5fc124c879bb8c92"
+    },
+    {
+      "path": "services/api/dist/manageNativeInstallation.js",
+      "bytes": 2713,
+      "sha256": "d7e66c1a6b557c770c5f38102b3ee17a6dd8e8d3048c694ddbc12f38a1e15c11"
+    },
+    {
+      "path": "services/api/dist/manageNativeReplacement.js",
+      "bytes": 4721,
+      "sha256": "dedf5697cd655e327843342acda7061620c9912961917c45d215af8aafbc7634"
+    },
+    {
+      "path": "services/api/dist/manageNativeRuntime.js",
+      "bytes": 2975,
+      "sha256": "63c925c25d1de38e65de76011a199fa57f548bdf300ba48f758a77e869400aca"
+    },
+    {
+      "path": "services/api/dist/manageNativeService.js",
+      "bytes": 2729,
+      "sha256": "b87553a30263beefd5bd2c9a1c603d09a572c865a2e79ca66e04c86af7f28a3b"
+    },
+    {
+      "path": "services/api/dist/manageNativeStart.js",
+      "bytes": 6252,
+      "sha256": "26df5fd8a69319eb6713a854ce56577e0f2f4c5e4fbaa0cca394fa286336f5ee"
+    },
+    {
+      "path": "services/api/dist/manageNodeRuntime.js",
+      "bytes": 4494,
+      "sha256": "0a420d221374cb5e69f40aa5e0fb67618833dd6e4bc6ea1aadc2722822b5b745"
+    },
+    {
+      "path": "services/api/dist/managePrincipals.js",
+      "bytes": 5099,
+      "sha256": "563e99b56521161717685c319a61de5737f783719b58eba049680b04cc1f9dc0"
+    },
+    {
+      "path": "services/api/dist/manageSemanticReplay.js",
+      "bytes": 4103,
+      "sha256": "7131e916ea66d6487d987a9841b714cc4f4904777df7e8ecd6f04ce96cb1eb54"
+    },
+    {
+      "path": "services/api/dist/metadataMaterialization.js",
+      "bytes": 7188,
+      "sha256": "805b6062048050163fa2a06b988cf6ed72703bb0c8ba925dfa5958bc6ca1e82b"
+    },
+    {
+      "path": "services/api/dist/metadataMutation.js",
+      "bytes": 1149,
+      "sha256": "746da00ec8743148b0a34193a7252896096ccefec87e19a2659e60aae6dc872b"
+    },
+    {
+      "path": "services/api/dist/modelingOverview.js",
+      "bytes": 8692,
+      "sha256": "a1696104d0e8754deda7ed1490e4a5c558ce2b82cb8918933e01951d64f7501d"
+    },
+    {
+      "path": "services/api/dist/nativeContinuation.js",
+      "bytes": 6884,
+      "sha256": "b74ea442f3ca5733a46f399ccefda03ef889330356214414dea31f9923397928"
+    },
+    {
+      "path": "services/api/dist/nativeInstallation.js",
+      "bytes": 16426,
+      "sha256": "903aa6010b205e8a8c875523373e443123c35df6d43a571a09c6dd311cec479e"
+    },
+    {
+      "path": "services/api/dist/nativeInstallationInputs.js",
+      "bytes": 1855,
+      "sha256": "27fe9a39a0dfe910b673fd20e9c445400e4b8f7c0038f3a8e6357e24b09c5dce"
+    },
+    {
+      "path": "services/api/dist/nativeReplacement.js",
+      "bytes": 16711,
+      "sha256": "3477038657d3492f1b3fdf31b32a51a6319659c6c147d08031d65ecb42849bf0"
+    },
+    {
+      "path": "services/api/dist/nativeReplacementInspection.js",
+      "bytes": 14929,
+      "sha256": "da37e372064753f484d4194862a4236693958097c444c22c34923a22a2f56c33"
+    },
+    {
+      "path": "services/api/dist/nativeRuntime.js",
+      "bytes": 16319,
+      "sha256": "2cfc8e5c4a4bbe469071e1f8d4d73ac08e55ff021620dce5d48d92f08bd07139"
+    },
+    {
+      "path": "services/api/dist/nativeRuntimeEnvironment.js",
+      "bytes": 8169,
+      "sha256": "8e6ecbdd76d8865e0039c1eebf6c9c15d655f90c62d4f7f7b86776c3312e1ae2"
+    },
+    {
+      "path": "services/api/dist/nativeService.js",
+      "bytes": 14119,
+      "sha256": "bf63dbab731811d6b5ba8b8762ad7530589e1a5d97ce97774a218feb00644b1c"
+    },
+    {
+      "path": "services/api/dist/nativeServiceModel.js",
+      "bytes": 2503,
+      "sha256": "d642cf87542f9a23e50f77b1c4ab53f0ddffff6ecaaeaaa9779fbee231ac7110"
+    },
+    {
+      "path": "services/api/dist/nativeStart.js",
+      "bytes": 18677,
+      "sha256": "bdfc529b806853df739b7b5b272da962e573d0b686114208668610337d241e86"
+    },
+    {
+      "path": "services/api/dist/nativeStartChild.js",
+      "bytes": 9549,
+      "sha256": "5bd41664d4f862ef62da7809949306e3ca6f029ab631d7eb0af77aba16ad0ee5"
+    },
+    {
+      "path": "services/api/dist/nativeStartInspection.js",
+      "bytes": 14795,
+      "sha256": "f97ed6197cf8d99ab81579e74d66589b8f398b8d47274a96ffed9b76a88324e6"
+    },
+    {
+      "path": "services/api/dist/nativeStartStorage.js",
+      "bytes": 5127,
+      "sha256": "edd09c7be6c5ca97a64439caf5391960cd95d8a4136068476b248cd0b130654e"
+    },
+    {
+      "path": "services/api/dist/nativeStationary.js",
+      "bytes": 6404,
+      "sha256": "acc01176a6e15011fdff3d0c5b9a1d7e3cd4aa0bb22620bdcf2e7366d2feae7a"
+    },
+    {
+      "path": "services/api/dist/neo4j.js",
+      "bytes": 3173,
+      "sha256": "8c992d868206d417b275e085a9954d32a549d7585fcd4869afc2f0fcbb218e7d"
+    },
+    {
+      "path": "services/api/dist/neo4jConfiguredHarness.js",
+      "bytes": 8591,
+      "sha256": "291269863623404802d957ae0e74f16728103cd98bb24aa9f52043fd5badb9bd"
+    },
+    {
+      "path": "services/api/dist/nestedIdentityBinding.js",
+      "bytes": 6765,
+      "sha256": "49672bacca6f5df01b070244a5d582617dfdaab711c902a8bdace644f293afb3"
+    },
+    {
+      "path": "services/api/dist/nestedRelations.js",
+      "bytes": 13803,
+      "sha256": "b2b41ea953c1c427e750aa7ac2f0b945d35fcc82dc9a1347657074c456730adf"
+    },
+    {
+      "path": "services/api/dist/nestedResources.js",
+      "bytes": 22582,
+      "sha256": "148ab4f54cda9be380733265b1148cf609eb448ecc6bbccc8ef4d52d6210eb5f"
+    },
+    {
+      "path": "services/api/dist/nodeRuntime.js",
+      "bytes": 21146,
+      "sha256": "de44ee90e53d0d86cd647510c1d850ea75f69b609e3f9f923f3bd927feb0c6ee"
+    },
+    {
+      "path": "services/api/dist/nodeRuntimeFiles.js",
+      "bytes": 13163,
+      "sha256": "ce891f9b08edd7dcb3af01054bc98b41f374bbbb62893904eecb684798cc6ad0"
+    },
+    {
+      "path": "services/api/dist/objectStorage.js",
+      "bytes": 7294,
+      "sha256": "5728db06d854722674df25ad734c1e21626e2b3fc708d81f34640ff4c159ad4f"
+    },
+    {
+      "path": "services/api/dist/objectStorageHistory.js",
+      "bytes": 3268,
+      "sha256": "2d9c2049aeea49fa68c91f8a06674e0b14ef792b5447e85ad72080acec84fa4c"
+    },
+    {
+      "path": "services/api/dist/officialMetadataValidation.js",
+      "bytes": 9671,
+      "sha256": "50572e4643f17a6d4dd97573d2a2d36435d91e99b17c188fa0d55db60d379a65"
+    },
+    {
+      "path": "services/api/dist/ontologyBundles.js",
+      "bytes": 5705,
+      "sha256": "03813ea0d3d15044c582a590f7d742bb161716af3ecd3c6a489c8c8aea16acec"
+    },
+    {
+      "path": "services/api/dist/ontologyImports.js",
+      "bytes": 6623,
+      "sha256": "53b8444bce74c31122c3f99e62f2bd586960de709673a91ded701e45f78a4600"
+    },
+    {
+      "path": "services/api/dist/ontologySources.js",
+      "bytes": 4897,
+      "sha256": "75dbce548b834c35babc2fde991fd493da49a737a7e57297563e6fbb753dda03"
+    },
+    {
+      "path": "services/api/dist/operationalAudit.js",
+      "bytes": 8910,
+      "sha256": "ff4ccfb9f87985939a904e3de8bc7b999a86254183fe78674cd6f0ac34e68d29"
+    },
+    {
+      "path": "services/api/dist/operatorActionHistory.js",
+      "bytes": 1384,
+      "sha256": "33c10355adcf3731e9556dbc5cf7bf0aae33737abb92341d7a30d5acef16ae5d"
+    },
+    {
+      "path": "services/api/dist/packageRefresh.js",
+      "bytes": 3319,
+      "sha256": "9bd815287f4f4183d51bed590ccfd2711971028aa64af30973005289c0cdc9ea"
+    },
+    {
+      "path": "services/api/dist/pilotBaselineComparison.js",
+      "bytes": 8219,
+      "sha256": "bf5c1d2c80f969e918cfb0155431dd4fffdb6498001e855e4bb476cdc915bea4"
+    },
+    {
+      "path": "services/api/dist/pilotCameraReadyPackage.js",
+      "bytes": 9374,
+      "sha256": "6ba61c531f347d1c07525811b69501fffe8a562964dafb2474be20afd2f051de"
+    },
+    {
+      "path": "services/api/dist/pilotConferenceSubmissionPackage.js",
+      "bytes": 9299,
+      "sha256": "3074a420ec61ae359706f0fef5ded579f105e569e2a728e2e7fbc5ca5edd7b3e"
+    },
+    {
+      "path": "services/api/dist/pilotDatasetExecution.js",
+      "bytes": 8891,
+      "sha256": "614cddb72d993dc0ad0ba2059839b0af132232c726cf6741dfaf3330113462d4"
+    },
+    {
+      "path": "services/api/dist/pilotDeploymentPack.js",
+      "bytes": 6956,
+      "sha256": "326aa6356c0eb84d4a0f4d928c06247e4bdde759823e8c2ff09d7020e1a62c64"
+    },
+    {
+      "path": "services/api/dist/pilotDoiDepositPackage.js",
+      "bytes": 10393,
+      "sha256": "0a01c43782b9329ed77b6689d8d815e063ac1ed9a950267ebfc716d2bea4cdbf"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalAnalysisPackage.js",
+      "bytes": 14387,
+      "sha256": "be0f863ebf95667ee3eb98a92e022a33dbf7d7607cc6a1b03a3c3117d7357da9"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalCameraReadyPackage.js",
+      "bytes": 12717,
+      "sha256": "208769342181b0984ddf72313131e93f436ac5d9f6c9a56af1b5a712c02ea58a"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalDataAvailabilityPackage.js",
+      "bytes": 13130,
+      "sha256": "64da1c16d00f551e91c4848092dd8db5a1b1a01a05472d2a994b1cdf4b7996d2"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalDataPublicationPackage.js",
+      "bytes": 14019,
+      "sha256": "b0cb495d865e4223ac1adf48dc9790af4f820c8d4cf748c95f0c980696247c38"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalFinalSubmissionArchivePackage.js",
+      "bytes": 14719,
+      "sha256": "b81281a1434c6fc66a7eaa881e78b04310909fe2e1570c4d5a02f060cdb76d57"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalImpactEvidencePackage.js",
+      "bytes": 13341,
+      "sha256": "06b62982246b0aca7506ad32b8493f30a73a115caf62dbc7770fe5b3b65b5661"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalImpactReportPackage.js",
+      "bytes": 13445,
+      "sha256": "dced5829c133ed4a40a641929266ce540e6eaffbd574bf817cb5a9d1d4be7c96"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalLongTermStewardshipPackage.js",
+      "bytes": 13506,
+      "sha256": "5ffde087788ec8260b3afb023697975b70fed90bf51069fd9310a550b8f36842"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalManuscriptIntegrationPackage.js",
+      "bytes": 14266,
+      "sha256": "63153af48fe8ddb4b5994f4729e4c4ad6af852575b3a4cb108455b692a50e334"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalPostPublicationMonitoringPackage.js",
+      "bytes": 14372,
+      "sha256": "8e7eb44f95dc373781ab21b6739f0fb0360623b6f46b7b9decf4d2378672823a"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalPublicationReleasePackage.js",
+      "bytes": 14557,
+      "sha256": "7e619c6e980f2b12b63102433b4cd0fcdf4f94cc4190f54fa4573313fb53cf74"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalRepositoryDepositPackage.js",
+      "bytes": 13319,
+      "sha256": "d326555ea049b01e6db78578188d63a5e79f7e6ed8191231c375739f3b69b3f5"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalResultsComputationPackage.js",
+      "bytes": 13020,
+      "sha256": "27f2f619a8da1064d574c37ee6617ed0d3baaee2c74e5c4582dc6e6993b9225c"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalResultsReportingPackage.js",
+      "bytes": 18302,
+      "sha256": "d2422dabe4a8028b02a2b53761ec4f969bda149198dd33ef606ea1b5c0b4549c"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalReviewResponsePackage.js",
+      "bytes": 14063,
+      "sha256": "c55264fb860cc4fea206b9eb5db44f230fead49861f04d89ae31a699c1ad3230"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalStudyExecutionPackage.js",
+      "bytes": 13716,
+      "sha256": "855600b2f1f5844d5877f1e6b78e5bbb252921b28c85862ab8daea01febd1745"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalSubmissionReadinessPackage.js",
+      "bytes": 15279,
+      "sha256": "0b1fc42d082e81ce5a7f08c6e79ed2da9f84f8ee498a320213c19fca030db673"
+    },
+    {
+      "path": "services/api/dist/pilotEmpiricalSynthesis.js",
+      "bytes": 8254,
+      "sha256": "fc7f7f4549053e2f4febdce2b989a9b407655ea67dacc435a07412a460ca1d9e"
+    },
+    {
+      "path": "services/api/dist/pilotEvaluationMetrics.js",
+      "bytes": 6967,
+      "sha256": "3764393fc9bba7b4fd84cd56542474d01d00aec293c47dee58b8954e5379be57"
+    },
+    {
+      "path": "services/api/dist/pilotFindingsReport.js",
+      "bytes": 7871,
+      "sha256": "8b7ef647ff00ba718b24c49cced584b94752a9ca36db1beb1fb2aab4a16726ac"
+    },
+    {
+      "path": "services/api/dist/pilotGovernanceHandoverPackage.js",
+      "bytes": 11947,
+      "sha256": "af8b5ecae41a81da6627a99f1a4d42a5c2ae0ae21f4c942f8e6b2b6f38fce1c9"
+    },
+    {
+      "path": "services/api/dist/pilotMaintenancePackage.js",
+      "bytes": 10133,
+      "sha256": "de9aad156c73f16333a22433e89f3f7308faf0b07f3b947d8a673e374160418b"
+    },
+    {
+      "path": "services/api/dist/pilotManuscriptPackage.js",
+      "bytes": 9222,
+      "sha256": "7feceb609dbf746dd26ccb6b4c2158325a15064f496c8328b5e25cf2941983a3"
+    },
+    {
+      "path": "services/api/dist/pilotObservationAnalysis.js",
+      "bytes": 4838,
+      "sha256": "cd2a7294d03e78bfd829ffc855dcdb7ca9f154df54aa5d028bb59084d829a4e1"
+    },
+    {
+      "path": "services/api/dist/pilotOperationalLaunchPackage.js",
+      "bytes": 10818,
+      "sha256": "ce74b6163d3a62cc5b36624a438ae3e8a7fe59ca57364d13ec9ea696453f3734"
+    },
+    {
+      "path": "services/api/dist/pilotParticipantFeedback.js",
+      "bytes": 6517,
+      "sha256": "f8365a8db27749562aceec91a42eeda2d583c21b795d9a693ee809a5678f827d"
+    },
+    {
+      "path": "services/api/dist/pilotPreservationPackage.js",
+      "bytes": 9843,
+      "sha256": "30453556adb1e1079eda9ce2abfc84f90a90e6c6846554f54dd541084e31a9e2"
+    },
+    {
+      "path": "services/api/dist/pilotReadinessGate.js",
+      "bytes": 6206,
+      "sha256": "0b19b26b9bc33a995e74d60528033ab9aa935b91e8eece01715df78283807d98"
+    },
+    {
+      "path": "services/api/dist/pilotRehearsalExecution.js",
+      "bytes": 6956,
+      "sha256": "882b7335080424f712b819bb3575742d1607b490f477bdd99f978ef29497ad12"
+    },
+    {
+      "path": "services/api/dist/pilotRehearsalPack.js",
+      "bytes": 5451,
+      "sha256": "e9656e028ccaab52c7f057d3a055200769224dbd322ba433eba1c2348a139710"
+    },
+    {
+      "path": "services/api/dist/pilotReleaseArchivePackage.js",
+      "bytes": 7923,
+      "sha256": "49ef9636c8d51fc1d08d0a812098bf904182812848c0a110b726aea930b2559a"
+    },
+    {
+      "path": "services/api/dist/pilotRepositoryReleasePackage.js",
+      "bytes": 9203,
+      "sha256": "03309a9058da2c9bdd8f4f25e58f0e69aa34ae51d9e13ebf5f8a48db01b05861"
+    },
+    {
+      "path": "services/api/dist/pilotResearchWritingPackage.js",
+      "bytes": 13054,
+      "sha256": "0dfed16f6f5d1007c080e47a9a0abb08ca9a5c29b086ae0b3a93a98142ab4a5b"
+    },
+    {
+      "path": "services/api/dist/pilotStewardshipReviewPackage.js",
+      "bytes": 10464,
+      "sha256": "cd3c432b0bd03fab58cb3ff8fbc7f5ee26ea11f09b87d6e457ad21b0b21832f3"
+    },
+    {
+      "path": "services/api/dist/pilotStudyDossier.js",
+      "bytes": 9512,
+      "sha256": "9b7317aad9d4eac8033b6dee87e1551bee722ab869c433f7250a6c84cd2cc3b4"
+    },
+    {
+      "path": "services/api/dist/pilotSystemConsolidationPackage.js",
+      "bytes": 14734,
+      "sha256": "b23ed772575ad98abe1049aeb752107d190de2a4ebd65668822e88c3a9d6953f"
+    },
+    {
+      "path": "services/api/dist/piveau.js",
+      "bytes": 12654,
+      "sha256": "3ddb8683feac679e3184df09bf17d41c9f86b9672b09e405d779cf7cf2a7ce06"
+    },
+    {
+      "path": "services/api/dist/piveauComparison.js",
+      "bytes": 3766,
+      "sha256": "4e4228f1d124852ca8dc20fc3b2200abd7cc67791997f7765a1a8e126afc1bab"
+    },
+    {
+      "path": "services/api/dist/piveauHistory.js",
+      "bytes": 3138,
+      "sha256": "89ea8976e30b32625a861c0b1ab70d2095281774a42fa7a78ea113045077920f"
+    },
+    {
+      "path": "services/api/dist/piveauStatus.js",
+      "bytes": 4553,
+      "sha256": "e5d68df4f35799110719ec94499aa7e3503cb69c32b26aa709e2a5c50791298a"
+    },
+    {
+      "path": "services/api/dist/portalRecordPlans.js",
+      "bytes": 14094,
+      "sha256": "85dc87a9d733c7b239ce1f88768727150679ee5f1974b7b8ade02137fd289a9a"
+    },
+    {
+      "path": "services/api/dist/portalRecordRemote.js",
+      "bytes": 9882,
+      "sha256": "b5477d31e6650bdafba150b4f31f85ecec3a6a41c0443aed4ddaa55cf22cc5aa"
+    },
+    {
+      "path": "services/api/dist/portalRecordState.js",
+      "bytes": 7787,
+      "sha256": "a780f9c023400028af522f9fafa8a2bc600aa42f488675d190cd593390b66881"
+    },
+    {
+      "path": "services/api/dist/portalStatus.js",
+      "bytes": 14905,
+      "sha256": "ad27e474a3a0a5b44378946d88ad0f13d37ffadd822fbff11e26302c5b951ceb"
+    },
+    {
+      "path": "services/api/dist/portalTargets.js",
+      "bytes": 17042,
+      "sha256": "6242e3fc65d5dee6b13a3ddfc708b0abdaa72a7a32bce847612c29629b0005d9"
+    },
+    {
+      "path": "services/api/dist/principalStore.js",
+      "bytes": 4225,
+      "sha256": "d64f0a0558573a6ba2d4381563387d31f5f9fb5f30cfe0ced73171324d99b5aa"
+    },
+    {
+      "path": "services/api/dist/processEventCollection.js",
+      "bytes": 6345,
+      "sha256": "dd5ac9dd70ec02ff72d920685f24281bc6ffc376403bed538802e03287894f08"
+    },
+    {
+      "path": "services/api/dist/processEventLog.js",
+      "bytes": 9068,
+      "sha256": "99e6aac46f0287d5e0e4fbe497aa4d5aa947caf345fe67b96c03f67e84699ccf"
+    },
+    {
+      "path": "services/api/dist/processEventXes.js",
+      "bytes": 9189,
+      "sha256": "cea2c971a0274631c5b593f8a81c973e8203284a4ce7e865dab824e4bd9138ff"
+    },
+    {
+      "path": "services/api/dist/publicArtifactObservation.js",
+      "bytes": 2118,
+      "sha256": "c66e1e367bea97d69ae427656f0c7ef88a373048c0e5748d61587a0cda04a6d1"
+    },
+    {
+      "path": "services/api/dist/publicDistribution.js",
+      "bytes": 14328,
+      "sha256": "b9caa4f99cc4fcc99ff9e89577d8a9cc4584e3cd03f0d1298ceca57adfb5725a"
+    },
+    {
+      "path": "services/api/dist/publicDistributionObservation.js",
+      "bytes": 5865,
+      "sha256": "57387f7b0d0724d3f27eb7c9edf6783770efcc6cd8a970ace3750ba07a85185b"
+    },
+    {
+      "path": "services/api/dist/publicDistributionStorage.js",
+      "bytes": 1489,
+      "sha256": "952829354493256bd180506928c0317d3d6cccc1c273adee76bb4d4c334fc371"
+    },
+    {
+      "path": "services/api/dist/publicRdfDistribution.js",
+      "bytes": 16103,
+      "sha256": "5a5bbf501291df52b07745499293e0486b089dc7b94ca8bf5a91dd3ddfc6d396"
+    },
+    {
+      "path": "services/api/dist/publicationHandoff.js",
+      "bytes": 13867,
+      "sha256": "90b8be61a478f26256553851dfaf29df02ccda2ebd902b2c1e1caca35a5fb6f0"
+    },
+    {
+      "path": "services/api/dist/publicationMetadata.js",
+      "bytes": 7653,
+      "sha256": "b635f9455cfebd98609be87d19e525506a186854b90149f7abc12e8fc3f3b246"
+    },
+    {
+      "path": "services/api/dist/publicationPayloadFiles.js",
+      "bytes": 4333,
+      "sha256": "bb49181f0226fe423a3dd86c37486b0e5eadc6eb4bad2f9fb6852fddaa1edb80"
+    },
+    {
+      "path": "services/api/dist/publicationWorkflow.js",
+      "bytes": 16950,
+      "sha256": "7d366863ec5de2e8cdf59eeda11e78d8e7598fb914520f41bc0c4c97f6968853"
+    },
+    {
+      "path": "services/api/dist/rdfCollectionRetention.js",
+      "bytes": 16489,
+      "sha256": "2bbc61aa9400ac2d5d48cde5a745315f9673a350d97f494bb27e877b03dd6c9d"
+    },
+    {
+      "path": "services/api/dist/rdfStore.js",
+      "bytes": 1728,
+      "sha256": "2458d787e5703b16fcd794487432c15673e93f9e22327d09f98470aa6def2f72"
+    },
+    {
+      "path": "services/api/dist/releaseFreeze.js",
+      "bytes": 2934,
+      "sha256": "cbb590cb4ab34f095f210adc8896c6f0e09081fbbf87c21a7be77267a1218918"
+    },
+    {
+      "path": "services/api/dist/researchCoreArchitectureFreezePackage.js",
+      "bytes": 20543,
+      "sha256": "41073f28c64474041c5eac5f24457fe882d00999b5848f3ba6d9c0b0617b668d"
+    },
+    {
+      "path": "services/api/dist/researchCoreAuditReportPackage.js",
+      "bytes": 13189,
+      "sha256": "caea35e6dbc28bb289b232d222ef0cdd23795f3dad08c4d7650ea1b795f36482"
+    },
+    {
+      "path": "services/api/dist/researchCoreDistributionPackage.js",
+      "bytes": 14075,
+      "sha256": "799e9b0b8e2736cd72754619e3a78a0ac659a3caef289554e7ac83e93573e2b3"
+    },
+    {
+      "path": "services/api/dist/researchCoreExtractionPackage.js",
+      "bytes": 14907,
+      "sha256": "4a4bc74b067cb9c7f2cc7cbc1b269d1fba66d663b210afe4109b8bd993dd3206"
+    },
+    {
+      "path": "services/api/dist/researchCoreFinalReviewPackage.js",
+      "bytes": 12436,
+      "sha256": "1554132a357a4142049aee1c6a41cf3f57bd69364f41139b90341e1cdd039954"
+    },
+    {
+      "path": "services/api/dist/researchCoreReleaseCapsulePackage.js",
+      "bytes": 13477,
+      "sha256": "e0b8ecf538ebb5f36bb913e702bbaea6acc643f57b58681391adf1c37d2011ad"
+    },
+    {
+      "path": "services/api/dist/researchCoreReviewerHandoffPackage.js",
+      "bytes": 15384,
+      "sha256": "93116e6360ade459856c38be5bc24b1184ad6f747081fe8494349fa0722ebc98"
+    },
+    {
+      "path": "services/api/dist/researchCoreTraceabilityMatrixPackage.js",
+      "bytes": 14405,
+      "sha256": "c1229bfec046b40498a30df5fbe64b12701dc5fba5342e36ca8b2618ba509009"
+    },
+    {
+      "path": "services/api/dist/routes/approvalOperatorRouter.js",
+      "bytes": 9149,
+      "sha256": "68a8dcc7ccf994059e52df6f4d8937b7169c1ab519c323d3021667487c5cf7a2"
+    },
+    {
+      "path": "services/api/dist/routes/archivalReleaseRouter.js",
+      "bytes": 6979,
+      "sha256": "ea1d2380c5787aed970b380f8e28158dc5e82ea2e4143e229e89ed9416582d84"
+    },
+    {
+      "path": "services/api/dist/routes/artifacts.js",
+      "bytes": 559,
+      "sha256": "d786d2f244c673bb1dd36fd2b2ced08f27dc70b2310bd0efb6df31c5deee72fe"
+    },
+    {
+      "path": "services/api/dist/routes/artifactsRouter.js",
+      "bytes": 2571,
+      "sha256": "f82511cc5e42b1b266badfdc03c5bf8d7c9279fdec42706e01dee942dc745269"
+    },
+    {
+      "path": "services/api/dist/routes/auditOperationsRouter.js",
+      "bytes": 7845,
+      "sha256": "963efea8465b9c5635cdbcbfcc2b78946c812d30b8754d3b5e1eaf8d4eabf279"
+    },
+    {
+      "path": "services/api/dist/routes/composedRdfRouter.js",
+      "bytes": 12072,
+      "sha256": "fa86a71cbedc616db4a291a66a0abd3d06753c5c0f594b35ccb291c1efb953b3"
+    },
+    {
+      "path": "services/api/dist/routes/connectorRouter.js",
+      "bytes": 28670,
+      "sha256": "97c5b19b042198b6ac4d4d7e0f8b39eb6e592849e175638ebd20d3ddfe89e1ca"
+    },
+    {
+      "path": "services/api/dist/routes/connectors.js",
+      "bytes": 4334,
+      "sha256": "70dbb4115027f02ce0a22d69ccd891b8fa2a7064a218f9477864cd6ad0c60377"
+    },
+    {
+      "path": "services/api/dist/routes/csvOriginalSourceRouter.js",
+      "bytes": 3676,
+      "sha256": "2b0a44b305c05fe4110665038c3b6cc69100d1cd86ac9f509cfc18b735cc4765"
+    },
+    {
+      "path": "services/api/dist/routes/csvReviewWorkspaceRouter.js",
+      "bytes": 8743,
+      "sha256": "d197184c137d7ac24c6b70b3a59203f942321e336bc1708c9f00be2f7cceeff2"
+    },
+    {
+      "path": "services/api/dist/routes/datasetVersionLinksRouter.js",
+      "bytes": 5999,
+      "sha256": "0de08790499654fd3662ada83fb11fbe4f1be1b35cf0281da719100d376d98e0"
+    },
+    {
+      "path": "services/api/dist/routes/docs.js",
+      "bytes": 1182,
+      "sha256": "789863421f793a742a8bfbd399712638e5e0dd1a8a3caf9cfa8ed1b22d362162"
+    },
+    {
+      "path": "services/api/dist/routes/docsRouter.js",
+      "bytes": 11991,
+      "sha256": "ac0ebec848323ea0b3bb96eeb9dcedd450492e114b6afad06812078af0ff01b7"
+    },
+    {
+      "path": "services/api/dist/routes/domainArtifactSummaryRouter.js",
+      "bytes": 8708,
+      "sha256": "a6023454f274fbf11d1df90e02bf38d55bb936a3734d6957bf9219b0798b018e"
+    },
+    {
+      "path": "services/api/dist/routes/evaluationRouter.js",
+      "bytes": 8264,
+      "sha256": "249d796931671c394a929e7c21f7436931ca85c41348137769942ad9c03c478a"
+    },
+    {
+      "path": "services/api/dist/routes/index.js",
+      "bytes": 1054,
+      "sha256": "3f7ae162dd5725f83811ff376402078348bc355ae7b6902ff3ffaeb579fc908c"
+    },
+    {
+      "path": "services/api/dist/routes/instanceShaclRouter.js",
+      "bytes": 5856,
+      "sha256": "711a6c7cbec8843458109f1cb8310d5fabdc2cb4e65f915098d40602950d048e"
+    },
+    {
+      "path": "services/api/dist/routes/jobLifecycleRouter.js",
+      "bytes": 16330,
+      "sha256": "ade1aab38c453def0b7812624327b013046926cf347dfb5398a1275945f5ab1b"
+    },
+    {
+      "path": "services/api/dist/routes/jobs.js",
+      "bytes": 5800,
+      "sha256": "f3206ae8f79d7d291168806a01e17ba21f8f39ea4a8d3ec30a9eae387e1a54ce"
+    },
+    {
+      "path": "services/api/dist/routes/legacyArtifactAuditRouter.js",
+      "bytes": 1089,
+      "sha256": "aad259009cc249530fae7d75b1c5b3ca92c0ebe608a0e3c0c5709d648a4dd00d"
+    },
+    {
+      "path": "services/api/dist/routes/localOperationsRouter.js",
+      "bytes": 6769,
+      "sha256": "b4d5b3725425054120f068b19d88fbb38ea1ac98f4acca8866082aae44cc6f72"
+    },
+    {
+      "path": "services/api/dist/routes/ops.js",
+      "bytes": 1027,
+      "sha256": "745dd133a158ba4c212df50913e73ad738990cb874df24db5fdb1ebed44ea50e"
+    },
+    {
+      "path": "services/api/dist/routes/opsHealthRouter.js",
+      "bytes": 6685,
+      "sha256": "27d046b1a51bc939e6de649c05c04e7b721d630bd781bc108bd75b1d36c8f2ea"
+    },
+    {
+      "path": "services/api/dist/routes/orchestrationOverviewRouter.js",
+      "bytes": 996,
+      "sha256": "725089f17d1d1528608b6c347488f5951355f0f22143c408aa717d055d6a683b"
+    },
+    {
+      "path": "services/api/dist/routes/portalRecordTargetsRouter.js",
+      "bytes": 7498,
+      "sha256": "50b1442ab1eef0e489accc1684df69748f0bdac2ec4f0031ccaf46b0c125cdc9"
+    },
+    {
+      "path": "services/api/dist/routes/portalStatusRouter.js",
+      "bytes": 1860,
+      "sha256": "679d506a9666ef1164232961c241c99e68d368dd02a162dd2281445c71a0e65f"
+    },
+    {
+      "path": "services/api/dist/routes/portalTargetsRouter.js",
+      "bytes": 3324,
+      "sha256": "2ccb0cae19180c4f1799bab06f4f75e2f9485cf3aeb8a64fa0482134350ff247"
+    },
+    {
+      "path": "services/api/dist/routes/previewArtifactAccessRouter.js",
+      "bytes": 4074,
+      "sha256": "65c8f55f15e7f68d44d279fb161c34b29ad2ca50efd97ddda894ab84198c781b"
+    },
+    {
+      "path": "services/api/dist/routes/privacyValidationRouter.js",
+      "bytes": 11196,
+      "sha256": "68f9087b52ed3bd98125a4921972a0222bec0a4954b61f4f123f007d7db20c94"
+    },
+    {
+      "path": "services/api/dist/routes/publicationPackageRouter.js",
+      "bytes": 18935,
+      "sha256": "1ab8dbb7c4ec75efc78db0e7aa9be01467589b23475659645db6faa17638836b"
+    },
+    {
+      "path": "services/api/dist/routes/publicationWorkflowRouter.js",
+      "bytes": 4737,
+      "sha256": "adf13d8809465bbc088ad2a091781c6980f2c9794efaa543dfae38a89c5aff3b"
+    },
+    {
+      "path": "services/api/dist/routes/rdfCollectionRetentionRouter.js",
+      "bytes": 6925,
+      "sha256": "a7a72c5b5594e9c92d1ceb7454feda1177b57d60e83c77cf20dc34c9d642af47"
+    },
+    {
+      "path": "services/api/dist/routes/readinessArtifactsRouter.js",
+      "bytes": 125716,
+      "sha256": "d0db41f65e4b3d7c6eead483ff8d78be4e7e5f0b4efc76c35fb0ad8292794fce"
+    },
+    {
+      "path": "services/api/dist/routes/registerApiRoutes.js",
+      "bytes": 4683,
+      "sha256": "12914d07770053a98c04846d2a738f62a2739870209620e7dfaddceabab7c506"
+    },
+    {
+      "path": "services/api/dist/routes/release.js",
+      "bytes": 721,
+      "sha256": "53a92c46f6d6f1060ff0aa1159d1fb4dc3ddbb0a4b820ce56aec13724dbb9e6c"
+    },
+    {
+      "path": "services/api/dist/routes/runtimeWorkerRouter.js",
+      "bytes": 8353,
+      "sha256": "966cd716a055e92e06c78ab78aa0d4437de047de6dbe9fb90767a2022f65d24a"
+    },
+    {
+      "path": "services/api/dist/routes/semanticMappingRouter.js",
+      "bytes": 23510,
+      "sha256": "1f0fe9f7d373698b4fb7f374c4e77c5355edb282a3c7e655e7d0aae6af49d5e5"
+    },
+    {
+      "path": "services/api/dist/routes/stewardship.js",
+      "bytes": 11288,
+      "sha256": "09a28a72f202baa02806b22b44468f4055e832ad4113650f818944578fd76854"
+    },
+    {
+      "path": "services/api/dist/routes/stewardshipRouter.js",
+      "bytes": 8865,
+      "sha256": "1f270b1754fb4f50ecd05e2ca5694b710e8e2ffe5447d6c661f8fbd6af11bda9"
+    },
+    {
+      "path": "services/api/dist/routes/types.js",
+      "bytes": 44,
+      "sha256": "01ae2a5b120382f9a648ced7ee8507493a134f216d100fc61600c6c9738235d2"
+    },
+    {
+      "path": "services/api/dist/routes/userStatisticsRouter.js",
+      "bytes": 890,
+      "sha256": "f2814d79e0ad1ca341e9da84ddf933a672eb1efab216241efca872ac10d1f3d6"
+    },
+    {
+      "path": "services/api/dist/routes/workbenchDraftsRouter.js",
+      "bytes": 3289,
+      "sha256": "7ca9386053559d6a09a4ade6ff292afbe3edc96000cf6588aa46dea0863950b4"
+    },
+    {
+      "path": "services/api/dist/routes/zeebeExecutionRouter.js",
+      "bytes": 3391,
+      "sha256": "03d01539d07340d96a52eacdbd21c01124534ce15e75fd29fa9392ed5bb17316"
+    },
+    {
+      "path": "services/api/dist/rowRelationReviews.js",
+      "bytes": 3302,
+      "sha256": "5f0ba82f966759a56c061cb8fe29b80fbb67a69de0b31631a391b300f8c76b5f"
+    },
+    {
+      "path": "services/api/dist/rowRelations.js",
+      "bytes": 9440,
+      "sha256": "7577ffc4eea919d75c8a8329cd90434054932f79a2a4f2e84ded97ec4df4e993"
+    },
+    {
+      "path": "services/api/dist/rowSubjectModels.js",
+      "bytes": 27526,
+      "sha256": "cd39533c72414532287865119eb01ee955de20af247618a4d99258e5c2e96bf2"
+    },
+    {
+      "path": "services/api/dist/runtimeEquivalenceHarness.js",
+      "bytes": 3434,
+      "sha256": "8968f343555e8df5252f6235802101ca2b44246ae9fee1d7676a01b26dbe9643"
+    },
+    {
+      "path": "services/api/dist/semanticComputation.js",
+      "bytes": 3271,
+      "sha256": "00e33a7e2139b781a2f9f0f59dde9abe2cc45c9136e92920fef391a33230f50f"
+    },
+    {
+      "path": "services/api/dist/semanticComputationAdmission.js",
+      "bytes": 5709,
+      "sha256": "5f55a615431c17428167c22516cb75eb11307f2a405fbc6a18bcd737a9215765"
+    },
+    {
+      "path": "services/api/dist/semanticIdentity.js",
+      "bytes": 7720,
+      "sha256": "4d1a853c2ab11f20804978fb15d9e5431e7f25b3750f44c42eda78930c3435d6"
+    },
+    {
+      "path": "services/api/dist/semanticMappings.js",
+      "bytes": 10110,
+      "sha256": "702856544864b4a570e5dfbb5c7cc40e100b74dc4a39d2b035571833f8b730b9"
+    },
+    {
+      "path": "services/api/dist/semanticReplay.js",
+      "bytes": 20511,
+      "sha256": "77189e28bc96ba5b5f49f9fc00a4612a221fcdbaacbebc682432ab05123786de"
+    },
+    {
+      "path": "services/api/dist/semanticReplaySoftware.js",
+      "bytes": 3873,
+      "sha256": "287bad6b9ecfc547b6946e53ee8e24591023a1e525ad630e82682f24f25fc95f"
+    },
+    {
+      "path": "services/api/dist/semanticValidationHandoff.js",
+      "bytes": 4637,
+      "sha256": "f42e4efcb0d47ef7e5febc77267f780db5e57f0e3eb9636523ed76895bbacb3a"
+    },
+    {
+      "path": "services/api/dist/semanticWorkflow.js",
+      "bytes": 8323,
+      "sha256": "114bfeb98cf08b464160e1858a3c56290bf016a6d4a9a17e47cf62dc3b8284e9"
+    },
+    {
+      "path": "services/api/dist/serveJobArtifact.js",
+      "bytes": 1643,
+      "sha256": "c3b3c84d31046791f27712468abc23403255940256005ea83518596cb43509af"
+    },
+    {
+      "path": "services/api/dist/serviceStatus.js",
+      "bytes": 17565,
+      "sha256": "13d412f74d1058c75bbbb92537212a6e686063009dcaabbb599652cf32f013bf"
+    },
+    {
+      "path": "services/api/dist/serviceStatusStore.js",
+      "bytes": 8689,
+      "sha256": "7b539241cd5978ab99befe426685dfbb364fae32ae93877d62efb77b830137b4"
+    },
+    {
+      "path": "services/api/dist/signoff.js",
+      "bytes": 10170,
+      "sha256": "bf2b998d39b5cc3f0fbd30b5e0dace2205474e825e5b88e4fa49b5cf8e3ce214"
+    },
+    {
+      "path": "services/api/dist/stewardWorkbench.js",
+      "bytes": 2525,
+      "sha256": "b15129774dbf48b7f0a990282494ec7e3529701e4034d4d540331bc6b9a2cf2e"
+    },
+    {
+      "path": "services/api/dist/targetRelationReviews.js",
+      "bytes": 10558,
+      "sha256": "42a45c65ed937e5f11e90f3f1022d190316a2d6d9434d0a63a58852ad9cf0888"
+    },
+    {
+      "path": "services/api/dist/targetRowRelations.js",
+      "bytes": 29363,
+      "sha256": "be8515bdf0a36d0a3a87577713470e321243288140dfb5a729f6427057ad2308"
+    },
+    {
+      "path": "services/api/dist/userStatistics.js",
+      "bytes": 8212,
+      "sha256": "3ef9279c0e8bd1f70015bb375de0ae2b628c6bee47732150949a8f336a834a40"
+    },
+    {
+      "path": "services/api/dist/validators.js",
+      "bytes": 6140,
+      "sha256": "3a07a458ab64520a8e05f2ef383a71120ee07ab0ce306c54805bb0d248a3666c"
+    },
+    {
+      "path": "services/api/dist/workbenchDrafts.js",
+      "bytes": 19290,
+      "sha256": "9e828713a13f7c0b87e67237f8c10a735c1525c590a14b10ba671282e1720497"
+    },
+    {
+      "path": "services/api/dist/workingRevisions.js",
+      "bytes": 15704,
+      "sha256": "bdd71a98bded1f80062371ecccb0c7f2c5b0241cd4c1da6c3cc21fc00285a04a"
+    },
+    {
+      "path": "services/api/dist/zeebeExecution.js",
+      "bytes": 5198,
+      "sha256": "e6f4e44822bceb74c16845903c63efaa4f9fc048c0c7609237170efd1e026ac7"
+    },
+    {
+      "path": "services/api/package.json",
+      "bytes": 1600,
+      "sha256": "d4a2490a783060733c4a2e1c2f85b92f3ea9caca906c441d32719ca0573fe6b7"
+    }
+  ],
+  "scope": {
+    "observedFiles": "api-code-compiled-core-and-package-lock-notices",
+    "dependencies": "lockfile-only-not-installed-bytes",
+    "loadedModules": "not-attested",
+    "interpreterBinaryAndFlags": "not-preserved",
+    "externalEnvironment": "not-preserved"
+  }
+}

@@ -1,0 +1,25 @@
+# Explicit real BPMN coordination, replacing the contract-only worker mode.
+# Use together with docker-compose.yml and --profile camunda.
+services:
+  api:
+    environment:
+      SODPUB_EXECUTION_ENGINE: zeebe
+      SODPUB_WORKER_TOKEN: ${SODPUB_WORKER_TOKEN:?Set a random SODPUB_WORKER_TOKEN with at least 32 characters}
+  worker:
+    environment:
+      SODPUB_WORKER_MODE: zeebe
+      SODPUB_WORKER_API_URL: http://api:8080
+      SODPUB_WORKER_TOKEN: ${SODPUB_WORKER_TOKEN:?Set a random SODPUB_WORKER_TOKEN with at least 32 characters}
+      ZEEBE_GRPC_ADDRESS: zeebe:26500
+      CAMUNDA_OAUTH_DISABLED: "true"
+      CAMUNDA_SECURE_CONNECTION: "false"
+      ZEEBE_INSECURE_CONNECTION: "true"
+    depends_on:
+      api:
+        condition: service_healthy
+      zeebe:
+        condition: service_started
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777,size=64m

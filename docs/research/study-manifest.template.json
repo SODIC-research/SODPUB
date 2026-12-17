@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "sodpub-study-manifest-1",
+  "studyId": null,
+  "evidenceKind": "observed-pilot",
+  "allocationSeed": null,
+  "protocolFile": "protocol.md",
+  "analysisPlanFile": "analysis-plan.md",
+  "instrumentsFile": "instruments.md",
+  "software": {
+    "version": null,
+    "sourceArchiveFile": "software/sodpub-source.zip",
+    "dependencyLockFile": "software/package-lock.json"
+  },
+  "conditions": {
+    "A": { "tools": [{ "name": null, "version": null }], "instructionsFile": "instructions/A.md" },
+    "B": { "tools": [{ "name": null, "version": null }], "instructionsFile": "instructions/B.md" },
+    "C": { "tools": [{ "name": "SODPUB local orchestration", "version": null }], "instructionsFile": "instructions/C.md" }
+  },
+  "datasets": [
+    { "slot": "D1", "datasetId": null, "sourceFile": "datasets/D1/source.csv", "referenceFile": "datasets/D1/reference.json", "provenanceFile": "datasets/D1/provenance.md" },
+    { "slot": "D2", "datasetId": null, "sourceFile": "datasets/D2/source.csv", "referenceFile": "datasets/D2/reference.json", "provenanceFile": "datasets/D2/provenance.md" },
+    { "slot": "D3", "datasetId": null, "sourceFile": "datasets/D3/source.csv", "referenceFile": "datasets/D3/reference.json", "provenanceFile": "datasets/D3/provenance.md" },
+    { "slot": "D4", "datasetId": null, "sourceFile": "datasets/D4/source.csv", "referenceFile": "datasets/D4/reference.json", "provenanceFile": "datasets/D4/provenance.md" },
+    { "slot": "D5", "datasetId": null, "sourceFile": "datasets/D5/source.csv", "referenceFile": "datasets/D5/reference.json", "provenanceFile": "datasets/D5/provenance.md" },
+    { "slot": "D6", "datasetId": null, "sourceFile": "datasets/D6/source.csv", "referenceFile": "datasets/D6/reference.json", "provenanceFile": "datasets/D6/provenance.md" }
+  ]
+}

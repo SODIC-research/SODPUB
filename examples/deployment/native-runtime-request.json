@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "sodpub-native-runtime-request-1",
+  "installation": {
+    "directory": "/replace-with-private-native-candidate",
+    "manifestSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "actor": "Replace with operator identity",
+  "rationale": "Bind the preserved candidate to explicit native API and frontend configuration",
+  "data": "restored",
+  "profileId": null,
+  "hostEnvironment": ["PATH"],
+  "environmentFiles": [],
+  "environmentOverrides": {},
+  "api": { "host": "127.0.0.1", "port": 8080, "shutdownTimeoutMs": 30000 },
+  "frontend": { "host": "127.0.0.1", "port": 5173 }
+}

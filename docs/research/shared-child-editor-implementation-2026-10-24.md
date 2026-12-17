@@ -1,0 +1,27 @@
+# Own child identity workbench implementation — 2026-10-24
+
+Unreleased after finalized **1.145.0**. See the [workbench guide](../architecture/shared-child-editor.md). This records source implementation and compilation/static observations, **not functional verification**.
+
+A new bilingual child identity component provides explicit inherited/own selection, ordered column positions, incomplete/duplicate draft guidance and separate entity/occurrence/conflict findings. The child editor normalizes the explicit policy and checks actual ordinary/shared method, source revision, canonical definition and source/ancestor identity binding before accepting a preview response. Changing identity uses existing dirty/confirmation/activity guards. The presence explorer supports bound schema 2 with actual identity excerpts and existing presence observations; reads are bounded, cancellable and fatal-UTF-8 decoded.
+
+Core child drafts preserve bounded unfinished own tuples; the existing server/browser checkpoint system reuses that guard and requires explicit restoration/fresh confirmation. Child templates preserve default version 1 and use a strict version 2 for own identity. Local relationship template import chooses actual target identifier bindings by its explicit target key. Local reference arity follows the target, and different arity clears old field selections. Local/separate preview guards now include existing JSON-list methods as well as shared mode; the earlier hardcoded lists omitted supported list methods.
+
+Separate row explorers support schema 4 and distinct-source versus occurrence units. Model/foreign-review/RDF summaries show own columns and entity/occurrence counts; same-row target absence is explained separately. The backend chooser now makes current shared contexts selectable while retaining all-current and stable-primary-review requirements. No review, checkpoint, template, queue or RDF artifact was actually created/imported/executed by the agent.
+
+Evidence is retained under `data/implementation-shared-child-editor-2026-10-24/`: before snapshots, core/workspace/full-build logs, source/contract/link observations, unchanged source-archive hash and limited development availability. Source metrics include the new component. Root and all package versions remain 1.145.0; changes are Unreleased. Source and compilation cannot prove browser behavior, serialization equivalence or semantic correctness.
+
+| Observation | Recorded result |
+|---|---|
+| Core compilation | Exit 0; `core-editor-build.log`. |
+| Workspace type checks | Initial and final passes exit 0; `typecheck-initial.log`, `typecheck-final.log`. |
+| Complete production build | Core/API/worker/frontend exit 0; `full-build-initial.log`. Existing Vite large-chunk warning remains. |
+| OpenAPI generation | Exit 0; `openapi-export.log`. Backend own-identity policy remains advertised; templates are portable files, not new API routes. |
+| Source observations | Seventeen implementation hashes and four unchanged core/backend boundaries; `source-checks.json`. AST inspection finds 26 own-identity labels in each language with identical key sets; this is not linguistic evaluation. Both template versions and the explicit version branch are present in source; no round trip was executed. |
+| Documentation links | Eight affected documents, 596 local links checked, none missing; `documentation-links.json`. README/Unreleased changelog now consolidate the identity increments and describe remaining inference/cross-model merging separately. |
+| Finalized software archive | SHA-256 unchanged: `0466a908979e0674611da371b9c20da3a0bc57e3bfa1d4dfc16b9960d7cfa1c8`; root/all workspaces remain 1.145.0. `source-release-hash.json`. No source archive rebuild, tag or publication. |
+
+No unit, fixture, functional/API/CSV/model/RDF, browser, concurrency/recovery, broker/container or portal tests were run or added. No domain HTTP request or identity/draft/template/helper example was executed. Deferred verification includes inherited and own controls, ordered tuples and leading zeros, empty/duplicate/renamed/out-of-range draft positions, actor/account/job/source switching, explicit restore and dirty/activity overlap, version-1 equality and version-2 round trips/refusal, all ancestor/presence/conflict combinations, every local/separate endpoint and tuple arity, positional absence, scalar/list/shared preview guards, original row/list mappings, row schemas 2/4, malformed/oversized/stale/cancelled replies, current/stale target selection, entity versus reference labels, RDF/queued/download/composition equivalence and unchanged old workflows.
+
+The prior normal PTY **67557** was observed live and stopped through `q`, exit zero, with API/frontend stopped and data ownership released. No force-kill or claim removal/recovery was performed. Normal session control, direct ownership and read-only availability observations are recorded separately after source compilation.
+
+`before-development-start.json` records free 5173/8080 ports, no matching development/API processes and absent root/API-workspace owner claims. The restored normal PTY is **22536**, with coordinator PID **15860** and direct API child PID **12680**. At **2026-10-24 16:52:30 UTC**, health, authentication configuration and frontend each returned HTTP 200. `development-availability.json` records only availability; `data/local-development/current.json` retains owner identity and `q` control. No source files were edited after restoration.

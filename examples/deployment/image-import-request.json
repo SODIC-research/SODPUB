@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "sodpub-image-import-request-1",
+  "installation": {
+    "directory": "../../data/installation-target-2026-11-23",
+    "manifestSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "dockerContext": "default",
+  "expectedEngineId": "REPLACE_WITH_SELECTED_DAEMON_ID",
+  "actor": "REPLACE_WITH_OPERATOR_NAME",
+  "rationale": "Import the selected preserved image contents for the new offline installation."
+}

@@ -1,0 +1,14 @@
+node_modules
+.DS_Store
+dist
+/data/
+/.sodpub-build/
+/apps/*/data/
+/services/*/data/
+/packages/*/data/
+.env
+*.log
+coverage
+*.tsbuildinfo
+test-results
+playwright-report

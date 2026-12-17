@@ -1,0 +1,330 @@
+{
+  "run": "data/eswc2027-supplementary-evaluation/attempt-01",
+  "frozenAt": "2026-12-15T21:06:54.209Z",
+  "primaryPin": "5845f4ef253df96ceabcb6364acd199530c7cdbed527149e5c211d13e987321b",
+  "primaryManifestPin": "d5f2b0e0b5138bb442ed53ccdb5f4ce20f8184629f86ca33c32cf2a38cf87440",
+  "files": [
+    {
+      "path": "decisions.json",
+      "bytes": 15423,
+      "sha256": "b1b643d657f7571f395a2ca187560980febd3f8b02c6933da35cb7d2328a773e"
+    },
+    {
+      "path": "eswcResourceEvaluationServer.mjs",
+      "bytes": 1481,
+      "sha256": "f795083264e3a204055fdd35a1420d1c8a711f1b3d1a4359fd54d691372381e9"
+    },
+    {
+      "path": "expected-proposals.json",
+      "bytes": 8149,
+      "sha256": "2d89136fbd4734099fe372d2daac269791876f8eb3f26750649f533a8d24e98a"
+    },
+    {
+      "path": "H0/manifest.json",
+      "bytes": 71,
+      "sha256": "9d1b63fe5090eda5cb2ca15209e0a5b9fc0eee86f3b441e42f7c86cc32b010da"
+    },
+    {
+      "path": "H0/metadata/dcat-ap-de.ttl",
+      "bytes": 4271,
+      "sha256": "ae376ceea4ae1a959ff66b0405c4241e2c278bea8bd5032079df76620780388c"
+    },
+    {
+      "path": "H1/manifest.json",
+      "bytes": 71,
+      "sha256": "9d1b63fe5090eda5cb2ca15209e0a5b9fc0eee86f3b441e42f7c86cc32b010da"
+    },
+    {
+      "path": "H1/metadata/dcat-ap-de.ttl",
+      "bytes": 4139,
+      "sha256": "e83c1788c036b2d05efdca9d45baf0d6c73facf241b5209b37c5c37a79f807e9"
+    },
+    {
+      "path": "H2/manifest.json",
+      "bytes": 71,
+      "sha256": "9d1b63fe5090eda5cb2ca15209e0a5b9fc0eee86f3b441e42f7c86cc32b010da"
+    },
+    {
+      "path": "H2/metadata/dcat-ap-de.ttl",
+      "bytes": 4416,
+      "sha256": "208e95b8f0392ba6e36fca465312a22f7dfa4e754ca5051964c31d1b61996339"
+    },
+    {
+      "path": "H3/manifest.json",
+      "bytes": 71,
+      "sha256": "9d1b63fe5090eda5cb2ca15209e0a5b9fc0eee86f3b441e42f7c86cc32b010da"
+    },
+    {
+      "path": "H3/metadata/dcat-ap-de.ttl",
+      "bytes": 4093,
+      "sha256": "6aea280919a5ac4be7844708adcaf2aef68b14660500f76db58373552c2fdcf7"
+    },
+    {
+      "path": "K4.csv",
+      "bytes": 1171,
+      "sha256": "8039a37cb6ba5e3adb5d257e1666bdcd1c9f91672507498f2206ddb6b68cd992"
+    },
+    {
+      "path": "mappings.json",
+      "bytes": 2280,
+      "sha256": "e29ce2e8b2222d4ac39ac6fb30e758b7c6697698ebd58bfe36c4879546d8db38"
+    },
+    {
+      "path": "model.ttl",
+      "bytes": 1323,
+      "sha256": "9b213991095ab0619713f6ef29f75f2037d69c70c722b62b7575a83f5ede1897"
+    },
+    {
+      "path": "profile/dcat-ap-de-controlledvocabularies.ttl",
+      "bytes": 16033,
+      "sha256": "5a83bf7d17f60598f8959062c74c536b7659972eee370e425817bd063efe49e8"
+    },
+    {
+      "path": "profile/dcat-ap-de-deprecated.ttl",
+      "bytes": 4677,
+      "sha256": "236c038de933af7b3fe7fff0e58d483b44f42ec2b74ede5d56775ac5f324d61c"
+    },
+    {
+      "path": "profile/dcat-ap-de-imports.ttl",
+      "bytes": 3581,
+      "sha256": "83a171feda8438e9661445ae167a70a7318422a99ba2294c0829a00abcb9e77c"
+    },
+    {
+      "path": "profile/dcat-ap-README.md",
+      "bytes": 7579,
+      "sha256": "db30a844cc82c41cde0dcf067ec5b12d38d814d525cbb87eb150d1ad0d6e2764"
+    },
+    {
+      "path": "profile/dcat-ap-SHACL-DE.ttl",
+      "bytes": 88743,
+      "sha256": "f37caba134234963a0555b05ae84c26163b5493a366b154a2b5688320d67f7a0"
+    },
+    {
+      "path": "profile/dcat-ap-SHACL.ttl",
+      "bytes": 178717,
+      "sha256": "92f76609d78d257123e75bc6b7155df5cc0a63f14c29fbc12b0ac95c56af2059"
+    },
+    {
+      "path": "profile/dcat-ap-spec-german-additions.ttl",
+      "bytes": 10406,
+      "sha256": "86a51b5eef5df4e6ea80e2cf33e4375ee61af2bb955fb80808975d90088765f6"
+    },
+    {
+      "path": "profile/govdata-config.properties",
+      "bytes": 10861,
+      "sha256": "efae26e74e31fd7683a58eabd56c8dcacf5457ad0f25ef543e70bb0a1fc01bd9"
+    },
+    {
+      "path": "profile/govdata-LICENSE.txt",
+      "bytes": 34523,
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "path": "profile/govdata-README.md",
+      "bytes": 7904,
+      "sha256": "2165d144e8012cd0c2ec21a356aa4498d498d19b4cb55ce746440fd09c90d1fe"
+    },
+    {
+      "path": "profile/vocab-0.rdf",
+      "bytes": 44209,
+      "sha256": "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5"
+    },
+    {
+      "path": "profile/vocab-1.rdf",
+      "bytes": 37034,
+      "sha256": "0802aca2eaf7f8b66225044439d83d6e7438789e7d8cb8cea0b4bb5afe612a5b"
+    },
+    {
+      "path": "profile/vocab-10.rdf",
+      "bytes": 8126,
+      "sha256": "dee319e1446f03f71af30332d7a4241f813e16cc14927b80335aa753b4751481"
+    },
+    {
+      "path": "profile/vocab-11.rdf",
+      "bytes": 63147,
+      "sha256": "61f6b44afcdd57078da68057a2b17f51ac61c56f23d1d6b4fec663e71e95e946"
+    },
+    {
+      "path": "profile/vocab-12.rdf",
+      "bytes": 39027,
+      "sha256": "ef89adcb49a363e773a65175d09a79c44550bd7af9e7ec077ed2c75c03793cba"
+    },
+    {
+      "path": "profile/vocab-13.rdf",
+      "bytes": 6601,
+      "sha256": "c793069b0b0f64b9185e558f00da063c49d7dfa87a70098379e81ba4645d196f"
+    },
+    {
+      "path": "profile/vocab-14.rdf",
+      "bytes": 195564,
+      "sha256": "c42c200b06004631fc1fb0754b8d45003952b2779d795b0df27200fd1eb9cb6c"
+    },
+    {
+      "path": "profile/vocab-15.rdf",
+      "bytes": 48072,
+      "sha256": "18f5c694fd53f56d081f69b865e66c4bf57ad61ad2779e079190103036f0babc"
+    },
+    {
+      "path": "profile/vocab-2.rdf",
+      "bytes": 84164,
+      "sha256": "903975a53b3613f9aa34ff9e4f6975d8a0b43d47941f717032548276cb1cd317"
+    },
+    {
+      "path": "profile/vocab-3.rdf",
+      "bytes": 4314557,
+      "sha256": "b6f6b4ee75e65d396dd4099adeb0ab3dc7392370f30e2c36ccbbc8a1321d3c36"
+    },
+    {
+      "path": "profile/vocab-4.rdf",
+      "bytes": 4895,
+      "sha256": "c9c58a17c1ba0508ca3e66eea07eb956b8ad62715f327bba969d2cf9767521ec"
+    },
+    {
+      "path": "profile/vocab-5.rdf",
+      "bytes": 24850,
+      "sha256": "3d91bfe6fb2d0c87b1a1df1ea8ac413970db7016e7ece8470e2fdb658093cbc3"
+    },
+    {
+      "path": "profile/vocab-6.rdf",
+      "bytes": 17244,
+      "sha256": "a6b853fc1cf7e2c2f82672642998eeb74d27ce55310541b316b5d07b0d9c51f3"
+    },
+    {
+      "path": "profile/vocab-7.rdf",
+      "bytes": 10027,
+      "sha256": "594ba73b64ccf9a200139e0daee1fcb35b33a438fa72cb2a3dec01169b47f89d"
+    },
+    {
+      "path": "profile/vocab-8.rdf",
+      "bytes": 5291,
+      "sha256": "c329961fcb8e3adf6245a886c1f686db6b2fb514ec9161afca055b1ed63af5a9"
+    },
+    {
+      "path": "profile/vocab-9.rdf",
+      "bytes": 125449,
+      "sha256": "1bd323f1e30087d0ab48dde6d1c19d0031c1285aba990846cb17197c9c33524a"
+    },
+    {
+      "path": "profile.lock.json",
+      "bytes": 13596,
+      "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 9063,
+      "sha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+    },
+    {
+      "path": "reference.json",
+      "bytes": 18294,
+      "sha256": "930ca9670b60ae8db3a7cc6dbda652dc072883bed0ec8f2bd92cac731257c173"
+    },
+    {
+      "path": "software.json",
+      "bytes": 2889,
+      "sha256": "f7f1d2779abc7b1c6a149b02182b6d751554f73b8fdd96154975b0e9b9fae29a"
+    },
+    {
+      "path": "supplement.mjs",
+      "bytes": 37856,
+      "sha256": "a769ce6892f500a7c6380c33edcba04f6a1f5c79f3cdb05556093d1283a5d0a0"
+    }
+  ],
+  "software": {
+    "version": "1.145.0",
+    "sourceSha256": "e4afcd4c96841df9dbc1aa09546a635d1d08a3b47a177193d292a5e2ad6768b4",
+    "sourceFiles": 1272,
+    "compiledApiCoreSha256": "e17a46df434102b4c925439323fd7f9ac12050e92fd7b17687b7021fca74d19c",
+    "compiledFiles": 2559,
+    "apiBuildIdentitySha256": "847fdfe8fdc60967261b916f9d03487684cd9255001f337d9faf55f1b2df8a09",
+    "dependencyEntries": 18290,
+    "installedEntryArraySha256": "6341ca98e0f6fa575729f7c16c337e72b87bbad3a8e71a3bb2f316a1621244d6",
+    "installedInventory": {
+      "path": "data/eswc2027-resource-evaluation/2026-12-15-run-03/installed-dependencies.json",
+      "bytes": 3241103,
+      "sha256": "4395ae5ef966f9883694f3dc08be801938eb39071084af594f66833acd0100e9"
+    },
+    "lock": {
+      "path": "package-lock.json",
+      "bytes": 245631,
+      "sha256": "04c71b7cbf7951261b07d8c33964a5b8e634ebe54208b6983cd7c1f7e4518f41"
+    },
+    "profileLock": {
+      "path": "infra/shacl/dcat-ap-de-3.0.lock.json",
+      "bytes": 13596,
+      "sha256": "850a1a2dd2245ccc6ee402163c69169c8bae16100b11d7aebfdb66dce79f982b"
+    },
+    "node": "v24.14.0",
+    "binary": {
+      "path": "C:\\Program Files\\nodejs\\node.exe",
+      "bytes": 91380224,
+      "sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088"
+    },
+    "platform": "win32",
+    "arch": "x64",
+    "versions": {
+      "node": "24.14.0",
+      "acorn": "8.15.0",
+      "ada": "3.4.2",
+      "amaro": "1.1.7",
+      "ares": "1.34.6",
+      "brotli": "1.2.0",
+      "cldr": "48.0",
+      "icu": "78.2",
+      "llhttp": "9.3.0",
+      "merve": "1.0.0",
+      "modules": "137",
+      "napi": "10",
+      "nbytes": "0.1.1",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.68.0",
+      "openssl": "3.5.5",
+      "simdjson": "4.2.4",
+      "simdutf": "6.4.0",
+      "sqlite": "3.51.2",
+      "tz": "2025c",
+      "undici": "7.21.0",
+      "unicode": "17.0",
+      "uv": "1.51.0",
+      "uvwasi": "0.0.23",
+      "v8": "13.6.233.17-node.41",
+      "zlib": "1.3.1-e00f703",
+      "zstd": "1.5.7"
+    },
+    "flags": [],
+    "timezone": "UTC",
+    "locale": "de-DE",
+    "os": {
+      "type": "Windows_NT",
+      "version": "Windows 11 Pro N",
+      "release": "10.0.26300",
+      "cpu": "AMD Ryzen 7 2700X Eight-Core Processor",
+      "logicalCpus": 16,
+      "memory": 34281271296
+    },
+    "harness": [
+      {
+        "path": "docs/research/eswc2027-supplementary-evaluation/protocol/supplement.mjs",
+        "bytes": 37856,
+        "sha256": "a769ce6892f500a7c6380c33edcba04f6a1f5c79f3cdb05556093d1283a5d0a0"
+      },
+      {
+        "path": "scripts/eswcResourceEvaluationServer.mjs",
+        "bytes": 1481,
+        "sha256": "f795083264e3a204055fdd35a1420d1c8a711f1b3d1a4359fd54d691372381e9"
+      },
+      {
+        "path": "scripts/buildIdentity.mjs",
+        "bytes": 10739,
+        "sha256": "4d2a9a2992a7e73c1acf5687335a61352b2fffb50a5b5b03754323968df54eec"
+      }
+    ],
+    "runtimeLibraries": {
+      "n3": "2.7.12",
+      "csv-parse": "5.6.0",
+      "rdf-validate-shacl": "0.6.5",
+      "rdfxml-streaming-parser": "3.3.0"
+    }
+  },
+  "protocolSha256": "3f68e01bcd847bae0d94e642c195e11d416649d49c00e7c629690efdf540d1cf"
+}

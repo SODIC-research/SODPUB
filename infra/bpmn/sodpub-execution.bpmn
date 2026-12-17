@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+  xmlns:zeebe="http://camunda.org/schema/zeebe/1.0"
+  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+  xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+  id="Definitions_SodpubExecution" targetNamespace="https://sodpub.org/workflow/execution/v1">
+  <bpmn:message id="Message_Start" name="sodpub.pipeline.start.v1" />
+  <bpmn:message id="Message_Reviewed" name="sodpub.pipeline.reviewed.v1">
+    <bpmn:extensionElements>
+      <zeebe:subscription correlationKey="= sodpubJobId + &quot;:&quot; + sodpubCorrelationToken" />
+    </bpmn:extensionElements>
+  </bpmn:message>
+  <bpmn:process id="sodpub_reviewed_pipeline_v1" name="SODPUB reviewed CSV pipeline" isExecutable="true">
+    <bpmn:documentation>Two real API-owned computational stages coordinated by Zeebe. The workbench retains review decisions before publishing continuation. Later metadata, privacy, semantic and portal approvals remain separate.</bpmn:documentation>
+    <bpmn:startEvent id="Start" name="Retained upload">
+      <bpmn:outgoing>Flow_Start</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="Start_Message" messageRef="Message_Start" />
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="Prepare" name="Analyze CSV and retain suggestions">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.prepare.v1" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_Start</bpmn:incoming><bpmn:outgoing>Flow_Review</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:intermediateCatchEvent id="Review" name="Await retained review submission">
+      <bpmn:incoming>Flow_Review</bpmn:incoming><bpmn:outgoing>Flow_Complete</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="Review_Message" messageRef="Message_Reviewed" />
+    </bpmn:intermediateCatchEvent>
+    <bpmn:serviceTask id="Complete" name="Apply decisions and create evidence package">
+      <bpmn:extensionElements><zeebe:taskDefinition type="sodpub.pipeline.complete.v1" retries="1" /></bpmn:extensionElements>
+      <bpmn:incoming>Flow_Complete</bpmn:incoming><bpmn:outgoing>Flow_End</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="End" name="Initial package produced"><bpmn:incoming>Flow_End</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_Start" sourceRef="Start" targetRef="Prepare" />
+    <bpmn:sequenceFlow id="Flow_Review" sourceRef="Prepare" targetRef="Review" />
+    <bpmn:sequenceFlow id="Flow_Complete" sourceRef="Review" targetRef="Complete" />
+    <bpmn:sequenceFlow id="Flow_End" sourceRef="Complete" targetRef="End" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram"><bpmndi:BPMNPlane id="Plane" bpmnElement="sodpub_reviewed_pipeline_v1">
+    <bpmndi:BPMNShape id="Start_di" bpmnElement="Start"><dc:Bounds x="100" y="122" width="36" height="36" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Prepare_di" bpmnElement="Prepare"><dc:Bounds x="200" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Review_di" bpmnElement="Review"><dc:Bounds x="420" y="122" width="36" height="36" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Complete_di" bpmnElement="Complete"><dc:Bounds x="530" y="100" width="150" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="End_di" bpmnElement="End"><dc:Bounds x="750" y="122" width="36" height="36" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Start_edge" bpmnElement="Flow_Start"><di:waypoint x="136" y="140" /><di:waypoint x="200" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Review_edge" bpmnElement="Flow_Review"><di:waypoint x="350" y="140" /><di:waypoint x="420" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Complete_edge" bpmnElement="Flow_Complete"><di:waypoint x="456" y="140" /><di:waypoint x="530" y="140" /></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="End_edge" bpmnElement="Flow_End"><di:waypoint x="680" y="140" /><di:waypoint x="750" y="140" /></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

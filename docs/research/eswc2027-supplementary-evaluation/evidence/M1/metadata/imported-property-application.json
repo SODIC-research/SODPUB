@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "sodpub-imported-property-application-1",
+  "methodVersion": "sodpub-ontology-applicability-1",
+  "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+  "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+  "rowDefinition": {
+    "columnIndex": 0,
+    "iriPrefix": "https://example.org/k4/record/",
+    "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+    "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+  },
+  "active": [
+    {
+      "action": "accepted",
+      "columnIndex": 0,
+      "propertyIRI": "https://example.org/k4/vocab/studyRowId",
+      "datatype": "string",
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:05.899Z",
+      "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+      "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+      "csvwBeforeSha256": "b15a79a7adfd8a1f103182fb314cf9ebf59b28901bb5afbebb2eb93d6ca20d56",
+      "csvwAfterSha256": "ed8eddc35d2af5c5b227ea2d59c6135314aafa5a899b534a63d4a16f6725660f",
+      "assessment": {
+        "methodVersion": "sodpub-ontology-applicability-1",
+        "columnIndex": 0,
+        "columnName": "study_row_id",
+        "classIRI": "https://example.org/k4/vocab/DailyWindRecord",
+        "propertyIRI": "https://example.org/k4/vocab/studyRowId",
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/DailyWindRecord",
+            "language": ""
+          }
+        ],
+        "range": "http://www.w3.org/2001/XMLSchema#string",
+        "domain": "direct-match",
+        "status": "compatible-within-scope",
+        "counts": {
+          "empty": 0,
+          "valid": 20,
+          "invalid": 0,
+          "unassessed": 0
+        },
+        "rowCount": 20,
+        "findings": [],
+        "reasons": [],
+        "assignmentsApplied": false,
+        "inferenceApplied": false
+      }
+    },
+    {
+      "action": "accepted",
+      "columnIndex": 2,
+      "propertyIRI": "https://example.org/k4/vocab/referenceDateCode",
+      "datatype": "string",
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:06.049Z",
+      "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+      "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+      "csvwBeforeSha256": "ed8eddc35d2af5c5b227ea2d59c6135314aafa5a899b534a63d4a16f6725660f",
+      "csvwAfterSha256": "0cd55481132e3d47e62c4055b806aede636a885fded401ebca320839949f6110",
+      "assessment": {
+        "methodVersion": "sodpub-ontology-applicability-1",
+        "columnIndex": 2,
+        "columnName": "MESS_DATUM",
+        "classIRI": "https://example.org/k4/vocab/DailyWindRecord",
+        "propertyIRI": "https://example.org/k4/vocab/referenceDateCode",
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/DailyWindRecord",
+            "language": ""
+          }
+        ],
+        "range": "http://www.w3.org/2001/XMLSchema#string",
+        "domain": "direct-match",
+        "status": "compatible-within-scope",
+        "counts": {
+          "empty": 0,
+          "valid": 20,
+          "invalid": 0,
+          "unassessed": 0
+        },
+        "rowCount": 20,
+        "findings": [],
+        "reasons": [],
+        "assignmentsApplied": false,
+        "inferenceApplied": false
+      }
+    },
+    {
+      "action": "accepted",
+      "columnIndex": 3,
+      "propertyIRI": "https://example.org/k4/vocab/qualityCode",
+      "datatype": "string",
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:06.184Z",
+      "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+      "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+      "csvwBeforeSha256": "0cd55481132e3d47e62c4055b806aede636a885fded401ebca320839949f6110",
+      "csvwAfterSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+      "assessment": {
+        "methodVersion": "sodpub-ontology-applicability-1",
+        "columnIndex": 3,
+        "columnName": "QN_3",
+        "classIRI": "https://example.org/k4/vocab/DailyWindRecord",
+        "propertyIRI": "https://example.org/k4/vocab/qualityCode",
+        "domains": [
+          {
+            "kind": "NamedNode",
+            "value": "https://example.org/k4/vocab/DailyWindRecord",
+            "language": ""
+          }
+        ],
+        "range": "http://www.w3.org/2001/XMLSchema#string",
+        "domain": "direct-match",
+        "status": "compatible-within-scope",
+        "counts": {
+          "empty": 0,
+          "valid": 20,
+          "invalid": 0,
+          "unassessed": 0
+        },
+        "rowCount": 20,
+        "findings": [],
+        "reasons": [],
+        "assignmentsApplied": false,
+        "inferenceApplied": false
+      }
+    }
+  ],
+  "actor": "eswc-supplement-automated",
+  "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+  "timestamp": "2026-12-15T21:08:06.184Z"
+}

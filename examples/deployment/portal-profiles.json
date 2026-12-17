@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "sodpub-portal-targets-1",
+  "profiles": [
+    {
+      "id": "city-ckan",
+      "label": "City open-data CKAN",
+      "kind": "ckan",
+      "baseUrl": "https://ckan.example.org",
+      "apiKeyEnv": "SODPUB_CITY_CKAN_API_KEY",
+      "ownerOrg": "city-open-data",
+      "licenseMappings": [
+        { "uri": "https://creativecommons.org/licenses/by/4.0/", "id": "cc-by" }
+      ],
+      "downloadOrigins": ["https://files.example.org"]
+    },
+    {
+      "id": "city-piveau",
+      "label": "City piveau catalogue",
+      "kind": "piveau",
+      "baseUrl": "https://piveau.example.org/repo",
+      "apiKeyEnv": "SODPUB_CITY_PIVEAU_API_KEY",
+      "catalogue": "city-open-data"
+    }
+  ]
+}

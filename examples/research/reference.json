@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "sodpub-study-reference-1",
+  "datasetId": "synthetic-study-fixture",
+  "sourceSha256": "fe9bed145e05b474241fccc457d6f805108021baa19f014d3fe082d267ff29c4",
+  "assessors": [
+    "synthetic-assessor-a",
+    "synthetic-assessor-b"
+  ],
+  "adjudication": "Synthetic test judgments only; no human study assessment has occurred.",
+  "rowIdColumn": 0,
+  "targets": [
+    {
+      "kind": "header",
+      "columnIndex": 0,
+      "before": "id",
+      "classification": "clean",
+      "acceptedValues": [
+        "id"
+      ],
+      "evidence": "Synthetic fixture schema"
+    },
+    {
+      "kind": "header",
+      "columnIndex": 1,
+      "before": "amount ",
+      "classification": "defect",
+      "acceptedValues": [
+        "amount"
+      ],
+      "origin": "seeded",
+      "evidence": "Synthetic fixture schema"
+    },
+    {
+      "kind": "cell",
+      "rowId": "a",
+      "columnIndex": 0,
+      "before": "a",
+      "classification": "clean",
+      "acceptedValues": [
+        "a"
+      ],
+      "evidence": "Immutable synthetic alignment ID"
+    },
+    {
+      "kind": "cell",
+      "rowId": "b",
+      "columnIndex": 0,
+      "before": "b",
+      "classification": "clean",
+      "acceptedValues": [
+        "b"
+      ],
+      "evidence": "Immutable synthetic alignment ID"
+    },
+    {
+      "kind": "cell",
+      "rowId": "c",
+      "columnIndex": 0,
+      "before": "c",
+      "classification": "clean",
+      "acceptedValues": [
+        "c"
+      ],
+      "evidence": "Immutable synthetic alignment ID"
+    },
+    {
+      "kind": "cell",
+      "rowId": "a",
+      "columnIndex": 1,
+      "before": " 1 ",
+      "classification": "defect",
+      "acceptedValues": [
+        "1",
+        "1.0"
+      ],
+      "origin": "natural",
+      "evidence": "Hypothetical natural defect for a software test, not an observed study datum"
+    },
+    {
+      "kind": "cell",
+      "rowId": "b",
+      "columnIndex": 1,
+      "before": "2",
+      "classification": "clean",
+      "acceptedValues": [
+        "2",
+        "2.0"
+      ],
+      "evidence": "Synthetic source record"
+    },
+    {
+      "kind": "cell",
+      "rowId": "c",
+      "columnIndex": 1,
+      "before": "03/04",
+      "classification": "ambiguous",
+      "acceptedValues": [],
+      "evidence": "Unresolved date ordering in the synthetic fixture"
+    }
+  ]
+}

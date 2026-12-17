@@ -1,0 +1,249 @@
+{
+  "schemaVersion": "sodpub-external-shacl-profile-1",
+  "profile": "govdata-dcat-ap-de-3.0",
+  "upstreamProfile": "v30_de_spec",
+  "capturedAt": "2026-09-17T17:48:34.868Z",
+  "upstream": {
+    "govdataCommit": "cb9b73a6ff9e4bdf8605ba84d5336da7086ea844",
+    "dcatApCommit": "7600adb91abd4d724625de3325f856806065da73"
+  },
+  "engine": {
+    "name": "rdf-validate-shacl",
+    "version": "0.6.5"
+  },
+  "importPolicy": "All 16 direct imports declared by the official SHACL imports file are local data-graph context. Vocabulary owl:imports are retained as data, without OWL entailment or recursive network loading.",
+  "files": [
+    {
+      "file": "dcat-ap-SHACL.ttl",
+      "role": "shapes",
+      "url": "https://raw.githubusercontent.com/init-dcat-ap-de/DCAT-AP/7600adb91abd4d724625de3325f856806065da73/releases/3.0.0/shacl/dcat-ap-SHACL.ttl",
+      "baseIRI": "https://raw.githubusercontent.com/init-dcat-ap-de/DCAT-AP/7600adb91abd4d724625de3325f856806065da73/releases/3.0.0/shacl/dcat-ap-SHACL.ttl",
+      "format": "text/turtle",
+      "sha256": "92f76609d78d257123e75bc6b7155df5cc0a63f14c29fbc12b0ac95c56af2059"
+    },
+    {
+      "file": "dcat-ap-SHACL-DE.ttl",
+      "role": "shapes",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-SHACL-DE.ttl",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-SHACL-DE.ttl",
+      "format": "text/turtle",
+      "sha256": "f37caba134234963a0555b05ae84c26163b5493a366b154a2b5688320d67f7a0"
+    },
+    {
+      "file": "dcat-ap-de-deprecated.ttl",
+      "role": "shapes",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-deprecated.ttl",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-deprecated.ttl",
+      "format": "text/turtle",
+      "sha256": "236c038de933af7b3fe7fff0e58d483b44f42ec2b74ede5d56775ac5f324d61c"
+    },
+    {
+      "file": "dcat-ap-spec-german-additions.ttl",
+      "role": "shapes",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-spec-german-additions.ttl",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-spec-german-additions.ttl",
+      "format": "text/turtle",
+      "sha256": "86a51b5eef5df4e6ea80e2cf33e4375ee61af2bb955fb80808975d90088765f6"
+    },
+    {
+      "file": "dcat-ap-de-controlledvocabularies.ttl",
+      "role": "shapes",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-controlledvocabularies.ttl",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-controlledvocabularies.ttl",
+      "format": "text/turtle",
+      "sha256": "5a83bf7d17f60598f8959062c74c536b7659972eee370e425817bd063efe49e8"
+    },
+    {
+      "file": "dcat-ap-de-imports.ttl",
+      "role": "imports",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-imports.ttl",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/v3.0/shapes/dcat-ap-de-imports.ttl",
+      "format": "text/turtle",
+      "sha256": "83a171feda8438e9661445ae167a70a7318422a99ba2294c0829a00abcb9e77c"
+    },
+    {
+      "file": "vocab-0.rdf",
+      "role": "vocabulary",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/mirror/foaf_0_1.rdf",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/master/validator/resources/mirror/foaf_0_1.rdf",
+      "format": "application/rdf+xml",
+      "sha256": "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5"
+    },
+    {
+      "file": "vocab-1.rdf",
+      "role": "vocabulary",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/mirror/vcard.ttl",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/master/validator/resources/mirror/vcard.ttl",
+      "format": "text/turtle",
+      "sha256": "0802aca2eaf7f8b66225044439d83d6e7438789e7d8cb8cea0b4bb5afe612a5b"
+    },
+    {
+      "file": "vocab-10.rdf",
+      "role": "vocabulary",
+      "url": "https://publications.europa.eu/resource/authority/distribution-status",
+      "baseIRI": "http://publications.europa.eu/resource/authority/distribution-status",
+      "format": "text/turtle",
+      "sha256": "dee319e1446f03f71af30332d7a4241f813e16cc14927b80335aa753b4751481",
+      "sourceFormat": "application/rdf+xml",
+      "sourceCapturedSha256": "bd6073e068e9e7a425937aec8b61d29ccca31bb1ca9a7c33b18866860127b5f3",
+      "normalization": "sorted-ground-ntriples-v1"
+    },
+    {
+      "file": "vocab-11.rdf",
+      "role": "vocabulary",
+      "url": "https://www.dcat-ap.de/def/contributors/20240606.rdf",
+      "baseIRI": "https://www.dcat-ap.de/def/contributors/20240606.rdf",
+      "format": "application/rdf+xml",
+      "sha256": "61f6b44afcdd57078da68057a2b17f51ac61c56f23d1d6b4fec663e71e95e946"
+    },
+    {
+      "file": "vocab-12.rdf",
+      "role": "vocabulary",
+      "url": "https://www.dcat-ap.de/def/licenses/20210721.rdf",
+      "baseIRI": "https://www.dcat-ap.de/def/licenses/20210721.rdf",
+      "format": "application/rdf+xml",
+      "sha256": "ef89adcb49a363e773a65175d09a79c44550bd7af9e7ec077ed2c75c03793cba"
+    },
+    {
+      "file": "vocab-13.rdf",
+      "role": "vocabulary",
+      "url": "https://www.dcat-ap.de/def/politicalGeocoding/Level/1_0.rdf",
+      "baseIRI": "https://www.dcat-ap.de/def/politicalGeocoding/Level/1_0.rdf",
+      "format": "application/rdf+xml",
+      "sha256": "c793069b0b0f64b9185e558f00da063c49d7dfa87a70098379e81ba4645d196f"
+    },
+    {
+      "file": "vocab-14.rdf",
+      "role": "vocabulary",
+      "url": "https://spdx.org/rdf/terms/spdx-ontology.owl.xml",
+      "baseIRI": "https://spdx.org/rdf/terms/spdx-ontology.owl.xml",
+      "format": "application/rdf+xml",
+      "sha256": "c42c200b06004631fc1fb0754b8d45003952b2779d795b0df27200fd1eb9cb6c"
+    },
+    {
+      "file": "vocab-15.rdf",
+      "role": "vocabulary",
+      "url": "https://raw.githubusercontent.com/SEMICeu/ADMS-AP/master/purl.org/ADMS_SKOS_v1.00.rdf",
+      "baseIRI": "https://raw.githubusercontent.com/SEMICeu/ADMS-AP/master/purl.org/ADMS_SKOS_v1.00.rdf",
+      "format": "application/rdf+xml",
+      "sha256": "18f5c694fd53f56d081f69b865e66c4bf57ad61ad2779e079190103036f0babc"
+    },
+    {
+      "file": "vocab-2.rdf",
+      "role": "vocabulary",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/mirror/org.ttl",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/master/validator/resources/mirror/org.ttl",
+      "format": "text/turtle",
+      "sha256": "903975a53b3613f9aa34ff9e4f6975d8a0b43d47941f717032548276cb1cd317"
+    },
+    {
+      "file": "vocab-3.rdf",
+      "role": "vocabulary",
+      "url": "https://publications.europa.eu/resource/authority/language",
+      "baseIRI": "http://publications.europa.eu/resource/authority/language",
+      "format": "text/turtle",
+      "sha256": "b6f6b4ee75e65d396dd4099adeb0ab3dc7392370f30e2c36ccbbc8a1321d3c36",
+      "sourceFormat": "application/rdf+xml",
+      "sourceCapturedSha256": "d4c75633568c36287dd7191d357e0d68f731041c6b31da679d9ec234050d2134",
+      "normalization": "sorted-ground-ntriples-v1"
+    },
+    {
+      "file": "vocab-4.rdf",
+      "role": "vocabulary",
+      "url": "https://publications.europa.eu/resource/authority/planned-availability",
+      "baseIRI": "http://publications.europa.eu/resource/authority/planned-availability",
+      "format": "text/turtle",
+      "sha256": "c9c58a17c1ba0508ca3e66eea07eb956b8ad62715f327bba969d2cf9767521ec",
+      "sourceFormat": "application/rdf+xml",
+      "sourceCapturedSha256": "a38463f18ae56f04b2b9eea5fbca95b99548b228e4b4c9faeb5942b3e27cbc26",
+      "normalization": "sorted-ground-ntriples-v1"
+    },
+    {
+      "file": "vocab-5.rdf",
+      "role": "vocabulary",
+      "url": "https://publications.europa.eu/resource/authority/frequency",
+      "baseIRI": "http://publications.europa.eu/resource/authority/frequency",
+      "format": "text/turtle",
+      "sha256": "3d91bfe6fb2d0c87b1a1df1ea8ac413970db7016e7ece8470e2fdb658093cbc3",
+      "sourceFormat": "application/rdf+xml",
+      "sourceCapturedSha256": "25b81033db5d00bbe862d9b001ac9aeafb948b585cea31e7c6d9dcc209cb31c1",
+      "normalization": "sorted-ground-ntriples-v1"
+    },
+    {
+      "file": "vocab-6.rdf",
+      "role": "vocabulary",
+      "url": "https://publications.europa.eu/resource/authority/dataset-type",
+      "baseIRI": "http://publications.europa.eu/resource/authority/dataset-type",
+      "format": "text/turtle",
+      "sha256": "a6b853fc1cf7e2c2f82672642998eeb74d27ce55310541b316b5d07b0d9c51f3",
+      "sourceFormat": "application/rdf+xml",
+      "sourceCapturedSha256": "256766a6476536443d7e0a1677a4c5c9d9578debeb78521ec523eb7c8dbcab66",
+      "normalization": "sorted-ground-ntriples-v1"
+    },
+    {
+      "file": "vocab-7.rdf",
+      "role": "vocabulary",
+      "url": "https://publications.europa.eu/resource/authority/data-theme",
+      "baseIRI": "http://publications.europa.eu/resource/authority/data-theme",
+      "format": "text/turtle",
+      "sha256": "594ba73b64ccf9a200139e0daee1fcb35b33a438fa72cb2a3dec01169b47f89d",
+      "sourceFormat": "application/rdf+xml",
+      "sourceCapturedSha256": "113a33cce6ab92631574782d4907982c43ed7d9a38e5a8e6a5306e0821785549",
+      "normalization": "sorted-ground-ntriples-v1"
+    },
+    {
+      "file": "vocab-8.rdf",
+      "role": "vocabulary",
+      "url": "https://publications.europa.eu/resource/authority/access-right",
+      "baseIRI": "http://publications.europa.eu/resource/authority/access-right",
+      "format": "text/turtle",
+      "sha256": "c329961fcb8e3adf6245a886c1f686db6b2fb514ec9161afca055b1ed63af5a9",
+      "sourceFormat": "application/rdf+xml",
+      "sourceCapturedSha256": "b7cef61bd8a859726b67870ae18e06d98b86d0a421b3a40568bc66121d664b44",
+      "normalization": "sorted-ground-ntriples-v1"
+    },
+    {
+      "file": "vocab-9.rdf",
+      "role": "vocabulary",
+      "url": "https://publications.europa.eu/resource/authority/file-type",
+      "baseIRI": "http://publications.europa.eu/resource/authority/file-type",
+      "format": "text/turtle",
+      "sha256": "1bd323f1e30087d0ab48dde6d1c19d0031c1285aba990846cb17197c9c33524a",
+      "sourceFormat": "application/rdf+xml",
+      "sourceCapturedSha256": "95854a6a6aae5722c3b506b135f8e0eaa979a963ded515f05edbd17b519f03d5",
+      "normalization": "sorted-ground-ntriples-v1"
+    },
+    {
+      "file": "govdata-LICENSE.txt",
+      "role": "notice",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/LICENSE",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/LICENSE",
+      "format": "text/plain",
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "file": "govdata-README.md",
+      "role": "notice",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/README.md",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/README.md",
+      "format": "text/plain",
+      "sha256": "2165d144e8012cd0c2ec21a356aa4498d498d19b4cb55ce746440fd09c90d1fe"
+    },
+    {
+      "file": "govdata-config.properties",
+      "role": "notice",
+      "url": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/config.properties",
+      "baseIRI": "https://raw.githubusercontent.com/GovDataOfficial/DCAT-AP.de-SHACL-Validation/cb9b73a6ff9e4bdf8605ba84d5336da7086ea844/validator/resources/config.properties",
+      "format": "text/plain",
+      "sha256": "efae26e74e31fd7683a58eabd56c8dcacf5457ad0f25ef543e70bb0a1fc01bd9"
+    },
+    {
+      "file": "dcat-ap-README.md",
+      "role": "notice",
+      "url": "https://raw.githubusercontent.com/init-dcat-ap-de/DCAT-AP/7600adb91abd4d724625de3325f856806065da73/README.md",
+      "baseIRI": "https://raw.githubusercontent.com/init-dcat-ap-de/DCAT-AP/7600adb91abd4d724625de3325f856806065da73/README.md",
+      "format": "text/plain",
+      "sha256": "db30a844cc82c41cde0dcf067ec5b12d38d814d525cbb87eb150d1ad0d6e2764"
+    }
+  ]
+}

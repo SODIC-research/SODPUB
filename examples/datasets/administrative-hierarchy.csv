@@ -1,0 +1,3 @@
+id,parentId,name,email
+001,002,Buergerbuero Nord,nord@example.org
+002,,Zentrale,zentrale@example.org

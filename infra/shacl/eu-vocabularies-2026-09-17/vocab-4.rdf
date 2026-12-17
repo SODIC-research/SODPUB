@@ -1,0 +1,27 @@
+<http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability/OP_DATPRO> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability/OP_DATPRO> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability/STABLE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability/STABLE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/planned-availability> .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://publications.europa.eu/ontology/authority/prefLabel> "Planned availability"@en .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://publications.europa.eu/ontology/authority/table.id> "planned-availability" .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://publications.europa.eu/ontology/authority/table.version.number> "20220715-0" .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://publications.europa.eu/ontology/euvoc#startDate> "2021-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://purl.org/dc/terms/created> "2021-02-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://purl.org/dc/terms/identifier> "http://publications.europa.eu/resource/authority/planned-availability" .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://purl.org/dc/terms/title> "Planned availability"@en .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://purl.org/dc/terms/type> "http://publications.europa.eu/resource/authority/planned-availability" .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://www.w3.org/2000/01/rdf-schema#comment> "Planned availability"^^<http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://www.w3.org/2000/01/rdf-schema#label> "Planned availability"@en .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://www.w3.org/2002/07/owl#imports> <http://publications.europa.eu/ontology/euvoc> .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://www.w3.org/2002/07/owl#versionIRI> <http://publications.europa.eu/resource/authority/planned-availability/20220715-0> .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://www.w3.org/2002/07/owl#versionInfo> "20220715-0" .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://www.w3.org/2004/02/skos/core#prefLabel> "Planned availability"@en .
+<http://publications.europa.eu/resource/authority/planned-availability> <http://www.w3.org/2008/05/skos-xl#prefLabel> <http://publications.europa.eu/resource/authority/planned-availability/xl_en_0b6b4de6> .

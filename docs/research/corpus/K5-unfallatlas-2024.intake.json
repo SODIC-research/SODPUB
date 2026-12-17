@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "sodpub-corpus-intake-1",
+  "candidateId": "K5",
+  "datasetId": "K5-unfallatlas-sachsen-2024",
+  "status": "awaiting-independent-assessment",
+  "license": {
+    "id": "dl-de/by-2-0",
+    "catalogLicenseId": "dl-by-de/2.0",
+    "url": "https://www.govdata.de/dl-de/by-2-0",
+    "attribution": "Statistische Aemter des Bundes und der Laender, Unfallatlas, Unfallorte 2024. Download: Landesbetrieb Information und Technik Nordrhein-Westfalen; Katalog: Hessisches Statistisches Landesamt.",
+    "datasetUrl": "https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/Unfallorte2024_EPSG25832_CSV.zip",
+    "changes": "Data modified: selected Saxony (ULAND=14), year 2024, six categorical fields and 20 rows; added study row IDs; serialization changed; selected field strings and headers preserved."
+  },
+  "localSnapshotDirectory": "data/corpus-candidates/K5-accidents-2026-10-02",
+  "sourceCsv": "examples/datasets/evaluation-candidates/K5-unfallatlas-sachsen-2024.csv",
+  "sourceCsvSha256": "9a84944e244cde81f7a2430f7aaa0b66b64d71081752427f7a7af25970480926",
+  "selectionFile": "docs/research/corpus/K5-unfallatlas-2024.selection.json",
+  "selectionSha256": "ba2380fb4f1132fbd1c1872557f7cd6549d4466f5ca64fc8f577f73b7749bc87",
+  "downloads": [
+    {
+      "file": "Unfallorte2024_EPSG25832_CSV.zip",
+      "url": "https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/Unfallorte2024_EPSG25832_CSV.zip",
+      "resolvedUrl": "https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/Unfallorte2024_EPSG25832_CSV.zip",
+      "retrievedAt": "2026-10-02T18:15:55.446Z",
+      "lastModified": "Wed, 09 Jul 2025 05:37:08 GMT",
+      "bytes": 12681950,
+      "sha256": "4a321fbde7cac6344a6ee1f8926ceb2a585b2adb3bcf301ad4fb85bb9abb4813"
+    },
+    {
+      "file": "catalog.json",
+      "url": "https://opendata.hessen.de/api/3/action/package_show?id=unfallatlas",
+      "retrievedAt": "2026-10-02T18:15:21.644Z",
+      "bytes": 5733,
+      "sha256": "57189ffd8c4bcd98021a523eac3cb658032d9c29f36573383347ca43619a11b2"
+    },
+    {
+      "file": "codebook.pdf",
+      "url": "https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/DSB_Unfallatlas.pdf",
+      "resolvedUrl": "https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/DSB_Unfallatlas.pdf",
+      "retrievedAt": "2026-10-02T18:15:55.580Z",
+      "lastModified": "Wed, 02 Sep 2026 12:08:54 GMT",
+      "bytes": 405394,
+      "sha256": "3afe9d303e8c508bd5ff6f0be313eda38abeaaedf889ee5c0c8e468e3011c519"
+    },
+    {
+      "file": "license.html",
+      "url": "https://www.govdata.de/dl-de/by-2-0",
+      "resolvedUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "retrievedAt": "2026-10-02T18:15:55.722Z",
+      "lastModified": null,
+      "bytes": 34165,
+      "sha256": "1a967bc5770fa05f6473aca4cbcc39d62f1ea5c1cd3c8ef73203fe498f2b6746"
+    }
+  ],
+  "extractedMembers": [
+    {
+      "file": "csv/schema.ini",
+      "bytes": 805,
+      "sha256": "8bc3c02c65c2f706fef8a74b5f1209339003ceef44cc15e78947cf2b8be9b2cd",
+      "matchesArchive": true
+    },
+    {
+      "file": "csv/Unfallorte2024_LinRef.csv",
+      "bytes": 43500713,
+      "sha256": "9f8d523ed0a3358fbef2ce48d3bd5d1fa0ea605e28306db977f01f9473379fa1",
+      "matchesArchive": true
+    }
+  ],
+  "verification": {
+    "downloadReceiptsMatch": true,
+    "archiveMembersMatch": true,
+    "replayCsvAndManifestIdentical": true,
+    "selectedValuesMatchOriginal": true,
+    "sourceRows": 268519,
+    "eligibleRows": 12847,
+    "selectedRows": 20,
+    "independentHumanRatings": false,
+    "sodpubSuggestionsInspected": false
+  },
+  "amendment": null
+}

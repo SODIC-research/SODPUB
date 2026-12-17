@@ -1,0 +1,17 @@
+import { PUBLIC_DISTRIBUTION_VERSION, PUBLIC_DISTRIBUTION_LIMITS } from './publicDistribution.js';
+const sha = { type: 'string', pattern: '^[a-f0-9]{64}$' };
+const text = { type: 'string', maxLength: 2000 };
+const object = (properties: Record<string, unknown>) => ({ type: 'object', additionalProperties: false, required: Object.keys(properties), properties });
+export const publicDistributionSchemas = {
+  PublicDistributionPreview: { ...object({ schemaVersion: { const: PUBLIC_DISTRIBUTION_VERSION }, jobId: { type: 'string', format: 'uuid' }, observedAt: { type: 'string', format: 'date-time' }, revision: sha,
+    source: object({ path: { const: 'improved/dataset_improved.csv' }, bytes: { type: 'integer', minimum: 0, maximum: PUBLIC_DISTRIBUTION_LIMITS.csvBytes }, sha256: sha, csvwSha256: sha }),
+    draftRevision: sha, draftSha256: sha, signoffsSha256: sha, metadataUrl: { type: ['string', 'null'], maxLength: 2000 },
+    target: { oneOf: [{ type: 'null' }, { $ref: '#/components/schemas/PublicDistributionTarget' }] },
+    readyForPublication: { type: 'boolean' }, blockingReasons: { type: 'array', maxItems: 100, uniqueItems: true, items: { ...text, minLength: 1 } },
+    scope: object({ fileCount: { const: 1 }, approvalRequired: { const: true }, privateEvidenceIncluded: { const: false }, publicAccess: { const: 'operator-configured-not-checked' },
+      overwrite: { const: 'conditional-create-only' }, publicRead: { const: 'one-explicit-post-put-byte-check' }, portalMetadataTransferred: { const: false }, publicBytesVerified: { const: false } })
+  }), description: 'Local manual preview only, at most 32 KiB; no remote request or metadata mutation. Copy the prospective public URL, save it in the normal metadata editor, officially validate and renew required signoffs, then reload/confirm a retained distribution-upload operation with exact publicationRevision. Binds result CSV/CSVW, draft/signoffs and nonsecret target configuration. One result CSV up to 64 MiB; complete private evidence backup remains separate. Uses existing final publication gates and metadata lock. Two concurrent preview readers globally, one per job. Disconnect can stop browser waiting but does not preempt existing calculations. SHA-256 revision excludes observedAt/revision; it is checked by the browser. Public availability and byte equality are not claimed.' },
+  PublicDistributionTarget: { ...object({ endpoint: text, bucket: { type: 'string', minLength: 3, maxLength: 63 }, region: { type: 'string', minLength: 1, maxLength: 80 },
+    forcePathStyle: { type: 'boolean' }, prefix: { type: 'string', maxLength: 256 }, publicBaseUrl: text, key: text, publicUrl: text }),
+    description: 'Explicit separate S3_DISTRIBUTION_BUCKET and public base URL. No S3_BUCKET fallback; equal configured bucket names are refused. Key is <prefix>/<job UUID>/<exact CSV SHA-256>/dataset.csv; explicitly selected retained RDF uses <prefix>/<job UUID>/<exact Turtle SHA-256>/instances.ttl. Base URL maps externally to this bucket root; key segments are URL encoded. No credentials, public ACL changes or bucket creation. The confirmed operation performs one If-None-Match:* PUT with SHA-256 checksum/no SDK retry, then one separately recorded unauthenticated public GET with complete bounded byte/hash comparison. HTTP 412 stays a rejected upload even when the separate GET matches. A 5xx/disconnect remains uncertain and requires documented inspection before another queued transfer. The preview itself performs neither request.' }
+};

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "sodpub-nested-resource-template-1",
+  "definition": {
+    "key": "geo",
+    "propertyIRI": "https://example.org/sodpub/nested#hasGeo",
+    "classIRI": "https://example.org/sodpub/nested#Geo",
+    "iriPrefix": "https://example.org/sodpub/child-target/geometries/",
+    "assignments": [
+      { "columnIndex": 4, "propertyIRI": "https://example.org/sodpub/nested#latitude", "valuePolicy": { "required": true } },
+      { "columnIndex": 5, "propertyIRI": "https://example.org/sodpub/nested#longitude", "valuePolicy": { "required": true } }
+    ],
+    "presence": { "mode": "all-nonempty", "columnIndices": [4, 5] },
+    "parentKey": "address"
+  }
+}

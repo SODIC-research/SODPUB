@@ -1,0 +1,14 @@
+@prefix ex: <https://example.org/sodpub/assistance#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Record a owl:Class .
+ex:Other a owl:Class .
+ex:code a owl:DatatypeProperty ; rdfs:domain ex:Record ; rdfs:range xsd:string ;
+  rdfs:label "Code"@en, "Kennung"@de .
+ex:quantity a owl:DatatypeProperty ; rdfs:domain ex:Record ; rdfs:range xsd:integer ;
+  rdfs:label "Quantity"@en, "Menge"@de .
+ex:label a owl:DatatypeProperty ; rdfs:domain ex:Other ; rdfs:range xsd:string ;
+  rdfs:label "Label for other resources"@en .
+ex:related a owl:ObjectProperty ; rdfs:domain ex:Record ; rdfs:range ex:Record .

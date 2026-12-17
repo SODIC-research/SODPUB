@@ -1,0 +1,86 @@
+import type { Express, RequestHandler } from "express";
+import type { createAuditLogger } from "../audit.js";
+import type { createServiceMonitor } from "../serviceStatus.js";
+import type { JobExecutor } from "../jobExecution.js";
+import { registerApprovalOperatorRoutes } from "./approvalOperatorRouter.js";
+import { registerAuditOperationsRoutes } from "./auditOperationsRouter.js";
+import { registerArtifactRoutes } from "./artifactsRouter.js";
+import { registerConnectorRoutes } from "./connectorRouter.js";
+import { registerPortalTargetRoutes } from './portalTargetsRouter.js';
+import { registerDatasetVersionLinkRoutes } from './datasetVersionLinksRouter.js';
+import { registerPortalRecordRoutes } from './portalRecordTargetsRouter.js';
+import { registerDocsRoutes } from "./docsRouter.js";
+import { registerDomainArtifactSummaryRoutes } from "./domainArtifactSummaryRouter.js";
+import { registerEvaluationRoutes } from "./evaluationRouter.js";
+import { registerJobLifecycleRoutes } from "./jobLifecycleRouter.js";
+import { registerLegacyArtifactAuditRoutes } from "./legacyArtifactAuditRouter.js";
+import { registerOpsHealthRoutes } from "./opsHealthRouter.js";
+import { registerOrchestrationOverviewRoutes } from "./orchestrationOverviewRouter.js";
+import { registerPreviewArtifactAccessRoutes } from "./previewArtifactAccessRouter.js";
+import { registerPrivacyValidationRoutes } from "./privacyValidationRouter.js";
+import { registerPublicationPackageRoutes } from "./publicationPackageRouter.js";
+import { registerReadinessArtifactRoutes } from "./readinessArtifactsRouter.js";
+import { registerRuntimeWorkerRoutes } from "./runtimeWorkerRouter.js";
+import { registerStewardshipRoutes } from "./stewardshipRouter.js";
+import { registerSemanticMappingRoutes } from "./semanticMappingRouter.js";
+import { registerUserStatisticsRoutes } from "./userStatisticsRouter.js";
+import { registerPublicationWorkflowRoutes } from "./publicationWorkflowRouter.js";
+import { registerArchivalReleaseRoutes } from "./archivalReleaseRouter.js";
+import { registerWorkbenchDraftRoutes } from './workbenchDraftsRouter.js';
+import { registerComposedRdfRoutes } from './composedRdfRouter.js';
+import { registerRdfCollectionRetentionRoutes } from './rdfCollectionRetentionRouter.js';
+import type { ApiDataOwnership } from '../dataOwnership.js';
+import type { LocalOperations } from '../localOperations.js';
+import type { createPortalStatusMonitor } from '../portalStatus.js';
+import { registerPortalStatusRoutes } from './portalStatusRouter.js';
+
+type UploadLike = {
+  single(fieldName: string): RequestHandler;
+  boundedSingle?(fieldName: string): RequestHandler;
+};
+
+type AuditLike = ReturnType<typeof createAuditLogger>;
+
+export type ApiRouteRegistrationDependencies = {
+  dataDir: string;
+  upload: UploadLike;
+  autoApprove: boolean;
+  audit: AuditLike;
+  executor: JobExecutor;
+  serviceMonitor?: ReturnType<typeof createServiceMonitor>;
+  portalMonitor?: ReturnType<typeof createPortalStatusMonitor>;
+  ownership?: ApiDataOwnership;
+  operations?: LocalOperations;
+};
+
+export const registerApiRoutes = (app: Express, deps: ApiRouteRegistrationDependencies) => {
+  registerOpsHealthRoutes(app, { audit: deps.audit, serviceMonitor: deps.serviceMonitor, executor: deps.executor, ownership: deps.ownership });
+  registerPortalStatusRoutes(app, deps.portalMonitor);
+  registerAuditOperationsRoutes(app, { audit: deps.audit });
+  registerPublicationWorkflowRoutes(app, { dataDir: deps.dataDir, operations: deps.operations });
+  registerArchivalReleaseRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerWorkbenchDraftRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerComposedRdfRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerRdfCollectionRetentionRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerDocsRoutes(app);
+  const userStatistics = registerUserStatisticsRoutes(app);
+  registerArtifactRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerReadinessArtifactRoutes(app, { dataDir: deps.dataDir });
+  registerStewardshipRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerSemanticMappingRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerPublicationPackageRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerConnectorRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerPortalTargetRoutes(app, { dataDir: deps.dataDir, audit: deps.audit, operations: deps.operations });
+  registerDatasetVersionLinkRoutes(app, { dataDir: deps.dataDir, audit: deps.audit, operations: deps.operations });
+  registerPortalRecordRoutes(app, { dataDir: deps.dataDir, audit: deps.audit, operations: deps.operations });
+  registerPrivacyValidationRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerJobLifecycleRoutes(app, { dataDir: deps.dataDir, upload: deps.upload, autoApprove: deps.autoApprove, audit: deps.audit, executor: deps.executor });
+  registerApprovalOperatorRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerRuntimeWorkerRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerOrchestrationOverviewRoutes(app);
+  registerEvaluationRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerPreviewArtifactAccessRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  registerDomainArtifactSummaryRoutes(app, { dataDir: deps.dataDir });
+  registerLegacyArtifactAuditRoutes(app, { dataDir: deps.dataDir, audit: deps.audit });
+  return { close: userStatistics.close };
+};

@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "sodpub-accident-sample-1",
+  "status": "candidate-awaiting-independent-assessment",
+  "datasetId": "K5-unfallatlas-sachsen-2024",
+  "sourceSha256": "9f8d523ed0a3358fbef2ce48d3bd5d1fa0ea605e28306db977f01f9473379fa1",
+  "outputSha256": "9a84944e244cde81f7a2430f7aaa0b66b64d71081752427f7a7af25970480926",
+  "seed": "sodpub-corpus-pilot-v1",
+  "algorithm": "SHA256(UTF8(JSON.stringify([seed, sourceSha256, originalDataRowNumber]))); lowest 20 hashes; restore source order",
+  "sourceEncoding": "UTF-8 strictly decoded",
+  "sourceDelimiter": ";",
+  "sourceRows": 268519,
+  "filter": {
+    "ULAND": "14",
+    "UJAHR": "2024"
+  },
+  "eligibleRows": 12847,
+  "selectedRows": 20,
+  "columns": [
+    {
+      "field": "ULAND",
+      "sourceIndex": 2,
+      "preservedHeader": "ULAND"
+    },
+    {
+      "field": "UMONAT",
+      "sourceIndex": 7,
+      "preservedHeader": "UMONAT"
+    },
+    {
+      "field": "USTUNDE",
+      "sourceIndex": 8,
+      "preservedHeader": "USTUNDE"
+    },
+    {
+      "field": "UWOCHENTAG",
+      "sourceIndex": 9,
+      "preservedHeader": "UWOCHENTAG"
+    },
+    {
+      "field": "UKATEGORIE",
+      "sourceIndex": 10,
+      "preservedHeader": "UKATEGORIE"
+    },
+    {
+      "field": "UART",
+      "sourceIndex": 11,
+      "preservedHeader": "UART"
+    }
+  ],
+  "transformations": [
+    "Select ULAND=14 and UJAHR=2024",
+    "Select six planned categorical fields",
+    "Deterministic row selection",
+    "Prepend immutable study_row_id from original data row number",
+    "Serialize UTF-8 semicolon CSV with LF; preserve selected field strings and headers"
+  ],
+  "rows": [
+    {
+      "outputRow": 1,
+      "studyRowId": "K5-SN-2024-133004",
+      "originalDataRow": 133004,
+      "originalRecordId": "14240912128123817360",
+      "selectionHash": "001151d854623838340ec49f3abb5b6c59b512778201c9570b91ac4c8e6bc262"
+    },
+    {
+      "outputRow": 2,
+      "studyRowId": "K5-SN-2024-134697",
+      "originalDataRow": 134697,
+      "originalRecordId": "14240613138411424110",
+      "selectionHash": "006ca094b109880066a65c76d7fe23a8d1ad0d6faadd21cbbd11ef735b7e1df6"
+    },
+    {
+      "outputRow": 3,
+      "studyRowId": "K5-SN-2024-134997",
+      "originalDataRow": 134997,
+      "originalRecordId": "14240531119510343970",
+      "selectionHash": "00513092a34dd026436229420ae7f454eb0be68e8926711125d137829359263d"
+    },
+    {
+      "outputRow": 4,
+      "studyRowId": "K5-SN-2024-136002",
+      "originalDataRow": 136002,
+      "originalRecordId": "14240422119210229310",
+      "selectionHash": "00489ceb193991f2173a41d280d7213c9a014fc04c0b3648949bdff7c334526b"
+    },
+    {
+      "outputRow": 5,
+      "studyRowId": "K5-SN-2024-137980",
+      "originalDataRow": 137980,
+      "originalRecordId": "14241130138411858680",
+      "selectionHash": "0041beeabdc78baf0561be571998a5188bf4738116dc10041fb73c9082318f33"
+    },
+    {
+      "outputRow": 6,
+      "studyRowId": "K5-SN-2024-138060",
+      "originalDataRow": 138060,
+      "originalRecordId": "14241127144200872630",
+      "selectionHash": "002b01a3219f5a8bc537eeeba38fe516df88bd845d5b0c54f18d9ce5ce3d2f29"
+    },
+    {
+      "outputRow": 7,
+      "studyRowId": "K5-SN-2024-138379",
+      "originalDataRow": 138379,
+      "originalRecordId": "14241111138411815500",
+      "selectionHash": "000d0d81603a9c217d6dc0a89767c883cdb6024e837d3b38cb076b5be46f27e5"
+    },
+    {
+      "outputRow": 8,
+      "studyRowId": "K5-SN-2024-249762",
+      "originalDataRow": 249762,
+      "originalRecordId": "14240203114200032720",
+      "selectionHash": "003da58698e687d6565e709d3e6f707e82558f96b8ab1071433aa2532c8b92df"
+    },
+    {
+      "outputRow": 9,
+      "studyRowId": "K5-SN-2024-250011",
+      "originalDataRow": 250011,
+      "originalRecordId": "14240112148310962990",
+      "selectionHash": "0016ac654c82c6af97c73b2757dbc2ea1634d01952ee4dcfb8a19b3ab3a30918"
+    },
+    {
+      "outputRow": 10,
+      "studyRowId": "K5-SN-2024-250595",
+      "originalDataRow": 250595,
+      "originalRecordId": "14240515118110302010",
+      "selectionHash": "000b8dfbc955669f2a72db64dc5e63fda414b4429496589a18bad26ad51f5e68"
+    },
+    {
+      "outputRow": 11,
+      "studyRowId": "K5-SN-2024-250817",
+      "originalDataRow": 250817,
+      "originalRecordId": "14240430149510265250",
+      "selectionHash": "005cb09bc1b7a7de39f618f9b851db7cc4256a41081aece2aee3827202b58623"
+    },
+    {
+      "outputRow": 12,
+      "studyRowId": "K5-SN-2024-251175",
+      "originalDataRow": 251175,
+      "originalRecordId": "14240408154200200000",
+      "selectionHash": "006127a5275f8b39931fea0ee67f9cd2158f4e4a311d6c72e3fe26f5c51985d8"
+    },
+    {
+      "outputRow": 13,
+      "studyRowId": "K5-SN-2024-251551",
+      "originalDataRow": 251551,
+      "originalRecordId": "14240314128310150670",
+      "selectionHash": "000e2b46824c2364635980b4d805de44a0af3f5644f2d1311f4324c2a7f7a6c9"
+    },
+    {
+      "outputRow": 14,
+      "studyRowId": "K5-SN-2024-252122",
+      "originalDataRow": 252122,
+      "originalRecordId": "14240619124200581510",
+      "selectionHash": "00585b066b1c8160b28e339ac9aaba905dfbeb987a4c83260844b04dd17a39e9"
+    },
+    {
+      "outputRow": 15,
+      "studyRowId": "K5-SN-2024-253010",
+      "originalDataRow": 253010,
+      "originalRecordId": "14240910119210620900",
+      "selectionHash": "0044d9bb74c64ec1a774ddb64f85798d755b13071723a00c9bd0ccfd53a477a4"
+    },
+    {
+      "outputRow": 16,
+      "studyRowId": "K5-SN-2024-253565",
+      "originalDataRow": 253565,
+      "originalRecordId": "14240813128210561440",
+      "selectionHash": "00585eac782c3a4d1346484b2ed4a8dc684819fe93dfabdec15ad0ac6c61405c"
+    },
+    {
+      "outputRow": 17,
+      "studyRowId": "K5-SN-2024-254397",
+      "originalDataRow": 254397,
+      "originalRecordId": "14241106114310774630",
+      "selectionHash": "0030e593fc2044fd4bd5b5533706fe7dc86b02d8edfbcf03a9f8e6f3192c21e8"
+    },
+    {
+      "outputRow": 18,
+      "studyRowId": "K5-SN-2024-255094",
+      "originalDataRow": 255094,
+      "originalRecordId": "14240924148110647180",
+      "selectionHash": "006fa507a14523bf2efb28b721536167a800281191170ae4c64a170084a61401"
+    },
+    {
+      "outputRow": 19,
+      "studyRowId": "K5-SN-2024-255933",
+      "originalDataRow": 255933,
+      "originalRecordId": "14241218148110919360",
+      "selectionHash": "0044b5145d72c4864b805238ce707e0167be7765c98a31832d075ab46ed70b7f"
+    },
+    {
+      "outputRow": 20,
+      "studyRowId": "K5-SN-2024-268041",
+      "originalDataRow": 268041,
+      "originalRecordId": "14240512129310342152",
+      "selectionHash": "0052da8ab06aab06b4119aa003728f25906fe2b9f0b30fef514a8e23ffd0537f"
+    }
+  ],
+  "independentReferences": null,
+  "injectedDefects": false,
+  "sourceFile": "Unfallorte2024_LinRef.csv",
+  "implementation": {
+    "scriptSha256": "30644daec01357bcd8dd30a3271c59a15fb0e0f5241b76567c1908112b42faaf",
+    "dependencyLockSha256": "0546f42039810c8ffc7e6a6853983ec62a4c504f80d44c5f47324fd6cffe25e5",
+    "node": "v24.14.0"
+  }
+}

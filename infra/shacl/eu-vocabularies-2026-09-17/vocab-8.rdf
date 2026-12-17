@@ -1,0 +1,31 @@
+<http://publications.europa.eu/resource/authority/access-right/CONFIDENTIAL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/NORMAL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/NORMAL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/OP_DATPRO> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/OP_DATPRO> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/RESTRICTED> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right/SENSITIVE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/access-right> .
+<http://publications.europa.eu/resource/authority/access-right> <http://publications.europa.eu/ontology/authority/prefLabel> "Access right"@en .
+<http://publications.europa.eu/resource/authority/access-right> <http://publications.europa.eu/ontology/authority/table.id> "access-right" .
+<http://publications.europa.eu/resource/authority/access-right> <http://publications.europa.eu/ontology/authority/table.version.number> "20260617-0" .
+<http://publications.europa.eu/resource/authority/access-right> <http://publications.europa.eu/ontology/euvoc#startDate> "2016-07-21"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://publications.europa.eu/resource/authority/access-right> <http://purl.org/dc/terms/created> "2016-07-21"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://publications.europa.eu/resource/authority/access-right> <http://purl.org/dc/terms/identifier> "http://publications.europa.eu/resource/authority/access-right" .
+<http://publications.europa.eu/resource/authority/access-right> <http://purl.org/dc/terms/title> "Access right"@en .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2000/01/rdf-schema#comment> "Access right"^^<http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2000/01/rdf-schema#label> "Access right"@en .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2002/07/owl#imports> <http://publications.europa.eu/ontology/euvoc> .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2002/07/owl#versionIRI> <http://publications.europa.eu/resource/authority/access-right/20260617-0> .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2002/07/owl#versionInfo> "20260617-0" .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC> .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/access-right/NORMAL> .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/access-right/OP_DATPRO> .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/access-right/PUBLIC> .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2004/02/skos/core#prefLabel> "Access right"@en .
+<http://publications.europa.eu/resource/authority/access-right> <http://www.w3.org/2008/05/skos-xl#prefLabel> <http://publications.europa.eu/resource/authority/access-right/d4e24400> .

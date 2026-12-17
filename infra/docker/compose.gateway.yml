@@ -1,0 +1,25 @@
+# Standalone stable entrypoint. Prepare the private state directory first; this service never owns API data.
+# Start separately from either candidate project so maintenance does not remove the gateway.
+services:
+  gateway:
+    image: ${SODPUB_GATEWAY_IMAGE:-sodpub-api:1.145.0}
+    pull_policy: never
+    entrypoint: ["node", "services/api/dist/manageFrontendGateway.js"]
+    command: ["serve", "--directory", "/gateway", "--config-sha256", "${SODPUB_GATEWAY_CONFIG_SHA256:?Set the prepared config hash}"]
+    environment:
+      SODPUB_GATEWAY_CONTROL_KEY: ${SODPUB_GATEWAY_CONTROL_KEY:?Set a separate gateway control key of at least 32 bytes}
+    init: true
+    read_only: true
+    stop_grace_period: 330s
+    ports:
+      - "127.0.0.1:5175:5175"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - "${SODPUB_GATEWAY_STATE_DIR:?Set the prepared absolute state directory}:/gateway:ro"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:5175/healthz',{signal:AbortSignal.timeout(3000)}).then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 4s
+      start_period: 20s
+      retries: 3

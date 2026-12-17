@@ -1,0 +1,7 @@
+id,status,age,street,postcode,blocked
+001,active,18,Example Street 1,01234,no
+002,pending,65,Sample Avenue 2,00001,no
+003,active,40,,,yes
+004,inactive,70,,,no
+005,pending,17,,,no
+006,pending,,,,no

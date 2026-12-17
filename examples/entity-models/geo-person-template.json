@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "sodpub-nested-relation-template-1",
+  "definition": {
+    "key": "describes-person",
+    "sourceKey": "geolocation",
+    "propertyIRI": "https://example.org/sodpub/nested#describesPerson",
+    "reference": { "mode": "same-row" },
+    "referencePolicy": { "required": true, "forbidSelfReferences": true }
+  },
+  "identifierColumns": [{ "columnIndex": 0, "name": "id" }],
+  "referenceColumns": []
+}

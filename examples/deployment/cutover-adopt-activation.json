@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "sodpub-activation-adoption-request-1",
+  "adoptionId": "REPLACE_WITH_FRESH_LOWERCASE_UUID_V4",
+  "actor": "REPLACE_WITH_OPERATOR",
+  "rationale": "REPLACE_WITH_INSPECTED_INTERRUPTION_AND_INTENDED_ACTION",
+  "requestedAt": "REPLACE_WITH_ACTUAL_ISO_TIME",
+  "mode": "observe",
+  "waitSeconds": 60,
+  "predecessor": {
+    "directory": "REPLACE_WITH_ORIGINAL_INCOMPLETE_ACTIVATION_DIRECTORY",
+    "attemptSha256": "REPLACE_WITH_ACTUAL_SHA256",
+    "prefixSha256": "REPLACE_WITH_PREVIEW_PREFIX_SHA256",
+    "resultSha256": null
+  },
+  "admission": {
+    "revision": "REPLACE_WITH_PREVIEW_ADMISSION_REVISION",
+    "attemptSha256": "REPLACE_WITH_PREVIEW_REPLACEMENT_ATTEMPT_SHA256",
+    "admissionSha256": "REPLACE_WITH_PREVIEW_ADMISSION_SHA256",
+    "boundarySha256": "REPLACE_WITH_PREVIEW_REPLACEMENT_BOUNDARY_SHA256",
+    "startupAttemptSha256": "REPLACE_WITH_PREVIEW_STARTUP_ATTEMPT_SHA256",
+    "writeBoundarySha256": "REPLACE_WITH_PREVIEW_STARTUP_WRITE_BOUNDARY_SHA256"
+  },
+  "gateway": {
+    "directory": "REPLACE_WITH_ORIGINAL_GATEWAY_DIRECTORY",
+    "configSha256": "REPLACE_WITH_ORIGINAL_CONFIG_SHA256",
+    "expectedHead": { "sequence": 0, "sha256": "REPLACE_WITH_ACTUAL_CURRENT_HEAD_SHA256" }
+  },
+  "candidate": {
+    "bindings": [
+      { "service": "api", "containerId": "REPLACE_WITH_CURRENT_FULL_CONTAINER_ID" },
+      { "service": "frontend", "containerId": "REPLACE_WITH_CURRENT_FULL_CONTAINER_ID" }
+    ],
+    "apiDataMountSourceSha256": "REPLACE_WITH_ACTUAL_OBSERVER_MOUNT_SOURCE_SHA256"
+  },
+  "acknowledgements": {
+    "previousControllersStopped": false,
+    "exclusiveRoutingControl": false,
+    "exclusiveProjectWriter": false,
+    "unselectedApiAndMaintenanceStopped": false,
+    "externalWritersStopped": false,
+    "localBindHost": false,
+    "externalStateReviewed": false,
+    "candidateDataMountReviewed": false,
+    "gatewayTargetMatchesSelectedInstallation": false
+  }
+}

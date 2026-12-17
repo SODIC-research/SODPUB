@@ -1,0 +1,5 @@
+id,kind,status,specialValue,relatedId
+001,special,active,A,002
+002,special,active,B,001
+003,special,inactive,,
+004,ordinary,active,,

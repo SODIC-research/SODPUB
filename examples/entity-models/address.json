@@ -1,0 +1,10 @@
+{
+  "key": "address",
+  "propertyIRI": "https://example.org/sodpub/nested#hasAddress",
+  "classIRI": "https://example.org/sodpub/nested#Address",
+  "iriPrefix": "https://example.org/addresses/",
+  "assignments": [
+    { "columnIndex": 2, "propertyIRI": "https://example.org/sodpub/nested#street", "valuePolicy": { "required": true } },
+    { "columnIndex": 3, "propertyIRI": "https://example.org/sodpub/nested#postcode", "valuePolicy": { "required": true, "lengthRange": { "min": 5, "max": 5 }, "lexicalRules": { "characterSet": "ascii-digits" } } }
+  ]
+}

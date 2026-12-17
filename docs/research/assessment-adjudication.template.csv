@@ -1,0 +1,1 @@
+datasetId,sourceSha256,kind,rowId,columnIndex,r1File,r1Sha256,r1Classification,r1AcceptedValuesJson,r1Origin,r1Evidence,r2File,r2Sha256,r2Classification,r2AcceptedValuesJson,r2Origin,r2Evidence,disagreementType,finalClassification,finalAcceptedValuesJson,finalOrigin,resolutionEvidence,resolvedBy,resolvedAt,unresolvedReason

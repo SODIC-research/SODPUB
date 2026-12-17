@@ -1,0 +1,11 @@
+@prefix ex: <https://example.org/sodpub/nested#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Person a owl:Class .
+ex:Address a owl:Class .
+ex:hasAddress a owl:ObjectProperty ; rdfs:domain ex:Person ; rdfs:range ex:Address .
+ex:name a owl:DatatypeProperty ; rdfs:domain ex:Person ; rdfs:range xsd:string .
+ex:street a owl:DatatypeProperty ; rdfs:domain ex:Address ; rdfs:range xsd:string .
+ex:postcode a owl:DatatypeProperty ; rdfs:domain ex:Address ; rdfs:range xsd:string .

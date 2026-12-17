@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "sodpub-semantic-replay-result-inspection-1",
+  "status": "matched",
+  "attemptId": "41f63467-03ea-4a4d-8f6e-c45dd05bc93a",
+  "resultSha256": "a8924b6e5e16e92151eee9e6d0129400efa0e0d3dab44434a6997ef8849bfde3",
+  "files": 8,
+  "sourceOwnership": "released-after-settlement",
+  "bytesVerified": true,
+  "sourceDataAndExecutableEnvironment": "not-included-in-result-capsule",
+  "comparison": "retained-local-replay-result-only"
+}

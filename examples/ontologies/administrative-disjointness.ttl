@@ -1,0 +1,13 @@
+@prefix ex: <https://example.org/administration/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Synthetic documentation input; not an executed validation or study result.
+ex:Record a owl:Class ; rdfs:label "Record"@en .
+ex:Organization a owl:Class ; owl:disjointWith ex:Person .
+ex:Person a owl:Class .
+ex:Agency a owl:Class ; rdfs:subClassOf ex:Organization .
+ex:AgencyAlias a owl:Class ; owl:equivalentClass ex:Agency .
+ex:ImpossibleAgency a owl:Class ; rdfs:subClassOf ex:Agency, ex:Person .
+ex:name a owl:DatatypeProperty ; rdfs:domain ex:Record ; rdfs:range xsd:string .

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "sodpub-installation-runtime-request-1",
+  "installation": {
+    "directory": "../../data/installation-target-2026-11-23",
+    "manifestSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "dockerContext": "default",
+  "expectedEngineId": "REPLACE_WITH_SELECTED_DAEMON_ID",
+  "projectName": "sodpub-restored",
+  "actor": "REPLACE_WITH_OPERATOR_NAME",
+  "rationale": "Prepare explicit first-start configuration for the selected retained installation.",
+  "services": [
+    {
+      "name": "api",
+      "role": "api",
+      "imageId": "sha256:0000000000000000000000000000000000000000000000000000000000000001",
+      "environment": {
+        "SODPUB_DATA_DIR": "/app/data",
+        "SODPUB_AUTO_APPROVE": "false",
+        "SODPUB_DCAT_PROFILE_CACHE": "/app/profiles/dcat-ap-de-3.0",
+        "SODPUB_PUBLIC_BASE_URL": "http://localhost:5173",
+        "SODPUB_FRONTEND_HEALTH_URL": "http://frontend:8080/healthz",
+        "SODPUB_SHUTDOWN_TIMEOUT_MS": "30000"
+      },
+      "command": null,
+      "entrypoint": null,
+      "user": null,
+      "workingDirectory": null,
+      "readOnly": true,
+      "restart": "no",
+      "stopGraceSeconds": 35,
+      "tmpfsMiB": 128,
+      "mounts": [
+        { "target": "/app/data", "readOnly": false, "source": { "kind": "api-data" } },
+        { "target": "/app/profiles/dcat-ap-de-3.0", "readOnly": true, "source": { "kind": "profile", "id": "dcat-ap-de-3-0" } }
+      ],
+      "ports": [
+        { "target": 8080, "published": 8080, "hostIp": "127.0.0.1", "protocol": "tcp" }
+      ],
+      "dependsOn": [],
+      "healthcheck": null
+    },
+    {
+      "name": "frontend",
+      "role": "frontend",
+      "imageId": "sha256:0000000000000000000000000000000000000000000000000000000000000002",
+      "environment": {},
+      "command": null,
+      "entrypoint": null,
+      "user": null,
+      "workingDirectory": null,
+      "readOnly": true,
+      "restart": "no",
+      "stopGraceSeconds": 10,
+      "tmpfsMiB": 128,
+      "mounts": [],
+      "ports": [
+        { "target": 8080, "published": 5173, "hostIp": "127.0.0.1", "protocol": "tcp" }
+      ],
+      "dependsOn": [ { "service": "api", "condition": "service_healthy" } ],
+      "healthcheck": null
+    }
+  ]
+}

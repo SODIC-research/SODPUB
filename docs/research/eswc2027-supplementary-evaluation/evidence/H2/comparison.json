@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "input": true,
+    "dependencies": true,
+    "retainedReportAndShapes": true,
+    "expectedCounts": true,
+    "expectedConformance": true,
+    "targetedConstraints": true,
+    "conformanceEqual": true,
+    "countsEqual": true,
+    "nativeInputHashesVerified": true,
+    "exitSemantics": true
+  },
+  "originalMatches": {
+    "found": [
+      "versionInfo"
+    ],
+    "matched": true
+  },
+  "replayMatches": {
+    "found": [
+      "versionInfo"
+    ],
+    "matched": true
+  },
+  "rawOrderedFindingsEqual": true,
+  "rawFindingMultisetsEqual": true,
+  "normalizedCompleteFindingsEqual": true,
+  "normalizedOriginal": [
+    {
+      "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+      "focusNode": {
+        "termType": "NamedNode",
+        "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+      },
+      "messages": [
+        {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": "",
+          "termType": "Literal",
+          "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden."
+        }
+      ],
+      "path": {
+        "termType": "NamedNode",
+        "value": "http://www.w3.org/2002/07/owl#versionInfo"
+      },
+      "severity": "http://www.w3.org/ns/shacl#Warning",
+      "sourceShape": {
+        "maxCount": 0,
+        "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+        "path": "http://www.w3.org/2002/07/owl#versionInfo",
+        "termType": "ResolvedPropertyShape"
+      },
+      "value": null
+    }
+  ],
+  "normalizedReplay": [
+    {
+      "constraint": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
+      "focusNode": {
+        "termType": "NamedNode",
+        "value": "https://example.org/sodpub/dataset/cdafd83d-035a-4115-be33-34a2985bd2e6"
+      },
+      "messages": [
+        {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": "",
+          "termType": "Literal",
+          "value": "Deprecated: owl:versionInfo soll nicht mehr verwendet werden."
+        }
+      ],
+      "path": {
+        "termType": "NamedNode",
+        "value": "http://www.w3.org/2002/07/owl#versionInfo"
+      },
+      "severity": "http://www.w3.org/ns/shacl#Warning",
+      "sourceShape": {
+        "maxCount": 0,
+        "nodeShape": "http://dcat-ap.de/def/dcatde/3.0/shacl/Deprecated_owl_versionInfo",
+        "path": "http://www.w3.org/2002/07/owl#versionInfo",
+        "termType": "ResolvedPropertyShape"
+      },
+      "value": null
+    }
+  ]
+}

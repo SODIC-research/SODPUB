@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "input": true,
+    "dependencies": true,
+    "retainedReportAndShapes": true,
+    "expectedCounts": true,
+    "expectedConformance": true,
+    "targetedConstraints": true,
+    "conformanceEqual": true,
+    "countsEqual": true,
+    "nativeInputHashesVerified": true,
+    "exitSemantics": true
+  },
+  "originalMatches": {
+    "found": [],
+    "matched": true
+  },
+  "replayMatches": {
+    "found": [],
+    "matched": true
+  },
+  "rawOrderedFindingsEqual": true,
+  "rawFindingMultisetsEqual": true,
+  "normalizedCompleteFindingsEqual": true,
+  "normalizedOriginal": [],
+  "normalizedReplay": []
+}

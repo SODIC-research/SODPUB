@@ -1,0 +1,26 @@
+# Server workbench draft implementation, 2026-10-19
+
+Source scope: explicit server checkpoints for unfinished CSV review, publication metadata and curated column mapping. Software remains **1.144.2 / Unreleased**. No API, browser session, Docker service, account administration, draft mutation or existing dataset processing was started during this implementation. No portal, broker or database operation, release, commit or push was performed.
+
+Implemented:
+
+- Shared versioned owner/context/record/observation contracts and structural payload validation. Preserve undecided choices and unfinished strings without pretending that the draft is valid metadata, an accepted mapping or a completed review. Reuse the metadata field list in the editor and preserve datatype choices for identifiers/text columns.
+- Checked per-job/per-owner storage outside scientific output and archives. Derive personal scope from authenticated account only; local/shared modes use a labelled installation scope. Bound compact payloads, envelopes, final job bytes, owner/file counts and decision counts. Retain checksums, canonical latest request intent and versioned deletion tombstones, with no draft version history or automatic cleanup.
+- Source-aware GET/PUT/DELETE contracts, quoted ETag/If-Match, separate source-context eligibility, exact latest-request reconciliation and fail-closed invalid/changed/damaged inputs. The cooperating metadata lock covers context observation and replacement. Existing semantic mapping reads now expose an internal already-locked entry point while preserving their public wrapper. Stored draft and audit observations are separate commits; audit omits draft field values.
+- German/English explicit save, inspection, restore, delete and separate saved/current JSON downloads in all three editors. Read only when opened, retain local recovery, preserve unsaved/request guards and keep stale copies downloadable. Restoration freshly rechecks the displayed checkpoint/context, requires explicit confirmation, updates the editor/tab copy and resets actual metadata/mapping confirmation. Normal submission remains separate. A lost response requires inspection without automatic retry.
+- Keep server-copy inspection available when the editor's current source cannot load. Do not insert private copies into working packages, archival captures, package input inventories or portal payloads. Add generated OpenAPI schemas and update root README, changelog, architecture/status and recovery/account guides. No dependency, npm script, package version or deployment configuration was changed.
+- Complete saved/current JSON export with explicit portable file restoration in all three editors. Validate strict bounded UTF-8, the shared versioned envelope, job/kind/source identity and current fields/columns before replacement. Fresh authorized context inspection precedes the local edit; file selection alone changes no fields, incompatible/unknown data is refused, and file restoration neither saves a server checkpoint nor applies/approves domain changes. Account identity is derived anew during actual submission.
+
+Completed verification:
+
+| Command/action | Result |
+| --- | --- |
+| `npm.cmd run api:openapi` | Passed after the portable-file contract was added; rebuilt core/API and generated typed draft payload/owner/context/record/observation/download schemas plus GET/PUT/DELETE, request bodies, If-Match and ETag contracts. |
+| `npm.cmd run build -w @sodpub/worker` | Passed against the updated core. |
+| `npm.cmd run typecheck -w @sodpub/frontend` | Passed with portable file restoration; the final production build subsequently compiled the stable input-version confirmation guards. |
+| `npm.cmd run build -w @sodpub/frontend` | Passed after final frontend source changes; 182 modules, entry chunk 531.68 kB. The existing Vite warning for chunks above 500 kB remains. |
+| Generated JSON/source inspection | All three operations expose their schemas and ETag; write bodies and required If-Match are present, as is the shared portable-file schema. All five package versions remain 1.144.2. Artifact serving resolves within `sodpub-output`; checkpoint storage is its sibling. Local links in nine updated documents resolve. |
+
+Verification consists of source/schema inspection, TypeScript compilation, production builds and documentation generation. Functional, browser, concurrent-client, credential/authorization, API-behavior, filesystem, restart/power-loss, Docker, database and broker tests were neither added nor run, as requested. Compilation does not establish actual draft persistence, runtime authorization, crash recovery or empirical effectiveness.
+
+Limits: one API owner and cooperating locks, mutable local checksums without external anchors, latest checkpoint only, source-aware refusal rather than merging, no server autosave or automatic replay, no forensic deletion/purge, logical quotas rather than disk reservation, no general tenant/job isolation and no server persistence for every ontology/model editor. Normal domain decisions and approvals remain authoritative. See [workflow, request reconciliation and storage semantics](../architecture/server-workbench-drafts.md).

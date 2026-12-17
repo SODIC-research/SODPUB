@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "sodpub-reviewed-replay-result-1",
+  "sourceJobId": "cdafd83d-035a-4115-be33-34a2985bd2e6",
+  "replayJobId": "3a145fb2-5234-4a9a-817a-7168f8e2e9c3",
+  "manifestSha256": "fe76f85169b14fd6fe430af6010fd226a3caa569f47d4224ae6ddda3baff4b0d",
+  "softwareIdentitySha256": "cfbbc253d448e8062889c4c314a58e3080505d9c845bb16ca9c3c9304e0ca9cf",
+  "replaySoftwareIdentitySha256": "cfbbc253d448e8062889c4c314a58e3080505d9c845bb16ca9c3c9304e0ca9cf",
+  "originalRuntime": {
+    "node": "v24.14.0",
+    "platform": "win32",
+    "arch": "x64",
+    "timezone": "UTC",
+    "locale": "de-DE",
+    "dependencies": "lockfile-only-not-installed-bytes"
+  },
+  "replayRuntime": {
+    "node": "v24.14.0",
+    "platform": "win32",
+    "arch": "x64",
+    "timezone": "UTC",
+    "locale": "de-DE",
+    "dependencies": "lockfile-only-not-installed-bytes"
+  },
+  "runtimeMatches": true,
+  "startedAt": "2026-12-15T14:26:21.368Z",
+  "scope": "initial-csv-review-only",
+  "comparison": "improved-csv-and-reviewed-suggestions",
+  "finishedAt": "2026-12-15T14:26:28.099Z",
+  "status": "matched",
+  "csvMatches": true,
+  "reviewedSuggestionsMatch": true,
+  "expectedCsv": {
+    "bytes": 1048,
+    "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+  },
+  "actualCsv": {
+    "bytes": 1048,
+    "sha256": "0dd360f6b5630d60cac0f86694938013c429c022c393d9998ebd66dece7a619b"
+  },
+  "originalReviewedSuggestionsSha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c",
+  "replayReviewedSuggestionsSha256": "d16d5ccc9afd5a4128ec1531c4e253a08e8a1088c96405a30416739c8830c42c",
+  "packageRelativePath": "3a145fb2-5234-4a9a-817a-7168f8e2e9c3/sodpub-output.zip",
+  "exclusions": [
+    "timestamps/job-identifiers",
+    "all-other-generated-artifact-equivalence",
+    "post-processing/reviews/publication",
+    "installed-dependency-byte-verification",
+    "empirical-effectiveness"
+  ]
+}

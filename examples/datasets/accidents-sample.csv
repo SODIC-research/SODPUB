@@ -1,0 +1,6 @@
+ID;Datum;Gemeinde;Unfalltyp;Anzahl_Verletzte;Schwerverletzte;Ist_Schulweg;Kosten_EUR
+1;12.01.2025;Chemnitz;Auffahrunfall;2;0;ja;1234,50
+2;13.01.2025;Chemnitz;Radverkehr;1;1;nein;2500,00
+3;14.01.2025;Dresden;Fußverkehr; ;0;j;420,20
+4;15.01.2025;Leipzig;Auffahrunfall;0;0;n;0,00
+4;15.01.2025;Leipzig;Auffahrunfall;0;0;n;0,00

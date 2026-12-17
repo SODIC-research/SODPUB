@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "sodpub-row-subject-reviews-1",
+  "reviews": [
+    {
+      "model": {
+        "methodVersion": "sodpub-row-subject-model-1",
+        "definition": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/record/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+        },
+        "rowCount": 20,
+        "uniqueSubjects": 20,
+        "valid": true,
+        "counts": {
+          "empty": 0,
+          "whitespace": 0,
+          "dot-segment": 0,
+          "too-long": 0,
+          "duplicate": 0
+        },
+        "issues": [],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "K4-00011-11939",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11939"
+          },
+          {
+            "row": 2,
+            "identifier": "K4-00011-11974",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11974"
+          },
+          {
+            "row": 3,
+            "identifier": "K4-00011-11980",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11980"
+          },
+          {
+            "row": 4,
+            "identifier": "K4-00011-11985",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11985"
+          },
+          {
+            "row": 5,
+            "identifier": "K4-00011-11999",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11999"
+          }
+        ],
+        "assignmentsApplied": false
+      },
+      "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+      "csvwSha256": "b15a79a7adfd8a1f103182fb314cf9ebf59b28901bb5afbebb2eb93d6ca20d56",
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:05.811Z"
+    },
+    {
+      "model": {
+        "methodVersion": "sodpub-row-subject-model-1",
+        "definition": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/record/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+        },
+        "rowCount": 20,
+        "uniqueSubjects": 20,
+        "valid": true,
+        "counts": {
+          "empty": 0,
+          "whitespace": 0,
+          "dot-segment": 0,
+          "too-long": 0,
+          "duplicate": 0
+        },
+        "issues": [],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "K4-00011-11939",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11939"
+          },
+          {
+            "row": 2,
+            "identifier": "K4-00011-11974",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11974"
+          },
+          {
+            "row": 3,
+            "identifier": "K4-00011-11980",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11980"
+          },
+          {
+            "row": 4,
+            "identifier": "K4-00011-11985",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11985"
+          },
+          {
+            "row": 5,
+            "identifier": "K4-00011-11999",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11999"
+          }
+        ],
+        "assignmentsApplied": false
+      },
+      "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+      "csvwSha256": "ed8eddc35d2af5c5b227ea2d59c6135314aafa5a899b534a63d4a16f6725660f",
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:05.899Z"
+    },
+    {
+      "model": {
+        "methodVersion": "sodpub-row-subject-model-1",
+        "definition": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/record/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+        },
+        "rowCount": 20,
+        "uniqueSubjects": 20,
+        "valid": true,
+        "counts": {
+          "empty": 0,
+          "whitespace": 0,
+          "dot-segment": 0,
+          "too-long": 0,
+          "duplicate": 0
+        },
+        "issues": [],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "K4-00011-11939",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11939"
+          },
+          {
+            "row": 2,
+            "identifier": "K4-00011-11974",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11974"
+          },
+          {
+            "row": 3,
+            "identifier": "K4-00011-11980",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11980"
+          },
+          {
+            "row": 4,
+            "identifier": "K4-00011-11985",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11985"
+          },
+          {
+            "row": 5,
+            "identifier": "K4-00011-11999",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11999"
+          }
+        ],
+        "assignmentsApplied": false
+      },
+      "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+      "csvwSha256": "0cd55481132e3d47e62c4055b806aede636a885fded401ebca320839949f6110",
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:06.049Z"
+    },
+    {
+      "model": {
+        "methodVersion": "sodpub-row-subject-model-1",
+        "definition": {
+          "columnIndex": 0,
+          "iriPrefix": "https://example.org/k4/record/",
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+        },
+        "rowCount": 20,
+        "uniqueSubjects": 20,
+        "valid": true,
+        "counts": {
+          "empty": 0,
+          "whitespace": 0,
+          "dot-segment": 0,
+          "too-long": 0,
+          "duplicate": 0
+        },
+        "issues": [],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "K4-00011-11939",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11939"
+          },
+          {
+            "row": 2,
+            "identifier": "K4-00011-11974",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11974"
+          },
+          {
+            "row": 3,
+            "identifier": "K4-00011-11980",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11980"
+          },
+          {
+            "row": 4,
+            "identifier": "K4-00011-11985",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11985"
+          },
+          {
+            "row": 5,
+            "identifier": "K4-00011-11999",
+            "subjectIRI": "https://example.org/k4/record/K4-00011-11999"
+          }
+        ],
+        "assignmentsApplied": false
+      },
+      "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+      "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+      "actor": "eswc-supplement-automated",
+      "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+      "timestamp": "2026-12-15T21:08:06.184Z"
+    }
+  ]
+}

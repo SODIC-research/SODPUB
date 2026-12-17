@@ -1,0 +1,597 @@
+[
+  {
+    "suggestionId": "chg_000001",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "stations_id",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000002",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "mess_datum",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000003",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "QN_3",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000004",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "fx",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000005",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "fm",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000006",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "         11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000007",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000008",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11.8",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000009",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   4.9",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000010",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000011",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000012",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "  10.5",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000013",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "3.7",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000014",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000015",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000016",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "8.7",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000017",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "1.9",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000018",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "         11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000019",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000020",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "18.3",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000021",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   7.1",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000022",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000023",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000024",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   7.2",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000025",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "3.0",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000026",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000027",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000028",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "5.0",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000029",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "1.4",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000030",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "         11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000031",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000032",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11.1",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000033",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   3.4",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000034",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000035",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000036",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "  11.0",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000037",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "4.5",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000038",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000039",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000040",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "9.6",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000041",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "2.7",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000042",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "         11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000043",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000044",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "6.6",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000045",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   2.3",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000046",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000047",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000048",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   7.8",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000049",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "1.5",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000050",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000051",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000052",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11.8",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000053",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "4.0",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000054",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "         11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000055",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000056",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "8.3",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000057",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   2.1",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000058",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000059",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000060",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   6.1",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000061",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "1.8",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000062",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000063",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000064",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10.1",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000065",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "2.1",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000066",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "         11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000067",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000068",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "8.3",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000069",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   1.6",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000070",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000071",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000072",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "  11.5",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000073",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "4.7",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000074",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000075",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000076",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "7.0",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000077",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "3.2",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000078",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "         11",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000079",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000080",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11.7",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000081",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   4.2",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000082",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "11",
+    "applied": true
+  },
+  {
+    "suggestionId": "chg_000083",
+    "accepted": false,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "10",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000084",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.; New value edited during review",
+    "newValue": "   5.2",
+    "applied": false
+  },
+  {
+    "suggestionId": "chg_000085",
+    "accepted": true,
+    "rationale": "Prespecified technical evaluation; automated asserted actor, no independent domain judgment.",
+    "newValue": "1.5",
+    "applied": true
+  }
+]

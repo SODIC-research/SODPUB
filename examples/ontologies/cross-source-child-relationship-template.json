@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "sodpub-target-relation-template-2",
+  "definition": {
+    "columnIndex": 4,
+    "propertyIRI": "https://example.org/sodpub/nested#hasGeo",
+    "sourceResourceKey": "address",
+    "targetResourceKey": "geo",
+    "referencePolicy": { "required": true, "uniqueTargets": true, "requireAllTargets": true, "targetCardinality": { "min": 1, "max": 1 } }
+  },
+  "referenceColumns": [{ "columnIndex": 4, "name": "targetid" }],
+  "source": {
+    "identifierColumns": [{ "columnIndex": 0, "name": "id" }],
+    "classIRIs": ["https://example.org/sodpub/nested#Address"],
+    "iriPrefix": "https://example.org/sodpub/child-source/addresses/",
+    "resourceKey": "address"
+  },
+  "target": {
+    "identifierColumns": [{ "columnIndex": 0, "name": "id" }],
+    "classIRIs": ["https://example.org/sodpub/nested#Geo"],
+    "iriPrefix": "https://example.org/sodpub/child-target/geometries/",
+    "resourceKey": "geo"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "sodpub-deployment-request-1",
+  "installationId": "sodpub-local",
+  "dockerContext": "default",
+  "expectedSourceSha256": null,
+  "declaredProfiles": [],
+  "containers": [
+    {
+      "id": "api",
+      "container": "sodpub-api-1",
+      "component": "api",
+      "compose": { "project": "sodpub", "service": "api" }
+    },
+    {
+      "id": "frontend",
+      "container": "sodpub-frontend-1",
+      "component": "frontend",
+      "compose": { "project": "sodpub", "service": "frontend" }
+    }
+  ],
+  "configurationFiles": [
+    { "id": "compose-base", "path": "../../docker-compose.yml" }
+  ]
+}

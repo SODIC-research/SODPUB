@@ -1,0 +1,10 @@
+@prefix ex: <https://example.org/sodpub/conditional#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Synthetic example. Conditional selection belongs to the reviewed SODPUB model.
+ex:Record a owl:Class; rdfs:label "Record"@en, "Datensatz"@de .
+ex:Special a owl:Class; rdfs:label "Special record"@en, "Besonderer Datensatz"@de .
+ex:specialValue a owl:DatatypeProperty; rdfs:domain ex:Special; rdfs:range xsd:string .
+ex:related a owl:ObjectProperty; rdfs:domain ex:Special; rdfs:range ex:Special .

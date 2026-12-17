@@ -1,0 +1,20 @@
+SODPUB — Semantic Open Data Publishing and Improvement Framework
+Copyright (c) 2026 Florian Hahn
+SODIC Research Group, TU Chemnitz
+https://github.com/SODIC-research/SODPUB
+
+Project source code for version 1.143.0 is licensed under the Apache License,
+Version 2.0. See LICENSE. Dependencies and third-party validation assets retain
+their own licenses and attribution notices.
+
+The retained EU vocabulary graphs are attributed to the European Union,
+Publications Office of the European Union. Source references, normalization
+details and reuse notices are in
+infra/shacl/eu-vocabularies-2026-09-17/NOTICE.md and manifest.json.
+
+The SODPUB name, logo, visual identity and project branding are not licensed
+under the Apache License 2.0. They may not be used to imply endorsement,
+official affiliation or commercial authorization without prior written
+permission.
+
+Documentation and educational material may be licensed separately where indicated.

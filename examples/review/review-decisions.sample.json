@@ -1,0 +1,9 @@
+{
+  "decisions": [
+    {
+      "suggestionId": "example-suggestion-id",
+      "accepted": true,
+      "rationale": "Accepted because the rule is technical and does not alter domain semantics."
+    }
+  ]
+}

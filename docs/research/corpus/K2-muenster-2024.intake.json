@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "sodpub-corpus-intake-1",
+  "candidateId": "K2",
+  "datasetId": "K2-muenster-kommunalwahlbezirke-2024",
+  "status": "awaiting-independent-assessment",
+  "license": {
+    "id": "dl-de/by-2-0",
+    "catalogLicenseId": "dl-by-de/2.0",
+    "url": "https://www.govdata.de/dl-de/by-2-0",
+    "attribution": "Stadt Münster",
+    "datasetUrl": "https://opendata.stadt-muenster.de/sites/default/files/05515000_csv_kommunalwahl2024_vorinfo.csv",
+    "changes": "Selected 20 rows for 2024; added study_row_id; removed encoding BOM and serialized with LF; all four original fields and selected values preserved."
+  },
+  "localSnapshotDirectory": "data/corpus-candidates/K2-muenster-2026-10-02",
+  "sourceCsv": "examples/datasets/evaluation-candidates/K2-muenster-kommunalwahlbezirke-2024.csv",
+  "sourceCsvSha256": "cffb30ddc16b0a05d591fe6b408309fd23bf1a69e23e3f5bdef739fa83fe587a",
+  "selectionFile": "docs/research/corpus/K2-muenster-2024.selection.json",
+  "selectionSha256": "fddd39474e1a620445a29b9e17c079cb76498b21401f9590177bcd01cde4270d",
+  "downloads": [
+    {
+      "file": "catalog.html",
+      "url": "https://opendata.stadt-muenster.de/dataset/bev%C3%B6lkerungsdaten-auf-ebene-der-kommunalwahlbezirke-2025",
+      "resolvedUrl": "https://opendata.stadt-muenster.de/dataset/bev%C3%B6lkerungsdaten-auf-ebene-der-kommunalwahlbezirke-2025",
+      "retrievedAt": "2026-10-02T18:50:20.727Z",
+      "bytes": 44393,
+      "sha256": "d086278f5803ec7bd4e79b34e51bf2f0764c9836ec3c1956f51327edf1c0c660"
+    },
+    {
+      "file": "license.html",
+      "url": "https://www.govdata.de/dl-de/by-2-0",
+      "resolvedUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "retrievedAt": "2026-10-02T18:50:56.091Z",
+      "lastModified": null,
+      "bytes": 34165,
+      "sha256": "1a967bc5770fa05f6473aca4cbcc39d62f1ea5c1cd3c8ef73203fe498f2b6746"
+    },
+    {
+      "file": "population.csv",
+      "url": "https://opendata.stadt-muenster.de/sites/default/files/05515000_csv_kommunalwahl2024_vorinfo.csv",
+      "resolvedUrl": "https://opendata.stadt-muenster.de/sites/default/files/05515000_csv_kommunalwahl2024_vorinfo.csv",
+      "retrievedAt": "2026-10-02T18:50:56.010Z",
+      "lastModified": "Fri, 27 Jun 2025 07:35:58 GMT",
+      "bytes": 75433,
+      "sha256": "6281ec580abe1a4422644eaea2bcc7e4cc1ea3c2705566e48c040b07ffa54953"
+    },
+    {
+      "file": "resource.html",
+      "url": "https://opendata.stadt-muenster.de/dataset/bev%C3%B6lkerungsdaten-auf-ebene-der-kommunalwahlbezirke-2025/resource/60f0576b-fafe-4110-a91b",
+      "resolvedUrl": "https://opendata.stadt-muenster.de/dataset/bev%C3%B6lkerungsdaten-auf-ebene-der-kommunalwahlbezirke-2025/resource/60f0576b-fafe-4110-a91b",
+      "retrievedAt": "2026-10-02T18:50:55.933Z",
+      "lastModified": "Fri, 02 Oct 2026 18:50:13 GMT",
+      "bytes": 27365,
+      "sha256": "3b155eeb26c06f8eb1e43c8dde3e38b056756a23eb16c6c37ebcf749d3ec1cf8"
+    }
+  ],
+  "verification": {
+    "verifiedOn": "2026-10-04",
+    "downloadReceiptsMatch": true,
+    "publishedMd5": "2c1acbdb268cd59e1a1f97041c9770de",
+    "publishedMd5Matches": true,
+    "replayCsvAndManifestIdentical": true,
+    "selectedValuesMatchOriginal": true,
+    "sourceRows": 627,
+    "eligibleRows": 627,
+    "selectedRows": 20,
+    "independentHumanRatings": false,
+    "sodpubSuggestionsInspected": false
+  },
+  "amendment": null
+}

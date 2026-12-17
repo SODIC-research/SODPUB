@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "sodpub-nested-relation-template-1",
+  "definition": {
+    "key": "preferred-geolocation",
+    "targetKey": "geolocation",
+    "propertyIRI": "https://example.org/sodpub/nested#preferredGeo",
+    "reference": { "mode": "columns", "columnIndices": [7] },
+    "referencePolicy": { "forbidSelfReferences": true, "uniqueTargets": true, "requireAllTargets": true }
+  },
+  "identifierColumns": [{ "columnIndex": 0, "name": "id" }],
+  "referenceColumns": [{ "columnIndex": 7, "name": "preferred_geo_id" }]
+}

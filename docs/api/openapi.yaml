@@ -1,0 +1,113 @@
+openapi: 3.1.0
+info:
+  title: SODPUB API
+  version: 0.3.0
+  description: API contract for uploading, reviewing, completing and downloading SODPUB evidence packages.
+servers:
+  - url: http://localhost:8080
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: API is available
+  /jobs:
+    get:
+      summary: List jobs
+      responses:
+        '200':
+          description: Job list
+  /jobs:
+    post:
+      summary: Create a SODPUB job from a CSV file
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [file]
+              properties:
+                file:
+                  type: string
+                  format: binary
+                title:
+                  type: string
+                description:
+                  type: string
+      responses:
+        '201':
+          description: Job created and initial pipeline executed
+  /jobs/{jobId}:
+    get:
+      summary: Read one job manifest
+      parameters:
+        - name: jobId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Job manifest
+  /jobs/{jobId}/suggestions:
+    get:
+      summary: Return improvement suggestions awaiting human review
+      parameters:
+        - name: jobId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of suggestions
+  /jobs/{jobId}/review:
+    post:
+      summary: Submit review decisions and complete the pipeline
+      parameters:
+        - name: jobId
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                decisions:
+                  type: array
+                  items:
+                    type: object
+                    required: [suggestionId, accepted]
+                    properties:
+                      suggestionId:
+                        type: string
+                      accepted:
+                        type: boolean
+                      rationale:
+                        type: string
+      responses:
+        '200':
+          description: Completed evidence package summary
+  /jobs/{jobId}/download:
+    get:
+      summary: Download the completed evidence package ZIP
+      parameters:
+        - name: jobId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: ZIP file
+          content:
+            application/zip:
+              schema:
+                type: string
+                format: binary

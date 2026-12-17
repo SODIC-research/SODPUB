@@ -1,0 +1,4 @@
+id,postcode,identifier,bad_postcode,bad_identifier
+001,01234,DE-0001-X,12A45,de-0001-X
+002,00001,DE-0002-X,"01234 ",DE-0002-Y
+003,10115,DE-0003-X,1234," DE-0003-X "

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "sodpub-semantic-replay-attempt-1",
+  "attemptId": "41f63467-03ea-4a4d-8f6e-c45dd05bc93a",
+  "startedAt": "2026-12-15T21:09:34.086Z",
+  "actor": "eswc-supplement-automated",
+  "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+  "plan": {
+    "schemaVersion": "sodpub-semantic-replay-1",
+    "observedAt": "2026-12-15T21:09:34.064Z",
+    "revision": "e3f90dfc8175fdb75dd37fc095298a586aa3d5711a2d465253decd21b26f3b5a",
+    "jobId": "c06e50dc-f29b-4938-9b38-c5585eeda5a7",
+    "referenceRevision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+    "reference": {
+      "evidenceSha256": "1a744be76a9da987705ae7a88a0ecdb562a229f6767fb2056915e90ac9ec7236",
+      "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+      "bytes": 28577,
+      "triples": 222,
+      "methodVersion": "sodpub-shared-instance-rdf-1",
+      "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+      "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+      "graphPolicy": {
+        "acyclic": true,
+        "maxIncomingSources": 20,
+        "connected": true,
+        "maxOutgoingTargets": 3,
+        "requireOutgoingReferences": true
+      }
+    },
+    "snapshot": {
+      "snapshotId": "82c8eb66-34d4-49ba-b581-9219d8d74a04",
+      "manifestSha256": "a82813e66c5230065e44749280c8dfadbaceafc82a59635c708912c85107c6ab",
+      "restorationId": "6227a83f-d33e-42f4-896f-8c9893d0881f",
+      "receiptSha256": "cd0045f429ddcb988fbc2bead5382f08acf4ddd96b972322f3b97418847a0aae",
+      "files": 2454,
+      "bytes": 32880058
+    },
+    "policy": "recorded",
+    "originalSoftware": {
+      "identitySha256": "3b6939da23f54e21883b54e01f881b58a0a4ec0f657dbeac0b7e5c4b34c3797a",
+      "mode": "compiled",
+      "runtime": {
+        "node": "v24.14.0",
+        "platform": "win32",
+        "arch": "x64",
+        "timezone": "UTC",
+        "locale": "de-DE"
+      },
+      "files": 682,
+      "bytes": 6836915
+    },
+    "currentSoftware": {
+      "identitySha256": "3b6939da23f54e21883b54e01f881b58a0a4ec0f657dbeac0b7e5c4b34c3797a",
+      "mode": "compiled",
+      "runtime": {
+        "node": "v24.14.0",
+        "platform": "win32",
+        "arch": "x64",
+        "timezone": "UTC",
+        "locale": "de-DE"
+      },
+      "files": 682,
+      "bytes": 6836915
+    },
+    "softwareMatches": true,
+    "scope": {
+      "source": "complete-verified-restoration-before-first-start",
+      "comparison": "exact-rdf-bytes-generator-revision-and-source-bindings",
+      "approvalsGranted": false,
+      "portalRequests": false,
+      "backgroundWorkReplayed": false,
+      "originalEvidenceRewritten": false,
+      "originalSoftwareExecuted": false
+    }
+  },
+  "failureOwnership": "retain-on-rejected-generator-lifetime-unconfirmed",
+  "softwareScope": {
+    "observedFiles": "api-code-compiled-core-and-package-lock-notices",
+    "dependencies": "lockfile-only-not-installed-bytes",
+    "loadedModules": "not-attested",
+    "interpreterBinaryAndFlags": "not-preserved",
+    "externalEnvironment": "not-preserved"
+  }
+}

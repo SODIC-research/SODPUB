@@ -1,0 +1,7 @@
+@prefix ex: <https://example.org/sodpub/ranges#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Record a owl:Class .
+ex:share a owl:DatatypeProperty ; rdfs:domain ex:Record ; rdfs:range xsd:decimal .

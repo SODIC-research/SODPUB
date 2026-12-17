@@ -1,0 +1,18 @@
+@prefix local: <https://example.org/administration/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Synthetic documentation input only; not executed or observed study evidence.
+# Choose a retained instance export whose reviewed row class/property match these IRIs.
+<https://example.org/profiles/MunicipalOfficeShape>
+    a sh:NodeShape ;
+    sh:targetClass local:MunicipalOffice ;
+    sh:property [
+        sh:path local:officeName ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:minLength 1 ;
+        sh:maxLength 200 ;
+        sh:message "Each municipal office needs one string name of 1 to 200 characters."@en
+    ] .

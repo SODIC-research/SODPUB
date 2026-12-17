@@ -1,0 +1,7 @@
+{
+  "key": "preferred-geolocation",
+  "targetKey": "geolocation",
+  "propertyIRI": "https://example.org/sodpub/nested#preferredGeo",
+  "reference": { "mode": "columns", "columnIndices": [7] },
+  "referencePolicy": { "forbidSelfReferences": true, "uniqueTargets": true, "requireAllTargets": true }
+}

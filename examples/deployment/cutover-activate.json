@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "sodpub-deployment-cutover-request-1",
+  "operation": "activate",
+  "cutoverId": "00000000-0000-4000-8000-000000000000",
+  "actor": "REPLACE_WITH_OPERATOR",
+  "rationale": "REPLACE_WITH_SAME_REASON_AS_REPLACEMENT_AND_STARTUP_REQUESTS",
+  "requestedAt": "2026-11-23T12:00:00.000Z",
+  "gateway": {
+    "directory": "../../data/REPLACE_WITH_SAME_GATEWAY_STATE",
+    "configSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "expectedHead": { "sequence": 2, "sha256": "0000000000000000000000000000000000000000000000000000000000000000" }
+  },
+  "waitSeconds": 300,
+  "freeze": {
+    "directory": "../../data/REPLACE_WITH_COMPLETE_FREEZE",
+    "attemptSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "resultSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "candidate": {
+    "replacementRequestFile": "./REPLACE_WITH_PREPARED_REPLACEMENT_REQUEST.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "targetId": "green"
+  },
+  "acknowledgements": {
+    "exclusiveRoutingControl": true,
+    "exclusiveProjectWriter": true,
+    "externalApiAndMaintenanceStopped": true,
+    "externalWritersStopped": true,
+    "localBindHost": true,
+    "externalStateReviewed": true,
+    "gatewayTargetsMatchSelectedInstallations": true
+  }
+}

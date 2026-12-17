@@ -1,0 +1,9 @@
+id,status,age,blocked,specialvalue,relatedid
+001,active,21,no,alpha,002
+002,pending,18,no,beta,001
+003,active,17,no,,
+004,inactive,42,no,,
+005,active,30,yes,,
+006,pending,,no,,
+007,active,65,no,gamma,001
+008,pending,+018.00,no,delta,002

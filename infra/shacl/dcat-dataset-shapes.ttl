@@ -1,0 +1,50 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix sodshape: <https://example.org/sodpub/shapes/> .
+
+# SODPUB-DCAT-Core 1. Deliberately scoped; not the complete DCAT-AP.de profile.
+sodshape:DatasetShape
+  a sh:NodeShape ;
+  sh:targetClass dcat:Dataset ;
+  sh:nodeKind sh:IRI ;
+  sh:class dcat:Dataset ;
+  sh:property sodshape:Title, sodshape:Description, sodshape:Distribution, sodshape:Publisher .
+
+sodshape:Title a sh:PropertyShape ;
+  sh:path dcterms:title ; sh:minCount 1 ; sh:minLength 1 ; sh:pattern "\\S" ;
+  sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+  sh:message "A dataset title must contain text (plain or language-tagged)." .
+
+sodshape:Description a sh:PropertyShape ;
+  sh:path dcterms:description ; sh:minCount 1 ; sh:minLength 1 ; sh:pattern "\\S" ;
+  sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+  sh:message "A dataset description must contain text." .
+
+sodshape:Distribution a sh:PropertyShape ;
+  sh:path dcat:distribution ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+  sh:class dcat:Distribution ; sh:node sodshape:DistributionShape ;
+  sh:message "A dataset must link to a described DCAT distribution." .
+
+sodshape:Publisher a sh:PropertyShape ;
+  sh:path dcterms:publisher ; sh:minCount 1 ; sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:class foaf:Agent ; sh:node sodshape:PublisherShape .
+
+sodshape:PublisherShape a sh:NodeShape ;
+  sh:property sodshape:PublisherName .
+sodshape:PublisherName a sh:PropertyShape ;
+  sh:path foaf:name ; sh:minCount 1 ; sh:minLength 1 ; sh:pattern "\\S" ;
+  sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) .
+
+sodshape:DistributionShape a sh:NodeShape ;
+  sh:targetClass dcat:Distribution ; sh:nodeKind sh:IRI ;
+  sh:property sodshape:DownloadUrl, sodshape:MediaType .
+sodshape:DownloadUrl a sh:PropertyShape ;
+  sh:path dcat:downloadURL ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+  sh:message "A distribution must provide a download IRI; reachability is not tested." .
+sodshape:MediaType a sh:PropertyShape ;
+  sh:path dcat:mediaType ; sh:minCount 1 ; sh:minLength 1 ;
+  sh:or ( [ sh:nodeKind sh:IRI ] [ sh:datatype xsd:string ] ) .

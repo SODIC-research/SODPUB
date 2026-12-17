@@ -1,0 +1,4 @@
+id,kind,specialValue,relatedId
+001,special,A,002
+002,special,B,001
+003,ordinary,,

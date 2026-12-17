@@ -1,0 +1,6 @@
+id,status,age,street,postcode
+001,active,18,Example Street 1,01234
+002,inactive,40,,
+003,inactive,17,,
+004,active,65,Sample Avenue 2,00001
+005,inactive,,,

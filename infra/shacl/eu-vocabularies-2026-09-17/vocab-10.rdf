@@ -1,0 +1,43 @@
+<http://publications.europa.eu/resource/authority/distribution-status/ARCHIVE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/ARCHIVE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/DEPRECATED> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/DEPRECATED> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/DEVELOP> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/DEVELOP> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/ONGOING> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/ONGOING> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/OP_DATPRO> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/OP_DATPRO> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/PLANNED> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/PLANNED> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/REQUIRED> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/REQUIRED> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/WITHDRAWN> <http://www.w3.org/2004/02/skos/core#inScheme> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status/WITHDRAWN> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://publications.europa.eu/resource/authority/distribution-status> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://publications.europa.eu/ontology/authority/prefLabel> "Distribution status"@en .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://publications.europa.eu/ontology/authority/table.id> "distribution-status" .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://publications.europa.eu/ontology/authority/table.version.number> "20260617-0" .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://publications.europa.eu/ontology/euvoc#startDate> "2022-03-16"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://purl.org/dc/terms/created> "2022-02-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://purl.org/dc/terms/identifier> "http://publications.europa.eu/resource/authority/distribution-status" .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://purl.org/dc/terms/title> "Distribution status"@en .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2000/01/rdf-schema#comment> "Distribution status"^^<http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2000/01/rdf-schema#label> "Distribution status"@en .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2002/07/owl#imports> <http://publications.europa.eu/ontology/euvoc> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2002/07/owl#versionIRI> <http://publications.europa.eu/resource/authority/distribution-status/20260617-0> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2002/07/owl#versionInfo> "20260617-0" .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/distribution-status/ARCHIVE> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/distribution-status/DEPRECATED> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/distribution-status/DEVELOP> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/distribution-status/ONGOING> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/distribution-status/OP_DATPRO> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/distribution-status/PLANNED> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/distribution-status/REQUIRED> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://publications.europa.eu/resource/authority/distribution-status/WITHDRAWN> .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2004/02/skos/core#prefLabel> "Distribution status"@en .
+<http://publications.europa.eu/resource/authority/distribution-status> <http://www.w3.org/2008/05/skos-xl#prefLabel> <http://publications.europa.eu/resource/authority/distribution-status/xl_en_35194489> .

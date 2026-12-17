@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "sodpub-deployment-startup-request-1",
+  "runtime": {
+    "directory": "../../data/installation-runtime-2026-11-23",
+    "manifestSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "runtimeRequest": {
+    "file": "../../data/installation-runtime-request.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "actor": "REPLACE_WITH_OPERATOR_NAME",
+  "rationale": "Start the explicitly selected prepared installation under a dedicated new Compose project.",
+  "waitSeconds": 120
+}

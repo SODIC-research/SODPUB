@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "sodpub-frontend-gateway-change-1",
+  "gatewayId": "00000000-0000-4000-8000-000000000000",
+  "configSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "changeId": "00000000-0000-4000-8000-000000000000",
+  "expectedHead": { "sequence": 0, "sha256": "0000000000000000000000000000000000000000000000000000000000000000" },
+  "requestedAt": "2026-11-23T10:00:00.000Z",
+  "actor": "REPLACE_WITH_OPERATOR",
+  "rationale": "REPLACE_WITH_REVIEWED_CHANGE_REASON",
+  "action": "activate",
+  "targetId": "blue",
+  "acknowledgements": { "exclusiveRoutingControl": true, "externalDependenciesReviewed": true }
+}

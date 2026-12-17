@@ -1,0 +1,6 @@
+# Optional extra public download origins for explicit CKAN CSV inspection.
+# CKAN's own origin is permitted automatically. This does not deploy/configure CKAN.
+services:
+  api:
+    environment:
+      CKAN_DOWNLOAD_ORIGINS: ${CKAN_DOWNLOAD_ORIGINS:-[]}

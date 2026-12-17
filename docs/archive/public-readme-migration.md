@@ -1,0 +1,23 @@
+# Project README consolidation
+
+On 2026-09-26 the project descriptions were consolidated into [README.md](../../README.md), the single authoritative project README. The former public README draft was merged into that file and removed. The text below records the earlier preparation/publication history; it is not an alternative README or an instruction to publish it.
+
+# Public README update
+
+The former proposed replacement has been merged into the [root README](../../README.md). It preserves the public README's research direction, target architecture, citation, maintainer information, Apache-2.0 statement and branding restrictions while distinguishing published material, the local prototype and unverified objectives.
+
+Target: `SODIC-research/SODPUB`, branch `main`, path `README.md`.
+
+Preparation and publication attempt: 2026-09-17. The GitHub connector rejected the update with HTTP 403, `Resource not accessible by integration`. GitHub CLI is not installed in this environment. A subsequent read confirmed that the public file was unchanged: blob SHA `10937e32d11c607249dccc9a954e05eb69c8a077`.
+
+No application source or license change was published. A connection with repository contents write permission is required to apply this prepared README. Re-read the public file before a later update and reconcile any intervening edits.
+
+The local replacement was further updated on 2026-09-18 for the official DCAT metadata editor/API, structured contact and period fields, recorded findings and publication gates tied to current evidence. Verification: 1,102 core tests, 15 official-profile tests, nine metadata-publication cases, 26 existing API checks and seven browser/API tests; see [the local record](../research/metadata-publication-verification.md). This edit has not been published; the earlier 403 restriction has not been resolved or re-tested. Citation, maintainer, license and branding sections remain unchanged.
+
+The first 2026-09-19 local update added the verified Docker core workflow and optional PostgreSQL audit: 12 real-container checks covered builds, browser review, missing-profile blocking, explicit profile setup, official validation/replay, ZIP download and persistent job state. The test driver also verifies removal of its isolated containers, volumes and network. Worker image build/start was checked in contract mode only. See [Docker verification](../research/docker-verification.md). The full infrastructure diagram remains a target design; the historical MinIO fixture is identified as unmaintained.
+
+The subsequent 2026-09-19 update adds the service-status dashboard with actual probes, stale-result detection, 15-second refresh while open, and bounded in-memory status/API-error history. The Docker driver now passes 14 checks, including PostgreSQL outage/recovery with the API remaining available. Nine service tests, three dashboard browser tests and ten API-contract tests passed, alongside the existing seven browser/API tests and 26 API integration checks. See [service-status verification](../research/service-status-verification.md). These edits remain local; no new publication attempt was made. The complete text from `# Citation` onwards remains unchanged.
+
+The following monitoring extension adds background sampling in the API, persistent bounded event/incident history, two-check incident confirmation, automatic recovery and visible persistence failures. Application verification passes 15 service tests, eleven browser/API cases and 26 API integration checks. All 15 Docker checks also passed, including retained history after API recreation and incident detection/recovery with the dashboard closed; cleanup was verified. See [persistent-monitoring verification](../research/monitoring-persistence-verification.md) for container evidence and the storage/runtime boundaries. External notifications and independent host monitoring remain separate work. This README edit is also local; citation, license, branding and maintainer text remain unchanged.
+
+The update reviewed on 2026-09-26 documents metadata-bound role signoffs and stable RDF generation. The executable checks from 2026-09-19 passed 1,104 core tests, 15 official-profile tests, 15 metadata-publication tests, 26 API checks and 11 browser/API tests; see [signoff verification](../research/signoff-binding-verification.md). Changed metadata requires renewed role approvals after validation; legacy unbound approvals cannot authorize publication. No Docker rerun or publication attempt was made for this change. The complete public README text from `# Citation` onwards remains unchanged.

@@ -1,0 +1,416 @@
+{
+  "graphs": {
+    "original": {
+      "count": {
+        "rows": 20,
+        "triples": 222,
+        "entities": 61,
+        "records": 20,
+        "observations": 40,
+        "stations": 1,
+        "relations": 60,
+        "decimals": 40
+      },
+      "allCountsMatch": true,
+      "allCellsMatch": true,
+      "cells": [
+        {
+          "id": "K4-00011-11939",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-11974",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-11980",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-11985",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-11999",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12012",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12043",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12045",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12048",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12052",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12053",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12058",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12071",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12085",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12141",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12183",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12209",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12212",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12262",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12292",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        }
+      ]
+    },
+    "replay": {
+      "count": {
+        "rows": 20,
+        "triples": 222,
+        "entities": 61,
+        "records": 20,
+        "observations": 40,
+        "stations": 1,
+        "relations": 60,
+        "decimals": 40
+      },
+      "allCountsMatch": true,
+      "allCellsMatch": true,
+      "cells": [
+        {
+          "id": "K4-00011-11939",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-11974",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-11980",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-11985",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-11999",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12012",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12043",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12045",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12048",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12052",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12053",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12058",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12071",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12085",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12141",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12183",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12209",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12212",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12262",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        },
+        {
+          "id": "K4-00011-12292",
+          "types": true,
+          "recordValues": true,
+          "station": true,
+          "windLinks": true,
+          "gust": true,
+          "mean": true
+        }
+      ]
+    }
+  },
+  "checks": {
+    "nativeMatched": true,
+    "nativeChecks": true,
+    "snapshot": true,
+    "inspection": true,
+    "software": true,
+    "turtle": true,
+    "bytes": true,
+    "triples": true,
+    "source": true,
+    "csvw": true,
+    "method": true,
+    "revision": true,
+    "mappings": true,
+    "policy": true,
+    "policyDetails": true,
+    "stricterPreview": true,
+    "graphs": true,
+    "nativeCounts": true
+  }
+}

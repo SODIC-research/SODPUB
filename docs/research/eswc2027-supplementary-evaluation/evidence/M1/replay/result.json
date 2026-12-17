@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "sodpub-semantic-replay-result-1",
+  "attemptId": "41f63467-03ea-4a4d-8f6e-c45dd05bc93a",
+  "planRevision": "e3f90dfc8175fdb75dd37fc095298a586aa3d5711a2d465253decd21b26f3b5a",
+  "actor": "eswc-supplement-automated",
+  "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+  "startedAt": "2026-12-15T21:09:34.086Z",
+  "finishedAt": "2026-12-15T21:09:43.847Z",
+  "status": "matched",
+  "jobId": "c06e50dc-f29b-4938-9b38-c5585eeda5a7",
+  "referenceRevision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+  "policy": "recorded",
+  "originalSoftwareIdentitySha256": "3b6939da23f54e21883b54e01f881b58a0a4ec0f657dbeac0b7e5c4b34c3797a",
+  "replaySoftwareIdentitySha256": "3b6939da23f54e21883b54e01f881b58a0a4ec0f657dbeac0b7e5c4b34c3797a",
+  "originalSoftwareMatches": true,
+  "expected": {
+    "evidenceSha256": "1a744be76a9da987705ae7a88a0ecdb562a229f6767fb2056915e90ac9ec7236",
+    "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+    "bytes": 28577,
+    "triples": 222,
+    "methodVersion": "sodpub-shared-instance-rdf-1",
+    "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+    "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+    "graphPolicy": {
+      "acyclic": true,
+      "maxIncomingSources": 20,
+      "connected": true,
+      "maxOutgoingTargets": 3,
+      "requireOutgoingReferences": true
+    }
+  },
+  "actual": {
+    "revision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+    "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+    "bytes": 28577,
+    "triples": 222,
+    "methodVersion": "sodpub-shared-instance-rdf-1",
+    "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+    "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+    "graphPolicyPassed": true
+  },
+  "checks": {
+    "rdfBytes": true,
+    "revision": true,
+    "generator": true,
+    "triples": true,
+    "sourceBindings": true,
+    "restorationAfter": true,
+    "softwareAfter": true
+  },
+  "sourceOwnership": "released-after-settlement",
+  "error": null,
+  "artifacts": [
+    {
+      "path": "attempt.json",
+      "bytes": 3164,
+      "sha256": "3e7a4761660b8353c57925ed487f465c3f87f9b051da8103ff2a25e6bd893f0a"
+    },
+    {
+      "path": "current-software.json",
+      "bytes": 121866,
+      "sha256": "98bbb10b4872ca418d64e0c888d879a7a2738df8008c07382121bd865171f005"
+    },
+    {
+      "path": "reference-evidence.json",
+      "bytes": 22743,
+      "sha256": "1a744be76a9da987705ae7a88a0ecdb562a229f6767fb2056915e90ac9ec7236"
+    },
+    {
+      "path": "reference.ttl",
+      "bytes": 28577,
+      "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+    },
+    {
+      "path": "reference-software.json",
+      "bytes": 121866,
+      "sha256": "5cef89657001c586137ab3aac76ce4069b9df3aad4e161568da808762c271ec8"
+    },
+    {
+      "path": "replayed.ttl",
+      "bytes": 28577,
+      "sha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81"
+    },
+    {
+      "path": "replayed-preview.json",
+      "bytes": 21128,
+      "sha256": "0018f9dd6fac491760845dca6583c089595392567bd596820f114a47979b38e4"
+    }
+  ]
+}

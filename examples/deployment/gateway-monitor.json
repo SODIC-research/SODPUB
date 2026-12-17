@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "sodpub-status-targets-1",
+  "intervalMs": 15000,
+  "timeoutMs": 3000,
+  "targets": [
+    {
+      "id": "gateway-process",
+      "label": "Gateway process only",
+      "enabled": true,
+      "type": "http",
+      "url": "http://127.0.0.1:5175/healthz",
+      "expectedStatus": 200,
+      "jsonEquals": { "process": "listening", "scope": "gateway-process-only" }
+    },
+    {
+      "id": "gateway-admission",
+      "label": "Gateway admits new requests",
+      "enabled": true,
+      "type": "http",
+      "url": "http://127.0.0.1:5175/readyz",
+      "expectedStatus": 200,
+      "jsonEquals": { "acceptingNew": true, "scope": "selected-route-not-upstream-health" }
+    }
+  ]
+}

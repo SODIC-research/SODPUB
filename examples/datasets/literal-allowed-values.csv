@@ -1,0 +1,4 @@
+id,status,invalidStatus
+001,offen,Offen
+002,geschlossen,geschlossen 
+003,unbekannt,pending

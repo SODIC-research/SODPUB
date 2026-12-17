@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "sodpub-muenster-sample-1",
+  "status": "candidate-awaiting-independent-assessment",
+  "datasetId": "K2-muenster-kommunalwahlbezirke-2024",
+  "sourceSha256": "6281ec580abe1a4422644eaea2bcc7e4cc1ea3c2705566e48c040b07ffa54953",
+  "outputSha256": "cffb30ddc16b0a05d591fe6b408309fd23bf1a69e23e3f5bdef739fa83fe587a",
+  "seed": "sodpub-corpus-pilot-v1",
+  "algorithm": "SHA256(UTF8(JSON.stringify([seed, sourceSha256, originalDataRowNumber]))); lowest 20 hashes; restore source order",
+  "sourceEncoding": "UTF-8 strictly decoded",
+  "sourceDelimiter": ";",
+  "sourceRows": 627,
+  "filter": {
+    "ZEIT": "2024"
+  },
+  "eligibleRows": 627,
+  "selectedRows": 20,
+  "columns": [
+    {
+      "field": "ZEIT",
+      "sourceIndex": 0,
+      "preservedHeader": "ZEIT"
+    },
+    {
+      "field": "RAUM",
+      "sourceIndex": 1,
+      "preservedHeader": "RAUM"
+    },
+    {
+      "field": "MERKMAL",
+      "sourceIndex": 2,
+      "preservedHeader": "MERKMAL"
+    },
+    {
+      "field": "WERT",
+      "sourceIndex": 3,
+      "preservedHeader": "WERT"
+    }
+  ],
+  "transformations": [
+    "Select ZEIT=2024 (trim only for filter comparison)",
+    "Retain all four original fields",
+    "Remove UTF-8 BOM during decoding",
+    "Deterministic row selection",
+    "Prepend immutable study_row_id from original data row number",
+    "Serialize UTF-8 semicolon CSV with LF; preserve selected field strings and headers"
+  ],
+  "rows": [
+    {
+      "outputRow": 1,
+      "studyRowId": "K2-MS-2024-17",
+      "originalDataRow": 17,
+      "selectionHash": "0228f5554d0b68f62be449613eee3992b5d8b0a5cc704251b4301c1e2574c305"
+    },
+    {
+      "outputRow": 2,
+      "studyRowId": "K2-MS-2024-25",
+      "originalDataRow": 25,
+      "selectionHash": "0301a97cd26cc064738e91f7f5d6c07d3f30ddc095ddbe8823b30209a72b0188"
+    },
+    {
+      "outputRow": 3,
+      "studyRowId": "K2-MS-2024-42",
+      "originalDataRow": 42,
+      "selectionHash": "044b508901937e81f87a1ef26a40a8a28087db0af9b42ee9e039e1ce78861a01"
+    },
+    {
+      "outputRow": 4,
+      "studyRowId": "K2-MS-2024-65",
+      "originalDataRow": 65,
+      "selectionHash": "01b8b61174409bceb7c75cd560df920ba361e7eeaf2575dda03d9533bfc69c94"
+    },
+    {
+      "outputRow": 5,
+      "studyRowId": "K2-MS-2024-145",
+      "originalDataRow": 145,
+      "selectionHash": "03187e60fc4c2c89b304bb70167708db5eab9a1cfe0d4e5ccb9d75dff57c1160"
+    },
+    {
+      "outputRow": 6,
+      "studyRowId": "K2-MS-2024-174",
+      "originalDataRow": 174,
+      "selectionHash": "052cefead6773ffdbed6a77bc3991121dac5a9b81d93f6d03147ac8821379d93"
+    },
+    {
+      "outputRow": 7,
+      "studyRowId": "K2-MS-2024-175",
+      "originalDataRow": 175,
+      "selectionHash": "03f9a36848813d99e6e94e6241b5f7c5e166145f39e9c12d2b9d0cead1a12399"
+    },
+    {
+      "outputRow": 8,
+      "studyRowId": "K2-MS-2024-224",
+      "originalDataRow": 224,
+      "selectionHash": "02cc04ef7d3a6521ff8c89e0be1c130cd48816c6da04a0be1d4501baa4187c57"
+    },
+    {
+      "outputRow": 9,
+      "studyRowId": "K2-MS-2024-272",
+      "originalDataRow": 272,
+      "selectionHash": "013a77337bb1d54b9b2529c94e2a8c37769bd4113a35f9ec3c413ee65623d067"
+    },
+    {
+      "outputRow": 10,
+      "studyRowId": "K2-MS-2024-306",
+      "originalDataRow": 306,
+      "selectionHash": "0567bc3b40ae3dcd1dcd7a6b0b6593b7040a403c0cf49379e32c99b05c635c5a"
+    },
+    {
+      "outputRow": 11,
+      "studyRowId": "K2-MS-2024-327",
+      "originalDataRow": 327,
+      "selectionHash": "03e274c898553edb6bd1e1e2e9b22dd74ae9fa05dad38ab28a5f9570f30b4692"
+    },
+    {
+      "outputRow": 12,
+      "studyRowId": "K2-MS-2024-338",
+      "originalDataRow": 338,
+      "selectionHash": "01fe05fa04b3c5d377a26c0e28465d2334c0bb3dd2a0a239d72d6b401488493b"
+    },
+    {
+      "outputRow": 13,
+      "studyRowId": "K2-MS-2024-377",
+      "originalDataRow": 377,
+      "selectionHash": "04cfdce1f995ddcec540e2c5ad80e14354e4d6b78a2667ff7d038e90b47fe6de"
+    },
+    {
+      "outputRow": 14,
+      "studyRowId": "K2-MS-2024-431",
+      "originalDataRow": 431,
+      "selectionHash": "039c4693aa1ce30363cee284cf126e5d7ffd9000252b672d89d292fb318f5754"
+    },
+    {
+      "outputRow": 15,
+      "studyRowId": "K2-MS-2024-477",
+      "originalDataRow": 477,
+      "selectionHash": "05b7086324c2449eee47440d8fafcdc50389d9030ffa337032a4539e8e100f27"
+    },
+    {
+      "outputRow": 16,
+      "studyRowId": "K2-MS-2024-495",
+      "originalDataRow": 495,
+      "selectionHash": "05c9d7cca642db2c03542c600b0ed11300d70a9dbe824657d59bf099229d9eef"
+    },
+    {
+      "outputRow": 17,
+      "studyRowId": "K2-MS-2024-522",
+      "originalDataRow": 522,
+      "selectionHash": "0430abb7866ec34671157908f5f2a6cfc5b92e316330db9ad4c3ff88666d5eb4"
+    },
+    {
+      "outputRow": 18,
+      "studyRowId": "K2-MS-2024-543",
+      "originalDataRow": 543,
+      "selectionHash": "01909ec14cba280df87bac68283a5e1a240b6afb697fcbe856a52e01c5f82ae3"
+    },
+    {
+      "outputRow": 19,
+      "studyRowId": "K2-MS-2024-576",
+      "originalDataRow": 576,
+      "selectionHash": "00c7e98a49f2921cc60f2380d754532da59042600e0f507c9e1040774f7ac251"
+    },
+    {
+      "outputRow": 20,
+      "studyRowId": "K2-MS-2024-618",
+      "originalDataRow": 618,
+      "selectionHash": "059180f8183c5856d8b13b962223d719822c5d611b411e9af87f1206200a318f"
+    }
+  ],
+  "independentReferences": null,
+  "injectedDefects": false,
+  "sourceFile": "population.csv",
+  "implementation": {
+    "scriptSha256": "c3e756c02ba5311382e9404a2f5832e15b975ddaa19d6262a3a6eac3ca3c029d",
+    "dependencyLockSha256": "0546f42039810c8ffc7e6a6853983ec62a4c504f80d44c5f47324fd6cffe25e5",
+    "node": "v24.14.0"
+  }
+}

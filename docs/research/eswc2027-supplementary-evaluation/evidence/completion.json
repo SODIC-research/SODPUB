@@ -1,0 +1,54 @@
+{
+  "startedAt": "2026-12-15T21:07:08.439Z",
+  "finishedAt": "2026-12-15T21:09:53.597Z",
+  "run": "data/eswc2027-supplementary-evaluation/attempt-01",
+  "freezeSha256": "aa470eb774edb0ce9911a5ca67390772ae17e9e191eb072bf5caf1f75514e71c",
+  "unchanged": true,
+  "cases": [
+    {
+      "id": "H0",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H0.json",
+        "bytes": 6638,
+        "sha256": "48048a8994b29b0720182aaad6036de8d0e1e54d4bced0a0e66b161ae890e54e"
+      }
+    },
+    {
+      "id": "H1",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H1.json",
+        "bytes": 10566,
+        "sha256": "1ee058441c8d500fd08d77b4f402165d2e7d21cc9f651361f728b6dcdbc22c82"
+      }
+    },
+    {
+      "id": "H2",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H2.json",
+        "bytes": 10376,
+        "sha256": "8a43737caeb36c1e0a0c69785d7be97017c2e9ba39ec0398175f32b7de33dfb3"
+      }
+    },
+    {
+      "id": "H3",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/H3.json",
+        "bytes": 18257,
+        "sha256": "2198ea4ff6bb962d2759d0eefdd9b7efcd3bf31d872faba0843387f56e6a9d6f"
+      }
+    },
+    {
+      "id": "M1",
+      "status": "passed",
+      "record": {
+        "path": "data/eswc2027-supplementary-evaluation/attempt-01/cases/M1.json",
+        "bytes": 43116,
+        "sha256": "56a5876d354349bd2458a985d484e6990f78054269a00f5f13afdceb8a3f2a1d"
+      }
+    }
+  ]
+}

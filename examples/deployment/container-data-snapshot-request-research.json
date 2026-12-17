@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "sodpub-container-data-request-2",
+  "capacity": "research",
+  "captureId": "00000000-0000-4000-8000-000000000002",
+  "actor": "REPLACE_WITH_ACTUAL_OPERATOR",
+  "rationale": "REPLACE_WITH_REVIEWED_DATA_PRESERVATION_PURPOSE",
+  "lifecycle": {
+    "directory": "./REPLACE_WITH_COMPLETE_STOP_LIFECYCLE",
+    "attemptSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "resultSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "apiContainerId": "0000000000000000000000000000000000000000000000000000000000000000",
+  "acknowledgements": {
+    "exclusiveProjectWriter": true,
+    "apiAndMaintenanceStopped": true,
+    "externalWritersStopped": true
+  }
+}

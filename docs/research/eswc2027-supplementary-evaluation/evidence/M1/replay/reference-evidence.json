@@ -1,0 +1,633 @@
+{
+  "schemaVersion": "sodpub-instance-rdf-export-1",
+  "actor": "eswc-supplement-automated",
+  "timestamp": "2026-12-15T21:08:12.042Z",
+  "preview": {
+    "graphPolicy": {
+      "acyclic": true,
+      "maxIncomingSources": 20,
+      "connected": true,
+      "maxOutgoingTargets": 3,
+      "requireOutgoingReferences": true
+    },
+    "graphPolicyAssessment": {
+      "methodVersion": "sodpub-combined-graph-policy-5",
+      "policy": {
+        "acyclic": true,
+        "maxIncomingSources": 20,
+        "connected": true,
+        "maxOutgoingTargets": 3,
+        "requireOutgoingReferences": true
+      },
+      "passed": true,
+      "cyclicGroups": 0,
+      "cyclicReferences": 0,
+      "incomingSources": {
+        "maximum": 20,
+        "observedMaximum": 20,
+        "aboveMaximum": 0,
+        "findings": []
+      },
+      "connectivity": {
+        "groups": 1,
+        "entities": 61,
+        "isolatedEntities": 0
+      },
+      "outgoingTargets": {
+        "maximum": 3,
+        "observedMaximum": 3,
+        "aboveMaximum": 0,
+        "findings": []
+      },
+      "primarySourceCoverage": {
+        "sourceEntities": 20,
+        "withOutgoingReferences": 20,
+        "withoutOutgoingReferences": 0,
+        "findings": []
+      }
+    },
+    "exportable": true,
+    "schemaVersion": "sodpub-instance-rdf-preview-1",
+    "revision": "8ed51fad14be11a7dab45d14aafe7e5a1688a2e70e814a9d807a37c36d41e33f",
+    "methodVersion": "sodpub-shared-instance-rdf-1",
+    "classIRIs": [
+      "https://example.org/k4/vocab/DailyWindRecord"
+    ],
+    "subjects": 20,
+    "triples": 222,
+    "emittedCells": 101,
+    "omittedEmptyValues": 0,
+    "identityScope": {
+      "schemaVersion": "sodpub-shared-instance-identity-scope-1",
+      "primaryIdentity": "unique-source-rows",
+      "childIdentity": "explicit-per-model-or-inherited-source-rows",
+      "literals": "consistent-distinct-child-entities",
+      "hierarchyLinks": "distinct-parent-child-pairs",
+      "relationshipCounts": "occurrence-references",
+      "targetCardinality": "distinct-source-entities",
+      "knownForeignEntities": 0,
+      "acrossModelMerging": false,
+      "acrossJobMerging": false,
+      "approvalGranted": false
+    },
+    "nestedResourceModels": [
+      {
+        "definition": {
+          "key": "gust",
+          "propertyIRI": "https://example.org/k4/vocab/maximumGust",
+          "classIRI": "http://www.w3.org/ns/sosa/Observation",
+          "iriPrefix": "https://example.org/k4/gust/",
+          "assignments": [
+            {
+              "columnIndex": 4,
+              "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+            }
+          ]
+        },
+        "subjects": 20,
+        "emittedValues": 20,
+        "omittedEmptyValues": 0,
+        "sourceOccurrences": 20,
+        "distinctHierarchyLinks": 20,
+        "literalColumns": [
+          {
+            "columnIndex": 4,
+            "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+            "datatype": "decimal"
+          }
+        ],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "K4-00011-11939",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11939",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+          },
+          {
+            "row": 2,
+            "identifier": "K4-00011-11974",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11974",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+          },
+          {
+            "row": 3,
+            "identifier": "K4-00011-11980",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11980",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+          },
+          {
+            "row": 4,
+            "identifier": "K4-00011-11985",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11985",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+          },
+          {
+            "row": 5,
+            "identifier": "K4-00011-11999",
+            "subjectIRI": "https://example.org/k4/gust/K4-00011-11999",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+          }
+        ]
+      },
+      {
+        "definition": {
+          "key": "mean",
+          "propertyIRI": "https://example.org/k4/vocab/meanWindSpeed",
+          "classIRI": "http://www.w3.org/ns/sosa/Observation",
+          "iriPrefix": "https://example.org/k4/mean/",
+          "assignments": [
+            {
+              "columnIndex": 5,
+              "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult"
+            }
+          ]
+        },
+        "subjects": 20,
+        "emittedValues": 20,
+        "omittedEmptyValues": 0,
+        "sourceOccurrences": 20,
+        "distinctHierarchyLinks": 20,
+        "literalColumns": [
+          {
+            "columnIndex": 5,
+            "propertyIRI": "http://www.w3.org/ns/sosa/hasSimpleResult",
+            "datatype": "decimal"
+          }
+        ],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "K4-00011-11939",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11939",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+          },
+          {
+            "row": 2,
+            "identifier": "K4-00011-11974",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11974",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11974"
+          },
+          {
+            "row": 3,
+            "identifier": "K4-00011-11980",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11980",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11980"
+          },
+          {
+            "row": 4,
+            "identifier": "K4-00011-11985",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11985",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11985"
+          },
+          {
+            "row": 5,
+            "identifier": "K4-00011-11999",
+            "subjectIRI": "https://example.org/k4/mean/K4-00011-11999",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11999"
+          }
+        ]
+      },
+      {
+        "definition": {
+          "key": "station",
+          "propertyIRI": "http://purl.org/dc/terms/references",
+          "classIRI": "https://example.org/k4/vocab/Station",
+          "iriPrefix": "https://example.org/k4/station/",
+          "assignments": [
+            {
+              "columnIndex": 1,
+              "propertyIRI": "http://purl.org/dc/terms/identifier"
+            }
+          ],
+          "identity": {
+            "schemaVersion": "sodpub-shared-child-identity-1",
+            "columnIndices": [
+              1
+            ],
+            "literalConflict": "reject"
+          }
+        },
+        "subjects": 1,
+        "emittedValues": 1,
+        "omittedEmptyValues": 0,
+        "sourceOccurrences": 20,
+        "distinctHierarchyLinks": 20,
+        "sharedIdentity": {
+          "schemaVersion": "sodpub-shared-child-identity-plan-1",
+          "identity": {
+            "schemaVersion": "sodpub-shared-child-identity-1",
+            "columnIndices": [
+              1
+            ],
+            "literalConflict": "reject"
+          },
+          "subjectDefinition": {
+            "columnIndex": 1,
+            "iriPrefix": "https://example.org/k4/station/",
+            "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+            "classIRI": "https://example.org/k4/vocab/Station"
+          },
+          "occurrences": 20,
+          "candidateEntities": 1,
+          "validEntities": 1,
+          "sharedEntities": 1,
+          "repeatedOccurrences": 19,
+          "invalidIdentityOccurrences": 0,
+          "occurrenceIdentifierCounts": {
+            "empty": 0,
+            "whitespace": 0,
+            "dot-segment": 0,
+            "too-long": 0
+          },
+          "entityIdentityCounts": {
+            "empty": 0,
+            "whitespace": 0,
+            "dot-segment": 0,
+            "too-long": 0,
+            "duplicate": 0
+          },
+          "identityIssues": [],
+          "examples": [
+            {
+              "row": 1,
+              "identifier": "11",
+              "subjectIRI": "https://example.org/k4/station/11",
+              "occurrences": 20
+            }
+          ],
+          "conflictingEntities": 0,
+          "conflictingOccurrences": 0,
+          "conflictingCells": 0,
+          "conflictFindings": [],
+          "identityValid": true,
+          "valuesConsistent": true,
+          "scope": {
+            "includedOccurrencesOnly": true,
+            "presenceAssessed": false,
+            "domainRangeAssessed": false,
+            "literalRulesAssessed": false,
+            "approvalGranted": false,
+            "rdfGenerated": false
+          }
+        },
+        "literalColumns": [
+          {
+            "columnIndex": 1,
+            "propertyIRI": "http://purl.org/dc/terms/identifier",
+            "datatype": "string"
+          }
+        ],
+        "examples": [
+          {
+            "row": 1,
+            "identifier": "11",
+            "subjectIRI": "https://example.org/k4/station/11",
+            "parentIRI": "https://example.org/k4/record/K4-00011-11939"
+          }
+        ]
+      }
+    ],
+    "nestedSubjects": 41,
+    "allSubjects": 61,
+    "combinedRelations": {
+      "methodVersion": "sodpub-combined-relation-graph-5",
+      "connectivity": {
+        "entities": 61,
+        "groups": 1,
+        "isolatedEntities": 0,
+        "largestGroup": 61,
+        "findings": [
+          {
+            "representativeIRI": "https://example.org/k4/gust/K4-00011-11939",
+            "entities": 61,
+            "isolated": false
+          }
+        ]
+      },
+      "incomingSources": {
+        "targetedEntities": 41,
+        "maximum": 20,
+        "distribution": [
+          {
+            "sources": 1,
+            "targets": 40
+          },
+          {
+            "sources": 20,
+            "targets": 1
+          }
+        ],
+        "findings": [
+          {
+            "targetIRI": "https://example.org/k4/station/11",
+            "sources": 20
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-11939",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-11974",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-11980",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-11985",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-11999",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12012",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12043",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12045",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12048",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12052",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12053",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12058",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12071",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12085",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12141",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12183",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12209",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12212",
+            "sources": 1
+          },
+          {
+            "targetIRI": "https://example.org/k4/gust/K4-00011-12262",
+            "sources": 1
+          }
+        ]
+      },
+      "outgoingTargets": {
+        "referencingEntities": 20,
+        "maximum": 3,
+        "distribution": [
+          {
+            "targets": 3,
+            "sources": 20
+          }
+        ],
+        "findings": [
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-11939",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-11974",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-11980",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-11985",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-11999",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12012",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12043",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12045",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12048",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12052",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12053",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12058",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12071",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12085",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12141",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12183",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12209",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12212",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12262",
+            "targets": 3
+          },
+          {
+            "sourceIRI": "https://example.org/k4/record/K4-00011-12292",
+            "targets": 3
+          }
+        ]
+      },
+      "primarySourceCoverage": {
+        "sourceEntities": 20,
+        "withOutgoingReferences": 20,
+        "withoutOutgoingReferences": 0,
+        "findings": []
+      },
+      "participatingEntities": 61,
+      "resolvedReferences": 60,
+      "distinctRelations": 60,
+      "cyclicGroups": 0,
+      "cyclicEntities": 0,
+      "cyclicReferences": 0,
+      "cyclicRelations": 0,
+      "findings": []
+    },
+    "emittedRelations": 60,
+    "omittedEmptyReferences": 0,
+    "relationColumns": [],
+    "mappedColumns": [
+      {
+        "columnIndex": 0,
+        "propertyIRI": "https://example.org/k4/vocab/studyRowId",
+        "datatype": "string"
+      },
+      {
+        "columnIndex": 2,
+        "propertyIRI": "https://example.org/k4/vocab/referenceDateCode",
+        "datatype": "string"
+      },
+      {
+        "columnIndex": 3,
+        "propertyIRI": "https://example.org/k4/vocab/qualityCode",
+        "datatype": "string"
+      }
+    ],
+    "excludedColumns": [],
+    "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+    "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+    "applicationSha256": "d2d2eaff21f85a9e098d90bc8c2429cd53383769b1b8165181a77590d33fda6a",
+    "relationReviewsSha256": null,
+    "targetEvidence": [],
+    "nestedResourceReviewsSha256": "242e6414541c5b59f3f494ba2da7f58bd9be8c6f1b4d861715442a7e3d259260",
+    "nestedRelationReviewsSha256": null,
+    "nestedResourceEvidence": [
+      {
+        "key": "gust",
+        "actor": "eswc-supplement-automated",
+        "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+        "timestamp": "2026-12-15T21:08:06.339Z",
+        "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+        "source": {
+          "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+          "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+          "parentDefinition": {
+            "columnIndex": 0,
+            "iriPrefix": "https://example.org/k4/record/",
+            "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+            "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+          },
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+          "parentReviewIndex": 4
+        },
+        "assessmentSha256": "b502c3dcde646a5de6ed94c4df65018704c63c59c8b9754f07fcb2aa16a34680"
+      },
+      {
+        "key": "mean",
+        "actor": "eswc-supplement-automated",
+        "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+        "timestamp": "2026-12-15T21:08:06.424Z",
+        "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+        "source": {
+          "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+          "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+          "parentDefinition": {
+            "columnIndex": 0,
+            "iriPrefix": "https://example.org/k4/record/",
+            "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+            "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+          },
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+          "parentReviewIndex": 4
+        },
+        "assessmentSha256": "4c5be1d1f9065c60981449ab07aeab1af2c265aaae11f88e5bbafeaaffd65b6a"
+      },
+      {
+        "key": "station",
+        "actor": "eswc-supplement-automated",
+        "rationale": "Technical review for supplementary K4 mapping. No independent domain judgment.",
+        "timestamp": "2026-12-15T21:08:06.514Z",
+        "identityBinding": {
+          "schemaVersion": "sodpub-shared-child-identity-binding-1",
+          "childDefinition": {
+            "columnIndex": 1,
+            "iriPrefix": "https://example.org/k4/station/",
+            "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+            "classIRI": "https://example.org/k4/vocab/Station"
+          },
+          "identity": {
+            "schemaVersion": "sodpub-shared-child-identity-1",
+            "columnIndices": [
+              1
+            ],
+            "literalConflict": "reject"
+          },
+          "ancestors": [],
+          "scope": "included-source-occurrences",
+          "acrossModelMerging": false
+        },
+        "contextRevision": "6c1ad3847677d21985b2ca1a0a6605d0604edacbb91b78b4e11ed612915948a1",
+        "source": {
+          "sourceSha256": "8bba2b764d264ddb7c6d9206bbc6873b9e3721ce01045b04a2c3ce103375fe10",
+          "csvwSha256": "e91b1cfaf35d08e6dffb878d2d8f6017e447bcc0aa6bd0f588b39a3d7f900e62",
+          "parentDefinition": {
+            "columnIndex": 0,
+            "iriPrefix": "https://example.org/k4/record/",
+            "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+            "classIRI": "https://example.org/k4/vocab/DailyWindRecord"
+          },
+          "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+          "parentReviewSha256": "2d1cc7ac70d1b9bceee516beccfa027047e834a73bc3322a55c7ec8ae0a965b3",
+          "parentReviewIndex": 4
+        },
+        "assessmentSha256": "4f03bd49544188d1f7d0a50bd514c7eb26b5b058c6da8474d60cc7e7a36b28c7"
+      }
+    ],
+    "ontologyImportId": "ed15255e059ae66bea09548c9bc04f2fea307d1487fea1c6d221eadfcd7cdc3f",
+    "classIRI": "https://example.org/k4/vocab/DailyWindRecord",
+    "turtleSha256": "4dcfe780cfdba1389101c5645c1e959d4830e658b797cd5d2588f1997d664e81",
+    "bytes": 28577,
+    "sample": "<https://example.org/k4/record/K4-00011-11939> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/k4/vocab/DailyWindRecord> .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/studyRowId> \"K4-00011-11939\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/referenceDateCode> \"20240107\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/qualityCode> \"   10\" .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/maximumGust> <https://example.org/k4/gust/K4-00011-11939> .\n<https://example.org/k4/record/K4-00011-11939> <https://example.org/k4/vocab/meanWindSpeed> <https://example.org/k4/mean/K4-00011-11939> .\n<https://example.org/k4/record/K4-00011-11939> <http://purl.org/dc/terms/references> <https://example.org/k4/station/11> .\n<https://example.org/k4/record/K4-00011-11974> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/k4/vocab/DailyWindRecord> .\n<https://example.org/k4/record/K4-00011-11974> <https://example.org/k4/vocab/studyRowId> \"K4-00011-11974\" .\n<https://example.org/k4/record/K4-00011-11974> <https://example.org/k4/vocab/referenceDateCode> \"20240211\" ."
+  },
+  "software": {
+    "path": "software.json",
+    "sha256": "5cef89657001c586137ab3aac76ce4069b9df3aad4e161568da808762c271ec8",
+    "identitySha256": "3b6939da23f54e21883b54e01f881b58a0a4ec0f657dbeac0b7e5c4b34c3797a"
+  }
+}

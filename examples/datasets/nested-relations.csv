@@ -1,0 +1,4 @@
+id,name,street,postcode,latitude,longitude,crs,nearby_geo_id
+001,Alice,Example Street 1,01234,50.83,12.92,EPSG:4326,003
+002,Bob,,,,,,
+003,Carol,Sample Avenue 2,00001,51.05,13.73,EPSG:4326,
